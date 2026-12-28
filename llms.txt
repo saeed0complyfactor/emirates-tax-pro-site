@@ -1,0 +1,33 @@
+# Emirates Tax Pro
+
+> Expert UAE tax and accounting firm for businesses and individuals in Dubai and across the Emirates: corporate tax, VAT, bookkeeping and e-invoicing.
+
+## Pages
+- [Every service, in one list](https://emiratestaxpro.ae/services/): Every service we offer in one list: corporate tax, VAT, bookkeeping, payroll, e-invoicing, tax residency certificates, transfer pricing and audit support.
+- [Prices, before you ask](https://emiratestaxpro.ae/pricing/): Starting prices for UAE corporate tax returns, VAT returns, registrations, bookkeeping and transfer pricing, with what each price covers.
+- [Tax work you can check](https://emiratestaxpro.ae/about/): Who we are, how we check UAE tax rules against the law, and what we can and cannot do for you.
+- [Accounting and bookkeeping services in Dubai](https://emiratestaxpro.ae/accounting-services/): Monthly bookkeeping, backlog accounting, payroll and management reports for UAE businesses, with books ready for VAT and corporate tax.
+- [Get ready for e-invoicing in the UAE](https://emiratestaxpro.ae/e-invoicing/): Get ready for UAE e-invoicing: a readiness check, provider comparison, data clean-up and test plan. Transmission is by MoF-accredited providers only.
+- [UAE tax residency certificate](https://emiratestaxpro.ae/tax-residency-certificate/): Who can get a UAE tax residency certificate, treaty or domestic use, the documents to prepare, FTA fees from AED 550 and how the application works.
+- [Audit support in the UAE](https://emiratestaxpro.ae/audit-support/): Who needs audited accounts in the UAE, how to prepare the audit file, what happens in an FTA tax audit, and the 40-business-day limit to dispute a penalty.
+- [Corporate tax consultant in Dubai](https://emiratestaxpro.ae/corporate-tax/): UAE corporate tax help for mainland and free zone companies: rates, who must register, returns, free zone status, tax groups and deregistration.
+- [Corporate tax registration in the UAE](https://emiratestaxpro.ae/corporate-tax/registration/): New UAE companies have 3 months to register for corporate tax. See deadlines, documents, EmaraTax steps, the AED 10,000 penalty and the waiver.
+- [Corporate tax filing in the UAE](https://emiratestaxpro.ae/corporate-tax/filing/): File and pay UAE corporate tax within 9 months of year end. See deadlines, who needs audited accounts, Small Business Relief and a worked example.
+- [Transfer pricing in the UAE](https://emiratestaxpro.ae/corporate-tax/transfer-pricing/): UAE transfer pricing covers every related party deal. See the AED 40m and AED 500,000 disclosure tests, the AED 200m file threshold and a checklist.
+- [VAT consultant in Dubai for the 2027 rules](https://emiratestaxpro.ae/vat-services/): VAT consultant in Dubai for registration, returns, refunds, corrections and deregistration, with the 2026 and 2027 UAE VAT changes in one table.
+- [VAT registration in Dubai and the UAE](https://emiratestaxpro.ae/vat-services/registration/): VAT registration in Dubai and the UAE: the AED 375,000 and AED 187,500 thresholds, the 30-day deadline, document checklist and AED 10,000 penalty.
+- [VAT filing in the UAE](https://emiratestaxpro.ae/vat-services/filing/): VAT filing in the UAE is due by the 28th day after your tax period ends. See 2026 late filing and payment penalties, a worked return and corrections.
+- [VAT deregistration in the UAE](https://emiratestaxpro.ae/vat-services/deregistration/): VAT deregistration in the UAE: when you must apply, the 20-business-day deadline, penalties up to AED 10,000, the final return and documents by reason.
+
+## Guides
+- [UAE Corporate Tax Late Filing Penalty: What You Owe](https://emiratestaxpro.ae/guides/corporate-tax-late-filing-penalty-uae/): Missed the UAE corporate tax deadline? It costs AED 500 a month, then AED 1,000 from month 13, plus 14% a year on unpaid tax. See a worked example.
+- [E-Invoicing UAE for Small Business: 2027 Deadlines](https://emiratestaxpro.ae/guides/e-invoicing-uae-small-business/): UAE businesses with revenue under AED 50 million must appoint a provider by 31 March 2027 and go live by 1 July 2027. Who is covered and what fines apply.
+- [Free Zone Corporate Tax UAE 2027: How to Keep 0%](https://emiratestaxpro.ae/guides/free-zone-corporate-tax-2027/): Corporate tax in a UAE free zone is 0% only on qualifying income. See the 2027 conditions, the 5% de minimis test, and what one failed year costs.
+- [Small Business Relief UAE 2027: Who Qualifies Now](https://emiratestaxpro.ae/guides/small-business-relief-uae-2027/): Small Business Relief UAE rules for 2027: the AED 3 million revenue test, who is excluded, how to elect, and when a loss-making company should not.
+- [UAE Cash Payment VAT Rule 2027: AED 100,000 Limit](https://emiratestaxpro.ae/guides/uae-cash-payment-input-vat-limit/): From 1 January 2027, UAE businesses can lose input VAT on supplies paid in cash. The AED 100,000 and AED 1 million limits, with examples.
+- [UAE Tax Calendar 2027: VAT and Corporate Tax Deadlines](https://emiratestaxpro.ae/guides/uae-tax-calendar-2027/): Every main UAE tax deadline in 2027, month by month: VAT returns for each quarter cycle, corporate tax by year end, e-invoicing and registration.
+- [UAE VAT Changes 2027: What Businesses Must Do Now](https://emiratestaxpro.ae/guides/vat-changes-uae-2027/): UAE VAT stays at 5%. See the 2027 cash limits, e-invoicing dates, 2026 law changes, new penalties and the five-year limit on claiming VAT credits.
+
+العربية: https://emiratestaxpro.ae/ar/
+Русский: https://emiratestaxpro.ae/ru/
+Contact: https://emiratestaxpro.ae/contact/
