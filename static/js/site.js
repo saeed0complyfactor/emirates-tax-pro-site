@@ -251,7 +251,7 @@
         const j = await res.json();
         if (!j.success) throw new Error(j.message);
         form.reset(); msg.classList.add('ok'); msg.textContent = msg.dataset.ok;
-        window.gtag?.("event", "generate_lead", { form: "contact" });
+        window.gtag?.("event", "generate_lead", { form: form.dataset.form });
       } catch (err) {
         msg.classList.add('err'); msg.textContent = msg.dataset.err;
       } finally { btn.disabled = false; label.textContent = orig; }
@@ -260,6 +260,17 @@
 
   // Review hook: #y=1200 scrolls there on load (used by the screenshot script).
   const m = location.hash.match(/^#y=(\d+)$/); if (m) { scrollTo(0, +m[1]); dispatchEvent(new Event('scroll')); }
+
+  // Cookie banner while no analytics ID is set (analytics.js runs it once one is). Same stored choice.
+  const cfg = window.SITE_CONFIG || {}, bar = $('[data-consent]');
+  if (bar && !cfg.gaId && !cfg.clarityId) {
+    let choice = null; try { choice = localStorage.getItem('site-consent'); } catch { /* storage blocked */ }
+    bar.hidden = !!choice;
+    const pick = (v) => () => { try { localStorage.setItem('site-consent', v); } catch { /* storage blocked */ } bar.hidden = true; };
+    $('[data-consent-yes]', bar).addEventListener('click', pick('yes'));
+    $('[data-consent-no]', bar).addEventListener('click', pick('no'));
+    $$('[data-consent-open]').forEach((b) => { b.hidden = false; b.addEventListener('click', () => { bar.hidden = false; $('[data-consent-yes]', bar).focus(); }); });
+  }
 
   // laws library: search + topic + document type
   const laws = $('[data-laws]');

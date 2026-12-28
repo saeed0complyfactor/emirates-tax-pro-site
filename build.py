@@ -34,10 +34,11 @@ GA4_ID = ""                                  # loads only after Accept on the co
 CLARITY_ID = ""                              # empty = Clarity off
 INDEXNOW_KEY = "9d1f0c6be2a74c5f8b3e6a7d50c4f218"  # served at /<key>.txt; ping IndexNow after publishing
 REVIEWED_ISO = "2026-12-29"                  # sitemap lastmod for pages; guides carry their own date
+CV_UPLOAD = False                            # True = file upload on /careers/; Web3Forms accepts files only on its Pro plan
 SHOW_PLACEHOLDERS = False  # True lists the missing company details on review builds
 
 def has_page(lang, slug):
-    if slug in ('', 'contact', 'guides', 'laws') or slug in getattr(C[lang], 'LEGAL', {}):
+    if slug in ('', 'contact', 'careers', 'guides', 'laws') or slug in getattr(C[lang], 'LEGAL', {}):
         return True
     if slug.startswith('guides/'):
         return (INS.SRC / lang / (slug.split('/', 1)[1] + '.md')).exists()
@@ -582,47 +583,72 @@ def build_inner(lang, p):
     write(lang, slug, head(lang, p["title"], p["description"], slug, ld) + body + footer(lang))
 
 
-def build_contact(lang):
-    c, ui, k = C[lang], C[lang].UI, C[lang].CONTACT
-    f = ui["form"]
-    opts = "".join(f"<option>{o}</option>" for o in f["stage_opts"])
+def web_form(lang, name, subject, fields, consent, send, ok):
+    f, ptitle = C[lang].UI["form"], C[lang].LEGAL["privacy"]["title"]
+    consent = re.sub(re.escape(ptitle), lambda m: f'<a href="{page_url(lang, "privacy")}">{m.group(0)}</a>', consent, count=1, flags=re.I)
+    return f"""<form class="form" action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data" data-form="{name}">
+      <input type="hidden" name="access_key" value="{WEB3FORMS_KEY}">
+      <input type="hidden" name="subject" value="{subject} ({lang})">
+      <input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off">
+      <label><span>{f['name']}</span><input name="name" required autocomplete="name"></label>
+      <label><span>{f['email']}</span><input name="email" type="email" required autocomplete="email" dir="ltr"></label>
+      {fields}
+      <p class="consent full">{consent}</p>
+      <div class="full form-end"><button class="btn" type="submit" data-sending="{f['sending']}"><span class="btn-label">{send}</span><span class="btn-tile" aria-hidden="true"><span class="btn-arr">{icon('arrow')}</span><span class="btn-arr btn-arr-2">{icon('arrow')}</span></span></button>
+        <p class="form-msg" role="status" data-ok="{esc(ok)}" data-err="{esc((f['err'] + ' ' + EMAIL).strip())}"></p></div>
+    </form>"""
+
+
+def options(items):
+    return "".join(f"<option>{o}</option>" for o in items)
+
+
+def form_page(lang, k, page_type, form, aside_end=""):
+    ui, slug = C[lang].UI, k["slug"]
+    trail = [(ui["home"], page_url(lang)), (k["h1"], page_url(lang, slug))]
+    ld = {"@context": "https://schema.org", "@graph": [org_ld(lang), {"@type": page_type, "url": f"{DOMAIN}{page_url(lang, slug)}"}, crumbs_ld(lang, trail)]}
     steps = "".join(f"<li>{s}</li>" for s in k["aside"])
-    trail = [(ui["home"], page_url(lang)), (k["h1"], page_url(lang, "contact"))]
-    ld = {"@context": "https://schema.org", "@graph": [org_ld(lang), {"@type": "ContactPage", "url": f"{DOMAIN}{page_url(lang, 'contact')}"}, crumbs_ld(lang, trail)]}
-    ptitle = c.LEGAL["privacy"]["title"]
-    consent = re.sub(re.escape(ptitle), lambda m: f'<a href="{page_url(lang, "privacy")}">{m.group(0)}</a>', f["consent"], count=1, flags=re.I)
-    wa = f'<a class="link-arrow" href="https://wa.me/{WHATSAPP}">WhatsApp {icon("arrow")}</a>' if WHATSAPP else ""
     body = f"""<body class="inner contact">
-{nav(lang, 'contact')}
+{nav(lang, slug)}
 <main id="main">
 {inner_hero(lang, k['h1'], k['lede'], None, trail, cta=False)}
 <div class="paper article-wrap">
   <div class="wrap contact-grid">
-    <form class="form" action="https://api.web3forms.com/submit" method="POST" data-form>
-      <input type="hidden" name="access_key" value="{WEB3FORMS_KEY}">
-      <input type="hidden" name="subject" value="Emirates Tax Pro enquiry ({lang})">
-      <input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off">
-      <label><span>{f['name']}</span><input name="name" required autocomplete="name"></label>
-      <label><span>{f['email']}</span><input name="email" type="email" required autocomplete="email" dir="ltr"></label>
-      <label><span>{f['company']}</span><input name="company" autocomplete="organization"></label>
-      <label><span>{f['stage']}</span><select name="stage">{opts}</select></label>
-      <label class="full"><span>{f['message']}</span><textarea name="message" rows="5" required></textarea></label>
-      <p class="consent full">{consent}</p>
-      <div class="full form-end"><button class="btn" type="submit" data-sending="{f['sending']}"><span class="btn-label">{f['send']}</span><span class="btn-tile" aria-hidden="true"><span class="btn-arr">{icon('arrow')}</span><span class="btn-arr btn-arr-2">{icon('arrow')}</span></span></button>
-        <p class="form-msg" role="status" data-ok="{esc(f['ok'])}" data-err="{esc((f['err'] + ' ' + EMAIL).strip())}"></p></div>
-    </form>
+    {form}
     <aside class="contact-aside">
       <h2 class="display-3">{k['aside_h']}</h2>
       <ol class="stepped small">{steps}</ol>
-      {placeholder_html() if SHOW_PLACEHOLDERS else ''}
-      <p class="addr">{ui['office']}{'<br><a href="mailto:' + EMAIL + '">' + EMAIL + '</a>' if EMAIL else ''}{'<br><a href="tel:' + PHONE_TEL + '" dir="ltr">' + PHONE_DISPLAY + '</a>' if PHONE_DISPLAY else ''}</p>
-      {wa}
+      {aside_end}
     </aside>
   </div>
 </div>
 </main>
 """
-    write(lang, "contact", head(lang, k["title"], k["description"], "contact", ld) + body + footer(lang))
+    write(lang, slug, head(lang, k["title"], k["description"], slug, ld) + body + footer(lang))
+
+
+def build_contact(lang):
+    ui, f = C[lang].UI, C[lang].UI["form"]
+    fields = f"""<label><span>{f['company']}</span><input name="company" autocomplete="organization"></label>
+      <label><span>{f['stage']}</span><select name="stage">{options(f["stage_opts"])}</select></label>
+      <label class="full"><span>{f['message']}</span><textarea name="message" rows="5" required></textarea></label>"""
+    end = f"""{placeholder_html() if SHOW_PLACEHOLDERS else ''}
+      <p class="addr">{ui['office']}{'<br><a href="mailto:' + EMAIL + '">' + EMAIL + '</a>' if EMAIL else ''}{'<br><a href="tel:' + PHONE_TEL + '" dir="ltr">' + PHONE_DISPLAY + '</a>' if PHONE_DISPLAY else ''}</p>
+      {f'<a class="link-arrow" href="https://wa.me/{WHATSAPP}">WhatsApp {icon("arrow")}</a>' if WHATSAPP else ""}"""
+    form_page(lang, C[lang].CONTACT, "ContactPage", web_form(lang, "contact", "Emirates Tax Pro enquiry", fields, f["consent"], f["send"], f["ok"]), end)
+
+
+def build_careers(lang):
+    k = C[lang].CAREERS
+    cv = (f"""<label class="full"><span>{k['file']}</span><input type="file" name="attachment" accept=".pdf,.doc,.docx" required aria-describedby="cv-hint"><small id="cv-hint">{k['file_hint']}</small></label>"""
+          if CV_UPLOAD else
+          f"""<label class="full"><span>{k['link']}</span><input type="url" name="cv_link" placeholder="https://" required dir="ltr" aria-describedby="cv-hint"><small id="cv-hint">{k['link_hint']}</small></label>""")
+    fields = f"""<label><span>{k['phone']}</span><input name="phone" type="tel" autocomplete="tel" dir="ltr"></label>
+      <label><span>{k['qual']}</span><select name="qualification" required><option value="">—</option>{options(k["qual_opts"])}</select></label>
+      <label class="full"><span>{k['exp']}</span><select name="uae_tax_experience" required><option value="">—</option>{options(k["exp_opts"])}</select></label>
+      {cv}
+      <label class="full"><span>{k['message']}</span><textarea name="message" rows="5" required></textarea></label>"""
+    form_page(lang, k, "WebPage", web_form(lang, "careers", "Emirates Tax Pro job application", fields, k["consent"], k["send"], k["ok"]))
 
 
 def build_legal(lang, key):
@@ -824,6 +850,7 @@ def main():
         for p in C[lang].PAGES:
             build_inner(lang, p)
         build_contact(lang)
+        build_careers(lang)
         for key in C[lang].LEGAL:
             build_legal(lang, key)
         build_guides(lang)
