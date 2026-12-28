@@ -251,7 +251,8 @@
     addEventListener('pageshow', () => { btn.disabled = false; label.textContent = orig; });
     if (new URLSearchParams(location.search).has('sent')) {
       const msg = $('.form-msg', form); msg.classList.add('ok'); msg.textContent = msg.dataset.ok;
-      msg.scrollIntoView({ block: 'center' });
+      const show = () => msg.scrollIntoView({ block: 'center', behavior: 'instant' });
+      if (document.readyState === 'complete') show(); else addEventListener('load', () => setTimeout(show, 50));
       history.replaceState(null, '', location.pathname);
       window.gtag?.("event", "generate_lead", { form: form.dataset.form });
     }
