@@ -1,0 +1,2462 @@
+[
+ {
+  "id": "law-47-2022",
+  "topic": "corporate-tax",
+  "type": "law",
+  "number": "47",
+  "year": 2022,
+  "title": {
+   "en": "Taxation of Corporations and Businesses (Corporate Tax Law)",
+   "ar": "الضريبة على الشركات والأعمال (قانون ضريبة الشركات)",
+   "ru": "Налогообложение корпораций и бизнеса (Закон о корпоративном налоге)"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Decree-Laws No. 60 of 2023, No. 40 of 2024 and No. 28 of 2025",
+   "ar": "نص موحد يشمل التعديلات بموجب المراسيم بقوانين رقم (60) لسنة 2023 ورقم (40) لسنة 2024 ورقم (28) لسنة 2025",
+   "ru": "Сводный текст с поправками декретов-законов № 60 от 2023 года, № 40 от 2024 года и № 28 от 2025 года"
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-en-v13.1.26.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/01/Federal-Decree-Law-No.-47-of-2022-and-its-amendments-ar-v13.1.26.pdf"
+ },
+ {
+  "id": "law-60-2023",
+  "topic": "corporate-tax",
+  "type": "law",
+  "number": "60",
+  "year": 2023,
+  "title": {
+   "en": "Amendment of the Corporate Tax Law: Top-up Tax on multinational enterprises",
+   "ar": "تعديل قانون ضريبة الشركات: الضريبة التكميلية على المؤسسات متعددة الجنسيات",
+   "ru": "Поправки к Закону о корпоративном налоге: дополнительный налог (Top-up Tax) для международных групп"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Already included in the consolidated Corporate Tax Law",
+   "ar": "مدرج في النص الموحد لقانون ضريبة الشركات",
+   "ru": "Уже включено в сводный текст Закона о корпоративном налоге"
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2023/12/Federal-Decree-Law-No.-60-of-2023-Amending-Certain-Provisions-of-the-Federal-Decree-Law-No.-47-of-2022-on-the-Taxation-of-Corporations-and-Businesses.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2023/12/%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%B1%D9%82%D9%85-60-%D9%84%D8%B3%D9%86%D8%A9-2023-%D8%A8%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A8%D8%B9%D8%B6-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%B1%D9%82%D9%85-47-%D9%84%D8%B3%D9%86%D8%A9-2022.pdf"
+ },
+ {
+  "id": "cd-1-2026",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "1",
+  "year": 2026,
+  "title": {
+   "en": "Exempting certain sports entities from Corporate Tax",
+   "ar": "إعفاء بعض الجهات الرياضية من ضريبة الشركات",
+   "ru": "Освобождение отдельных спортивных организаций от корпоративного налога"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/02/Cabinet-Decision-No.1-of-2026-on-Exempting-Certain-Sports-Entities-from-Corporate-Tax-for-the-Purposes-of-Federal-Decree-Law-en-10.2.26.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/02/Cabinet-Decision-No.1-of-2026-on-Exempting-Certain-Sports-Entities-from-Corporate-Tax-for-the-Purposes-of-Federal-Decree-Law-ar-10.2.26.pdf"
+ },
+ {
+  "id": "cd-194-2026",
+  "topic": "top-up-tax",
+  "type": "cabinet",
+  "number": "194",
+  "year": 2026,
+  "title": {
+   "en": "Amendment of the Top-up Tax rules for multinational enterprises",
+   "ar": "تعديل بعض أحكام الملحق المرفق بقرار فرض الضريبة التكميلية على المؤسسات متعددة الجنسيات",
+   "ru": "Поправки к правилам дополнительного налога (Top-up Tax) для международных групп"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Amends Cabinet Decision No. 142 of 2024",
+   "ar": "يعدل قرار مجلس الوزراء رقم (142) لسنة 2024",
+   "ru": "Вносит изменения в Решение Кабинета министров № 142 от 2024 года"
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/12/Cabinet-Decision-No.-194-of-2026-on-the-Amendment-of-Certain-Provisions-of-Cabinet-Decision-No.-142-of-2024-EN.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/12/Cabinet-Decision-No.-194-of-2026-on-the-Amendment-of-Certain-Provisions-of-Cabinet-Decision-No.-142-of-2024-Ar.pdf"
+ },
+ {
+  "id": "cd-215-2025",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "215",
+  "year": 2025,
+  "title": {
+   "en": "Research and Development Tax Credit",
+   "ar": "الرصيد الضريبي للبحث والتطوير",
+   "ru": "Налоговый кредит на исследования и разработки (R&D)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/03/Cabinet-Decision-No.-215-of-2025-on-Research-Development-Tax-Credit-en.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/03/Cabinet-Decision-No.-215-of-2025-on-Research-Development-Tax-Credit-ar.pdf"
+ },
+ {
+  "id": "cd-63-2025",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "63",
+  "year": 2025,
+  "title": {
+   "en": "Unincorporated partnership treated as a Taxable Person in its own right",
+   "ar": "الائتلاف المشترك الذي يعامل كخاضع للضريبة بحد ذاته",
+   "ru": "Партнерство без образования юридического лица как самостоятельный налогоплательщик"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet%20Decision%20No.%2063%20of%202025%20%20on%20Unincorporated%20Partnership%20That%20is%20Treated%20as%20a%20Taxable%20Person%20in%20Its%20Own%20Right.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet%20Decision%20No.%2063%20of%202025%20%20on%20Unincorporated%20Partnership%20That%20is%20Treated%20as%20a%20Taxable%20Person%20in%20Its%20Own%20RightAr.pdf"
+ },
+ {
+  "id": "cd-55-2025",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "55",
+  "year": 2025,
+  "title": {
+   "en": "Exempting certain persons from Corporate Tax",
+   "ar": "إعفاء بعض الأشخاص من ضريبة الشركات",
+   "ru": "Освобождение отдельных лиц от корпоративного налога"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Cabient-Decision-No-55-of-2025.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2025/06/%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%B1%D9%82%D9%85-55-%D9%84%D8%B3%D9%86%D8%A9-2025-%D8%A8%D8%A5%D8%B9%D9%81%D8%A7%D8%A1-%D8%A8%D8%B9%D8%B6-%D8%A7%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5-%D9%85%D9%86-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D9%84%D8%A3%D8%BA%D8%B1%D8%A7%D8%B6-%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-1.pdf"
+ },
+ {
+  "id": "cd-35-2025",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "35",
+  "year": 2025,
+  "title": {
+   "en": "Non-Resident Person's nexus in the State",
+   "ar": "تحديد صلة الشخص غير المقيم في الدولة",
+   "ru": "Налоговая связь (nexus) нерезидента с ОАЭ"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces Cabinet Decision No. 56 of 2023",
+   "ar": "يحل محل قرار مجلس الوزراء رقم (56) لسنة 2023",
+   "ru": "Заменяет Решение Кабинета министров № 56 от 2023 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-35-of-2025-on-Determination-of-a-Non-Resident-Persons-Nexus-in-the-State.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-35-of-2025-on-Determination-of-a-Non-Resident-Persons-Nexus-in-the-State-AR.pdf"
+ },
+ {
+  "id": "cd-34-2025",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "34",
+  "year": 2025,
+  "title": {
+   "en": "Qualifying Investment Funds and Qualifying Limited Partnerships",
+   "ar": "صناديق الاستثمار المؤهلة والشراكات المحدودة المؤهلة",
+   "ru": "Квалифицированные инвестиционные фонды и квалифицированные товарищества с ограниченной ответственностью"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces Cabinet Decision No. 81 of 2023",
+   "ar": "يحل محل قرار مجلس الوزراء رقم (81) لسنة 2023",
+   "ru": "Заменяет Решение Кабинета министров № 81 от 2023 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-34-of-2025-0On-Qualifying-Investment-Funds-and-Qualifying-Limited-Partnerships.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-34-of-2025-0On-Qualifying-Investment-Funds-and-Qualifying-Limited-Partnerships-AR.pdf"
+ },
+ {
+  "id": "cd-142-2024",
+  "topic": "top-up-tax",
+  "type": "cabinet",
+  "number": "142",
+  "year": 2024,
+  "title": {
+   "en": "Top-up Tax on multinational enterprises",
+   "ar": "فرض الضريبة التكميلية على المؤسسات متعددة الجنسيات",
+   "ru": "Дополнительный налог (Top-up Tax) для международных групп"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Amended by Cabinet Decision No. 194 of 2026. Read the two together",
+   "ar": "معدل بموجب قرار مجلس الوزراء رقم (194) لسنة 2026، ويُقرأ القراران معاً",
+   "ru": "Изменено Решением Кабинета министров № 194 от 2026 года. Документы следует читать вместе"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Cabinet-Decision-No-142-of-2024-on-Top-up-Tax-on-MNEs.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Cabinet-Decision-No-142-of-2024-on-Top-up-Tax-on-MNEs-Ar.pdf"
+ },
+ {
+  "id": "cd-10-2024",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "10",
+  "year": 2024,
+  "title": {
+   "en": "Amendment of the administrative penalties for Corporate Tax violations",
+   "ar": "تعديل الغرامات الإدارية للمخالفات المرتبطة بتطبيق قانون ضريبة الشركات",
+   "ru": "Поправки к административным штрафам за нарушения по корпоративному налогу"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Amends Cabinet Decision No. 75 of 2023. Official text in Arabic only",
+   "ar": "يعدل قرار مجلس الوزراء رقم (75) لسنة 2023",
+   "ru": "Вносит изменения в Решение Кабинета министров № 75 от 2023 года. Официальный текст только на арабском"
+  },
+  "url_en": "",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2024/02/%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%B1%D9%82%D9%85-10-%D9%84%D8%B3%D9%86%D8%A9-2024.pdf"
+ },
+ {
+  "id": "cd-100-2023",
+  "topic": "free-zones",
+  "type": "cabinet",
+  "number": "100",
+  "year": 2023,
+  "title": {
+   "en": "Qualifying Income for the Qualifying Free Zone Person",
+   "ar": "تحديد الدخل المؤهل للشخص المؤهل القائم في المنطقة الحرة",
+   "ru": "Квалифицируемый доход квалифицированного лица свободной зоны"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces Cabinet Decision No. 55 of 2023",
+   "ar": "يحل محل قرار مجلس الوزراء رقم (55) لسنة 2023",
+   "ru": "Заменяет Решение Кабинета министров № 55 от 2023 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Cabinet%20Decision%20No.%20100%20of%202023%20on%20Determining%20Qualifying%20Income%20for%20the%20Qualifying%20Free%20Zone%20Person%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Cabinet%20Decision%20No.%20100%20of%202023%20on%20Determining%20Qualifying%20Income%20for%20the%20Qualifying%20Free%20Zone%20Person%20-%20for%20publishing%20Arabic.pdf"
+ },
+ {
+  "id": "cd-75-2023",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "75",
+  "year": 2023,
+  "title": {
+   "en": "Administrative penalties for Corporate Tax violations",
+   "ar": "الغرامات الإدارية للمخالفات المرتبطة بتطبيق قانون ضريبة الشركات",
+   "ru": "Административные штрафы за нарушения по корпоративному налогу"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text, includes amendments by Cabinet Decision No. 10 of 2024",
+   "ar": "نص موحد يشمل التعديلات بموجب قرار مجلس الوزراء رقم (10) لسنة 2024",
+   "ru": "Сводный текст с поправками Решения Кабинета министров № 10 от 2024 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Cabinet%20Decision%20No.%2075%20of%202023%20and%20amendments%20-%20For%20Publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Cabinet%20Decision%20No.%2075%20of%202023%20and%20amendments%20-%20For%20Publishing%20arabic.pdf"
+ },
+ {
+  "id": "cd-81-2023",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "81",
+  "year": 2023,
+  "title": {
+   "en": "Conditions for Qualifying Investment Funds",
+   "ar": "شروط صناديق الاستثمار المؤهلة",
+   "ru": "Условия для квалифицированных инвестиционных фондов"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Cabinet Decision No. 34 of 2025",
+   "ar": "حل محله قرار مجلس الوزراء رقم (34) لسنة 2025",
+   "ru": "Заменено Решением Кабинета министров № 34 от 2025 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/CD%2081%2018-12-2023/Cabinet%20Decision%20No.%2081%20of%202023%20on%20Conditions%20for%20Qualifying%20Investment%20Funds%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/CD%2081%2018-12-2023/Ar-CD81.pdf"
+ },
+ {
+  "id": "cd-56-2023",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "56",
+  "year": 2023,
+  "title": {
+   "en": "Non-Resident Person's nexus in the State",
+   "ar": "تحديد صلة الشخص غير المقيم في الدولة",
+   "ru": "Налоговая связь (nexus) нерезидента с ОАЭ"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Cabinet Decision No. 35 of 2025",
+   "ar": "حل محله قرار مجلس الوزراء رقم (35) لسنة 2025",
+   "ru": "Заменено Решением Кабинета министров № 35 от 2025 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Cabinet%20Decision%20No.%2056%20of%202023%20on%20Determination%20of%20a%20Non-Resident%20Persons%20Nexus%20in%20the%20State%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Arabic/Cabinet%20Decision%20No.%2056%20of%202023%20on%20Determination%20of%20a%20Non-Resident%20Persons%20Nexus%20in%20the%20State%20-%20for%20publishing%20Arabic.pdf"
+ },
+ {
+  "id": "cd-55-2023",
+  "topic": "free-zones",
+  "type": "cabinet",
+  "number": "55",
+  "year": 2023,
+  "title": {
+   "en": "Qualifying Income for the Qualifying Free Zone Person",
+   "ar": "تحديد الدخل المؤهل للشخص المؤهل القائم في المنطقة الحرة",
+   "ru": "Квалифицируемый доход квалифицированного лица свободной зоны"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Cabinet Decision No. 100 of 2023",
+   "ar": "حل محله قرار مجلس الوزراء رقم (100) لسنة 2023",
+   "ru": "Заменено Решением Кабинета министров № 100 от 2023 года"
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2023/06/Cabinet-Decision-No.-55-of-2023-on-Qualifying-Income.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2023/06/%D9%82%D8%B1%D8%A7%D8%B1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%B1%D9%82%D9%85-55-%D9%84%D8%B3%D9%86%D8%A9-2023-%D8%A8%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D9%85%D8%A4%D9%87%D9%84-%D9%84%D9%84%D8%B4%D8%AE%D8%B5-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%AD%D8%B1%D8%A9.pdf"
+ },
+ {
+  "id": "cd-49-2023",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "49",
+  "year": 2023,
+  "title": {
+   "en": "Business activities of natural persons subject to Corporate Tax",
+   "ar": "فئات الأعمال أو أنشطة الأعمال التي يمارسها الشخص الطبيعي الخاضعة لضريبة الشركات",
+   "ru": "Виды деятельности физических лиц, облагаемые корпоративным налогом"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/3/Cabinet%20Decision%20No.%2049%20of%202023%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/3/Arabic49Cabinet.pdf"
+ },
+ {
+  "id": "cd-37-2023",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "37",
+  "year": 2023,
+  "title": {
+   "en": "Qualifying Public Benefit Entities",
+   "ar": "جهات النفع العام المؤهلة",
+   "ru": "Квалифицированные общественно полезные организации"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. The list of entities is updated by later Cabinet Decisions",
+   "ar": "نص موحد. تُحدَّث قائمة الجهات بقرارات لاحقة من مجلس الوزراء",
+   "ru": "Сводный текст. Список организаций обновляется последующими решениями Кабинета министров"
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-37-of-2023-Regarding-the-Qualifying-Public-Benefit-Entities-September-2026_EN.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-37-of-2023-Regarding-the-Qualifying-Public-Benefit-Entities-September-2026_AR.pdf"
+ },
+ {
+  "id": "cd-116-2022",
+  "topic": "corporate-tax",
+  "type": "cabinet",
+  "number": "116",
+  "year": 2022,
+  "title": {
+   "en": "Annual income subject to Corporate Tax (rate threshold)",
+   "ar": "تحديد مبلغ الدخل السنوي الخاضع لضريبة الشركات",
+   "ru": "Сумма годового дохода, облагаемого корпоративным налогом"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Cabinet%20Decision%20No.%20116%20of%202022%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Cabinet%20Decision%20No.%20116%20of%202022%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "cd-85-2022",
+  "topic": "tax-residency",
+  "type": "cabinet",
+  "number": "85",
+  "year": 2022,
+  "title": {
+   "en": "Determination of tax residency",
+   "ar": "تحديد الموطن الضريبي",
+   "ru": "Определение налогового резидентства"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Cabinet%20Decision%2085%20of%202022%20-%20For%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Cabinet%20Decision%2085%20of%202022%20-%20For%20publishing%20Ar.pdf"
+ },
+ {
+  "id": "cd-44-2020",
+  "topic": "transfer-pricing",
+  "type": "cabinet",
+  "number": "44",
+  "year": 2020,
+  "title": {
+   "en": "Country-by-Country Reports of multinational groups",
+   "ar": "تنظيم التقارير المقدمة من الشركات متعددة الجنسيات",
+   "ru": "Страновые отчеты (CbCR) международных групп"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2022/08/CabinetDecisionno44of2020onMultinationalCompanies.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2022/08/%D9%82%D8%B1%D8%A7%D8%B1%D9%85%D8%AC%D9%84%D8%B3%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A144%D9%84%D8%B3%D9%86%D8%A92020-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA%D9%85%D8%AA%D8%B9%D8%AF%D8%AF%D8%A9%D8%A7%D9%84%D8%AC%D9%86%D8%B3%D9%8A%D8%A7%D8%AA-1.pdf"
+ },
+ {
+  "id": "md-133-2026",
+  "topic": "top-up-tax",
+  "type": "ministerial",
+  "number": "133",
+  "year": 2026,
+  "title": {
+   "en": "Entities required to file the Pillar Two Information Return",
+   "ar": "الكيانات الملزمة بتقديم إقرار معلومات الركيزة الثانية",
+   "ru": "Организации, обязанные подавать информационную декларацию Pillar Two"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No133-of-2026-on-Pillar-Two-Information-Return-EN.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No-133-of-2026-on-Pillar-Two-Information-Return-AR.pdf"
+ },
+ {
+  "id": "md-131-2026",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "131",
+  "year": 2026,
+  "title": {
+   "en": "Amendment of Small Business Relief",
+   "ar": "تعديل بعض أحكام تسهيلات الأعمال الصغيرة",
+   "ru": "Поправки к льготе для малого бизнеса (Small Business Relief)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Amends Ministerial Decision No. 73 of 2023",
+   "ar": "يعدل القرار الوزاري رقم (73) لسنة 2023",
+   "ru": "Вносит изменения в Министерское решение № 73 от 2023 года"
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-EN.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/08/Ministerial-Decision-No.-131-of-2026-Amending-Certain-Provisions-of-Ministerial-Decision-No.-73-of-2023-on-Small-Business-Relief-for-the-Purposes-of-Federal-Decree-Law-No.-47-of-2022-AR.pdf"
+ },
+ {
+  "id": "md-96-2026",
+  "topic": "top-up-tax",
+  "type": "ministerial",
+  "number": "96",
+  "year": 2026,
+  "title": {
+   "en": "Commentary and Agreed Administrative Guidance for Top-up Tax",
+   "ar": "الشروحات والإرشادات الإدارية المتفق عليها لأغراض الضريبة التكميلية",
+   "ru": "Комментарии и согласованные административные руководства по дополнительному налогу (Top-up Tax)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces Ministerial Decision No. 88 of 2025",
+   "ar": "يحل محل القرار الوزاري رقم (88) لسنة 2025",
+   "ru": "Заменяет Министерское решение № 88 от 2025 года"
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/06/Ministerial-Decision-No.-96-of-2026-on-the-Commentary-and-Agreed-Administrative-Guidance-for-the-Purposes-of-Cabinet-Decision-No.-142-of-2024-on-the-Imposition-of-Top-Up-Tax-on-Multinational-Enterprises-en.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/06/Ministerial-Decision-No.-96-of-2026-on-the-Commentary-and-Agreed-Administrative-Guidance-for-the-Purposes-of-Cabinet-Decision-No.-142-of-2024-on-the-Imposition-of-Top-Up-Tax-on-Multinational-Enterprises-ar.pdf"
+ },
+ {
+  "id": "md-24-2026",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "24",
+  "year": 2026,
+  "title": {
+   "en": "Implementation of the Research and Development Tax Credit",
+   "ar": "تنفيذ بعض أحكام الرصيد الضريبي للبحث والتطوير",
+   "ru": "Применение налогового кредита на исследования и разработки (R&D)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/03/Ministerial-Decision-No.-24-of-2026-on-the-Implementation-of-Certain-Provisions-of-Cabinet-Decision-No.-215-of-2025-on-Research-Development-Tax-Credit-en.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/03/Ministerial-Decision-No.-24-of-2026-on-the-Implementation-of-Certain-Provisions-of-Cabinet-Decision-No.-215-of-2025-on-Research-Development-Tax-Credit-ar.pdf"
+ },
+ {
+  "id": "md-336-2025",
+  "topic": "free-zones",
+  "type": "ministerial",
+  "number": "336",
+  "year": 2025,
+  "title": {
+   "en": "Competent authority for the qualifying activities rules",
+   "ar": "تحديد سلطة مختصة لأغراض قرار الأنشطة المؤهلة والأنشطة المستبعدة",
+   "ru": "Компетентный орган для целей правил о квалифицируемых видах деятельности"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/02/Ministerial-Decision-No.-336-of-2025-on-the-Specification-of-a-Competent-Authority-for-the-Purposes-of-Ministerial-Decision-No.-229-of-2025_-En.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/02/Ministerial-Decision-No.-336-of-2025-on-the-Specification-of-a-Competent-Authority-for-the-Purposes-of-Ministerial-Decision-No.-229-of-2025_-Ar.pdf"
+ },
+ {
+  "id": "md-230-2025",
+  "topic": "free-zones",
+  "type": "ministerial",
+  "number": "230",
+  "year": 2025,
+  "title": {
+   "en": "Recognised price reporting agencies",
+   "ar": "تحديد الجهات المعتمدة لإعداد تقارير الأسعار",
+   "ru": "Признанные ценовые агентства"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/MD-230-of-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/MD-230-of-2025-Ar.pdf"
+ },
+ {
+  "id": "md-229-2025",
+  "topic": "free-zones",
+  "type": "ministerial",
+  "number": "229",
+  "year": 2025,
+  "title": {
+   "en": "Qualifying Activities and Excluded Activities",
+   "ar": "الأنشطة المؤهلة والأنشطة المستبعدة",
+   "ru": "Квалифицируемые и исключенные виды деятельности"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces Ministerial Decision No. 265 of 2023",
+   "ar": "يحل محل القرار الوزاري رقم (265) لسنة 2023",
+   "ru": "Заменяет Министерское решение № 265 от 2023 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/MD-No-229.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/MD-No-229-Ar.pdf"
+ },
+ {
+  "id": "md-173-2025",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "173",
+  "year": 2025,
+  "title": {
+   "en": "Depreciation adjustments for investment properties held at fair value",
+   "ar": "تعديلات الاستهلاك للعقارات الاستثمارية المحتفظ بها بالقيمة العادلة",
+   "ru": "Корректировки амортизации инвестиционной недвижимости, учитываемой по справедливой стоимости"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial-Decision-No-173-of-2025.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2025/07/%D9%82%D8%B1%D8%A7%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D9%8A-%D8%B1%D9%82%D9%85-173-%D9%84%D8%B3%D9%86%D8%A9-2025-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83-%D9%84%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%81%D8%B8-%D8%A8%D9%87%D8%A7-%D8%A8%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D8%AF%D9%84%D8%A9-%D9%84%D8%A3%D8%BA%D8%B1%D8%A7%D8%B6-%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%B1%D9%82%D9%85.pdf"
+ },
+ {
+  "id": "md-96-2025",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "96",
+  "year": 2025,
+  "title": {
+   "en": "Conditions to exempt certain Real Estate Investment Trusts",
+   "ar": "شروط إعفاء بعض صناديق الاستثمار العقاري من ضريبة الشركات",
+   "ru": "Условия освобождения отдельных фондов недвижимости (REIT) от корпоративного налога"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/MD-No-96-of-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/MD-No-96-of-2025-AR.pdf"
+ },
+ {
+  "id": "md-88-2025",
+  "topic": "top-up-tax",
+  "type": "ministerial",
+  "number": "88",
+  "year": 2025,
+  "title": {
+   "en": "Commentary and Agreed Administrative Guidance for Top-up Tax",
+   "ar": "الشروحات والإرشادات الإدارية المتفق عليها لأغراض الضريبة التكميلية",
+   "ru": "Комментарии и согласованные административные руководства по дополнительному налогу (Top-up Tax)"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Ministerial Decision No. 96 of 2026",
+   "ar": "حل محله القرار الوزاري رقم (96) لسنة 2026",
+   "ru": "Заменено Министерским решением № 96 от 2026 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Ministerial-Decision-No-88-of-2025-on-the-Commentary-and-Agreed-Administrative-Guidance.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Ministerial-Decision-No-88-of-2025-on-the-Commentary-and-Agreed-Administrative-Guidance-Ar.pdf"
+ },
+ {
+  "id": "md-84-2025",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "84",
+  "year": 2025,
+  "title": {
+   "en": "Audited financial statements",
+   "ar": "القوائم المالية المدققة",
+   "ru": "Аудированная финансовая отчетность"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces Ministerial Decision No. 82 of 2023",
+   "ar": "يحل محل القرار الوزاري رقم (82) لسنة 2023",
+   "ru": "Заменяет Министерское решение № 82 от 2023 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/MD-No-84-of-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/MD-No-84-of-2025-AR.pdf"
+ },
+ {
+  "id": "md-302-2024",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "302",
+  "year": 2024,
+  "title": {
+   "en": "Participation Exemption and Foreign Permanent Establishment Exemption",
+   "ar": "إعفاء المشاركة والمنشأة الدائمة الأجنبية",
+   "ru": "Освобождение доходов от участия и иностранных постоянных представительств"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces Ministerial Decision No. 116 of 2023",
+   "ar": "يحل محل القرار الوزاري رقم (116) لسنة 2023",
+   "ru": "Заменяет Министерское решение № 116 от 2023 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Ministerial-Decision-No-302-of-2024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Ministerial-Decision-No-302-of-2024-Ar.pdf"
+ },
+ {
+  "id": "md-301-2024",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "301",
+  "year": 2024,
+  "title": {
+   "en": "Tax Group",
+   "ar": "المجموعة الضريبية",
+   "ru": "Налоговая группа"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces Ministerial Decision No. 125 of 2023",
+   "ar": "يحل محل القرار الوزاري رقم (125) لسنة 2023",
+   "ru": "Заменяет Министерское решение № 125 от 2023 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Ministerial-Decision-No-301-of-2024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Ministerial-Decision-No-301-of-2024-ar.pdf"
+ },
+ {
+  "id": "md-261-2024",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "261",
+  "year": 2024,
+  "title": {
+   "en": "Unincorporated Partnership, Foreign Partnership and Family Foundation",
+   "ar": "الائتلاف المشترك والشراكة الأجنبية والمؤسسة العائلية",
+   "ru": "Партнерство без образования юридического лица, иностранное партнерство и семейный фонд"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces Ministerial Decision No. 127 of 2023",
+   "ar": "يحل محل القرار الوزاري رقم (127) لسنة 2023",
+   "ru": "Заменяет Министерское решение № 127 от 2023 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial-Decision-No-261-of-2024-en.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial-Decision-No-261-of-2024-ar.pdf"
+ },
+ {
+  "id": "md-265-2023",
+  "topic": "free-zones",
+  "type": "ministerial",
+  "number": "265",
+  "year": 2023,
+  "title": {
+   "en": "Qualifying Activities and Excluded Activities",
+   "ar": "الأنشطة المؤهلة والأنشطة المستبعدة",
+   "ru": "Квалифицируемые и исключенные виды деятельности"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Ministerial Decision No. 229 of 2025",
+   "ar": "حل محله القرار الوزاري رقم (229) لسنة 2025",
+   "ru": "Заменено Министерским решением № 229 от 2025 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/MD-No-265-of-2023-Regarding-Qualifying-Activities-and-Excluded-Activities-amend.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/MD-No-265-of-2023-Regarding-Qualifying-Activities-and-Excluded-Activities-ar.pdf"
+ },
+ {
+  "id": "md-247-2023",
+  "topic": "tax-residency",
+  "type": "ministerial",
+  "number": "247",
+  "year": 2023,
+  "title": {
+   "en": "Tax Residency Certificate for the purposes of international agreements",
+   "ar": "إصدار شهادة الموطن الضريبي لأغراض الاتفاقيات الدولية",
+   "ru": "Сертификат налогового резидентства для целей международных соглашений"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Ministerial%20Decision%20No.%20247%20of%202023%20on%20Issuance%20of%20Tax%20Residency%20Certificate%20.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Ministerial%20Decision%20No.%20247%20of%202023%20on%20Issuance%20of%20Tax%20Residency%20Certificate%20AR%20.pdf"
+ },
+ {
+  "id": "md-139-2023",
+  "topic": "free-zones",
+  "type": "ministerial",
+  "number": "139",
+  "year": 2023,
+  "title": {
+   "en": "Qualifying Activities and Excluded Activities",
+   "ar": "الأنشطة المؤهلة والأنشطة المستبعدة",
+   "ru": "Квалифицируемые и исключенные виды деятельности"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Ministerial Decision No. 265 of 2023",
+   "ar": "حل محله القرار الوزاري رقم (265) لسنة 2023",
+   "ru": "Заменено Министерским решением № 265 от 2023 года"
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2023/06/Ministerial-Decision-No.-139-of-2023-Regarding-Qualifying-Activities-and-Excluded-Activities.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2023/06/%D9%82%D8%B1%D8%A7%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D9%8A-%D8%B1%D9%82%D9%85-139-%D9%84%D8%B3%D9%86%D8%A9-2023%D9%85-%D9%81%D9%8A-%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D9%87%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%A8%D8%B9%D8%AF%D8%A9.pdf"
+ },
+ {
+  "id": "md-134-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "134",
+  "year": 2023,
+  "title": {
+   "en": "General rules for determining Taxable Income",
+   "ar": "القواعد العامة لتحديد الدخل الخاضع للضريبة",
+   "ru": "Общие правила определения налогооблагаемого дохода"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%20134%20of%202023%20on%20the%20General%20Rules%20for%20Determining%20Taxable%20Income%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%20134%20of%202023%20on%20the%20General%20Rules%20for%20Determining%20Taxable%20Income%20-%20for%20publishing%20Arabic.pdf"
+ },
+ {
+  "id": "md-133-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "133",
+  "year": 2023,
+  "title": {
+   "en": "Business Restructuring Relief",
+   "ar": "تسهيلات إعادة هيكلة الأعمال",
+   "ru": "Льгота при реструктуризации бизнеса"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%20133%20of%202023%20on%20Business%20Restructuring%20Relief%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%20133%20of%202023%20on%20Business%20Restructuring%20Relief%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "md-132-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "132",
+  "year": 2023,
+  "title": {
+   "en": "Transfers within a Qualifying Group",
+   "ar": "النقل داخل المجموعة المؤهلة",
+   "ru": "Передача активов внутри квалифицированной группы"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%20132%20of%202023%20on%20Transfers%20Within%20a%20Qualifying%20Group%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%20132%20of%202023%20on%20Transfers%20Within%20a%20Qualifying%20Group%20-%20for%20publishing%20Arabic.pdf"
+ },
+ {
+  "id": "md-127-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "127",
+  "year": 2023,
+  "title": {
+   "en": "Unincorporated Partnership, Foreign Partnership and Family Foundation",
+   "ar": "الائتلاف المشترك والشراكة الأجنبية والمؤسسة العائلية",
+   "ru": "Партнерство без образования юридического лица, иностранное партнерство и семейный фонд"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Ministerial Decision No. 261 of 2024",
+   "ar": "حل محله القرار الوزاري رقم (261) لسنة 2024",
+   "ru": "Заменено Министерским решением № 261 от 2024 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%20127%20of%202023%20on%20Unincorporated%20Partnership%20Foreign%20Partnership%20and%20Family%20Foundation%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%20127%20of%202023%20on%20Unincorporated%20Partnership%20Foreign%20Partnership%20and%20Family%20Foundation%20-%20for%20publishing%20Arabic.pdf"
+ },
+ {
+  "id": "md-126-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "126",
+  "year": 2023,
+  "title": {
+   "en": "General Interest Deduction Limitation Rule",
+   "ar": "القاعدة العامة لقيود خصم الفائدة",
+   "ru": "Общее правило ограничения вычета процентов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2023/Ministerial%20Decision%20No.%20126%20of%202023%20on%20the%20General%20Interest%20Deduction%20Limitation%20Rule%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2023/Ministerial%20Decision%20No.%20126%20of%202023%20on%20the%20General%20Interest%20Deduction%20Limitation%20Rule%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "md-125-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "125",
+  "year": 2023,
+  "title": {
+   "en": "Tax Group",
+   "ar": "المجموعة الضريبية",
+   "ru": "Налоговая группа"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Ministerial Decision No. 301 of 2024",
+   "ar": "حل محله القرار الوزاري رقم (301) لسنة 2024",
+   "ru": "Заменено Министерским решением № 301 от 2024 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%20125%20of%202023%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%20125%20of%202023%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "md-120-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "120",
+  "year": 2023,
+  "title": {
+   "en": "Adjustments under the transitional rules",
+   "ar": "التعديلات بموجب الأحكام الانتقالية",
+   "ru": "Корректировки по переходным правилам"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2023/Ministerial%20Decision%20No.%20120%20of%202023%20on%20the%20Adjustments%20Under%20the%20Transitional%20Rules%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2023/Ministerial%20Decision%20No.%20120%20of%202023%20on%20the%20Adjustments%20Under%20the%20Transitional%20Rules%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "md-116-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "116",
+  "year": 2023,
+  "title": {
+   "en": "Participation Exemption",
+   "ar": "إعفاء المشاركة",
+   "ru": "Освобождение доходов от участия"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Ministerial Decision No. 302 of 2024",
+   "ar": "حل محله القرار الوزاري رقم (302) لسنة 2024",
+   "ru": "Заменено Министерским решением № 302 от 2024 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/6/Ministerial%20Decision%20No.%20116%20of%202023%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/6/ArabicNo116.pdf"
+ },
+ {
+  "id": "md-115-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "115",
+  "year": 2023,
+  "title": {
+   "en": "Private pension funds and private social security funds",
+   "ar": "صناديق المعاشات الخاصة وصناديق التأمينات الاجتماعية الخاصة",
+   "ru": "Частные пенсионные фонды и частные фонды социального обеспечения"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/7/Ministerial%20Decision%20No.%20115%20of%202023%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/7/ArabicNo115.pdf"
+ },
+ {
+  "id": "md-114-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "114",
+  "year": 2023,
+  "title": {
+   "en": "Accounting standards and methods",
+   "ar": "المعايير والطرق المحاسبية",
+   "ru": "Стандарты и методы бухгалтерского учета"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/5/Ministerial%20Decision%20No.%20114%20of%202023%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/5/ArabicNo114.pdf"
+ },
+ {
+  "id": "md-105-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "105",
+  "year": 2023,
+  "title": {
+   "en": "Conditions for continuing or ceasing to be an Exempt Person",
+   "ar": "شروط استمرار اعتبار الشخص كشخص معفى أو توقف اعتباره كشخص معفى",
+   "ru": "Условия сохранения или утраты статуса освобожденного лица"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/09-06-2023/Ministerial%20Decision%20No.%20105%20of%202023%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/09-06-2023/Ministerial%20Decision%20No105Arabic.pdf"
+ },
+ {
+  "id": "md-97-2023",
+  "topic": "transfer-pricing",
+  "type": "ministerial",
+  "number": "97",
+  "year": 2023,
+  "title": {
+   "en": "Transfer pricing documentation",
+   "ar": "متطلبات الاحتفاظ بمستندات التسعير التحويلي",
+   "ru": "Документация по трансфертному ценообразованию"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/2/Ministerial%20Decision%20No.%2097%20of%202023%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/2/ArabicNo97.pdf"
+ },
+ {
+  "id": "md-83-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "83",
+  "year": 2023,
+  "title": {
+   "en": "When a natural person's presence does not create a Permanent Establishment",
+   "ar": "شروط عدم اعتبار وجود شخص طبيعي في الدولة منشأة دائمة للشخص غير المقيم",
+   "ru": "Когда присутствие физического лица не создает постоянного представительства"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%2083%20of%202023%20-%20%20for%20publishing%2001-06-2023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%2083%20of%202023%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "md-82-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "82",
+  "year": 2023,
+  "title": {
+   "en": "Taxable Persons required to prepare audited financial statements",
+   "ar": "الخاضعون للضريبة الملزمون بإعداد قوائم مالية مدققة",
+   "ru": "Налогоплательщики, обязанные готовить аудированную финансовую отчетность"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Ministerial Decision No. 84 of 2025",
+   "ar": "حل محله القرار الوزاري رقم (84) لسنة 2025",
+   "ru": "Заменено Министерским решением № 84 от 2025 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%2082%20of%202023%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%2082%20of%202023%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "md-73-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "73",
+  "year": 2023,
+  "title": {
+   "en": "Small Business Relief",
+   "ar": "تسهيلات الأعمال الصغيرة",
+   "ru": "Льгота для малого бизнеса (Small Business Relief)"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Amended by Ministerial Decision No. 131 of 2026. Read the two together",
+   "ar": "معدل بموجب القرار الوزاري رقم (131) لسنة 2026، ويُقرأ القراران معاً",
+   "ru": "Изменено Министерским решением № 131 от 2026 года. Документы следует читать вместе"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%2073%20of%202023%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%2073%20of%202023%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "md-68-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "68",
+  "year": 2023,
+  "title": {
+   "en": "Government Entity businesses treated as a single Taxable Person",
+   "ar": "معاملة أعمال الجهة الحكومية كشخص واحد خاضع للضريبة",
+   "ru": "Виды деятельности государственной организации как единый налогоплательщик"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/4/Ministerial%20Decision%20No.%2068%20of%202023%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/4/ArabicNo68.pdf"
+ },
+ {
+  "id": "md-43-2023",
+  "topic": "corporate-tax",
+  "type": "ministerial",
+  "number": "43",
+  "year": 2023,
+  "title": {
+   "en": "Exception from Corporate Tax registration",
+   "ar": "الاستثناء من التسجيل الضريبي",
+   "ru": "Исключения из обязанности регистрации по корпоративному налогу"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/Ministerial%20Decision%20No.%2043%20of%202023%20-%20to%20publish.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/05-06-2023/Arabic-No43.pdf"
+ },
+ {
+  "id": "md-27-2023",
+  "topic": "tax-residency",
+  "type": "ministerial",
+  "number": "27",
+  "year": 2023,
+  "title": {
+   "en": "Implementation of the tax residency rules",
+   "ar": "تنفيذ بعض أحكام قرار تحديد الموطن الضريبي",
+   "ru": "Применение правил определения налогового резидентства"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%2027%20of%202023%20-%20For%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/Ministerial%20Decision%20No.%2027%20of%202023%20-%20For%20publishing%20Arabic.pdf"
+ },
+ {
+  "id": "dir-9-2026",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "9",
+  "year": 2026,
+  "title": {
+   "en": "Directive: Revenue and turnover in transactions with Related Parties",
+   "ar": "توجيه معاملات ضريبية: الإيرادات والعائدات المتعلقة بالمعاملات التي تتم مع أطراف مرتبطة",
+   "ru": "Директива FTA: выручка и оборот по сделкам со связанными сторонами"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-09%20-%20%20CT%20-%20Revenue%20and%20Turnover%20for%20transactions%20with%20Related%20Parties.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-09%20-%20%20CT%20-%20Revenue%20and%20Turnover%20for%20transactions%20with%20Related%20Parties.pdf"
+ },
+ {
+  "id": "fta-15-2026",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "15",
+  "year": 2026,
+  "title": {
+   "en": "Provisions on exemption from Corporate Tax",
+   "ar": "أحكام الإعفاء من ضريبة الشركات",
+   "ru": "Положения об освобождении от корпоративного налога"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces FTA Decision No. 7 of 2023",
+   "ar": "يحل محل قرار الهيئة رقم (7) لسنة 2023",
+   "ru": "Заменяет Решение FTA № 7 от 2023 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTADecisionNo15Of2026onProvisionsonExemptionFromCorporateTax.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTADecisionNo15Of2026onProvisionsonExemptionFromCorporateTaxAr.pdf"
+ },
+ {
+  "id": "fta-12-2026",
+  "topic": "top-up-tax",
+  "type": "fta-decision",
+  "number": "12",
+  "year": 2026,
+  "title": {
+   "en": "Registration and deregistration of entities for Top-up Tax",
+   "ar": "متطلبات تسجيل وإلغاء تسجيل الكيانات لأغراض الضريبة التكميلية",
+   "ru": "Регистрация и снятие с учета организаций по дополнительному налогу (Top-up Tax)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/FTA%20Decision%20No.%2012%20of%202026%20on%20Registration%20and%20Deregistration%20Timelines%20-%2008%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA%20Decision%20No.%2012%20of%202026%20on%20Registration%20and%20Deregistration%20Timelines%20-%2008%202026-Arabic.pdf"
+ },
+ {
+  "id": "fta-6-2026",
+  "topic": "free-zones",
+  "type": "fta-decision",
+  "number": "6",
+  "year": 2026,
+  "title": {
+   "en": "Additional compliance procedures for the Qualifying Free Zone Person",
+   "ar": "الإجراءات الإضافية لامتثال الأشخاص المؤهلين القائمين في المنطقة الحرة",
+   "ru": "Дополнительные процедуры соблюдения требований для квалифицированного лица свободной зоны"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA%20Decision%20No.%206%20of%202026%20on%20Determining%20the%20Additional%20Procedures%20for%20the%20Compliance%20of%20QFZP%20-%20for%20publishing%20-%2007%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA%20Decision%20No.%206%20of%202026%20on%20Determining%20the%20Additional%20Procedures%20for%20the%20Compliance%20of%20QFZP%20-%20for%20publishing%20-%2007%202026-Arabic.pdf"
+ },
+ {
+  "id": "fta-8-2025",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "8",
+  "year": 2025,
+  "title": {
+   "en": "Tax compliance timelines for Qualifying Investment Funds and their investors",
+   "ar": "متطلبات الامتثال الضريبي لصناديق الاستثمار المؤهلة والمستثمرين فيها",
+   "ru": "Сроки соблюдения налоговых требований для квалифицированных инвестиционных фондов и их инвесторов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/FTA%20Decision%20No.%208%20of%202025%20on%20Timelines%20for%20investors%20and%20fund%20-%20FTA%20formatting%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/FTA%20Decision%20No.%208%20of%202025%20on%20Timelines%20for%20investors%20and%20fund%20-%20FTA%20formatting-%20Arabic.pdf"
+ },
+ {
+  "id": "fta-7-2025",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "7",
+  "year": 2025,
+  "title": {
+   "en": "Audited special purpose financial statements for a Tax Group",
+   "ar": "القوائم المالية المدققة ذات الغرض الخاص للمجموعة الضريبية",
+   "ru": "Аудированная финансовая отчетность специального назначения для налоговой группы"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/FTA-Decision-No-7-of-2025-for-publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/FTA-Decision-No-7-of-2025-for-publishing-AR.pdf"
+ },
+ {
+  "id": "fta-5-2025",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "5",
+  "year": 2025,
+  "title": {
+   "en": "Tax compliance of unincorporated partnerships, foreign partnerships and family foundations",
+   "ar": "متطلبات الامتثال الضريبي للائتلافات المشتركة والشراكات الأجنبية والمؤسسات العائلية",
+   "ru": "Налоговые требования к партнерствам без образования юридического лица, иностранным партнерствам и семейным фондам"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces FTA Decision No. 16 of 2023",
+   "ar": "يحل محل قرار الهيئة رقم (16) لسنة 2023",
+   "ru": "Заменяет Решение FTA № 16 от 2023 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/CT-2025/Federal-Tax-Authority-Decision-No-5-of-2025-for-Publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/CT-2025/Federal-Tax-Authority-Decision-No-5-of-2025-for-Publishing-arabic.pdf"
+ },
+ {
+  "id": "fta-7-2024",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "7",
+  "year": 2024,
+  "title": {
+   "en": "Postponed filing and payment deadline for certain Tax Periods",
+   "ar": "تأجيل الموعد النهائي لتقديم الإقرار الضريبي وسداد ضريبة الشركات لفترات ضريبية محددة",
+   "ru": "Перенос срока подачи декларации и уплаты налога для отдельных налоговых периодов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Federal-Tax-Authority/FTA-Decision-No-7-of-2024-Postponement-of-Filing-and-Payment-Deadline.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Federal-Tax-Authority/FTA-Decision-No-7-of-2024-Postponement-of-Filing-and-Payment-Deadline-AR.pdf"
+ },
+ {
+  "id": "fta-3-2024",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "3",
+  "year": 2024,
+  "title": {
+   "en": "Timeline for Corporate Tax registration",
+   "ar": "المدة المحددة لتسجيل الأشخاص الخاضعين لضريبة الشركات",
+   "ru": "Сроки регистрации по корпоративному налогу"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/RE%20FTA%20Decision%20No.%203%20of%202024%20on%20Registration%20Timeline%20for%20Corporate%20Tax%20%20-%20For%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/FTA%20Decision%20No.%203%20of%202024%20on%20Registration%20Timeline%20for%20Corporate%20Tax%20-%20For%20publishing%20Arabic.pdf"
+ },
+ {
+  "id": "fta-16-2023",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "16",
+  "year": 2023,
+  "title": {
+   "en": "Registration of unincorporated partnerships and partners' distributive shares",
+   "ar": "متطلبات تسجيل الائتلاف المشترك وتحديد الحصص الموزعة للشركاء",
+   "ru": "Регистрация партнерств без образования юридического лица и доли партнеров"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by FTA Decision No. 5 of 2025",
+   "ar": "حل محله قرار الهيئة رقم (5) لسنة 2025",
+   "ru": "Заменено Решением FTA № 5 от 2025 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/FTA%20Decision%20No%2016%20of%202023%20on%20Determining%20requirements%20for%20registering%20unincorporated%20partnership%20and%20the%20distributive%20shares%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/FTA%20Decision%20No%2016%20of%202023%20on%20Determining%20requirements%20for%20registering%20unincorporated%20partnership%20and%20the%20distributive%20AR.pdf"
+ },
+ {
+  "id": "fta-13-2023",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "13",
+  "year": 2023,
+  "title": {
+   "en": "Conversion of amounts in a currency other than the dirham",
+   "ar": "شروط تحويل المبالغ المقدرة بعملة غير الدرهم الإماراتي",
+   "ru": "Пересчет сумм в валюте, отличной от дирхама ОАЭ"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Federal-Tax-Authority/FTA%20Decision%20No.%2013%20of%202023%20on%20Determination%20of%20Conditions%20for%20Conversion%20of%20Amounts%20Quantified%20in%20a%20Currency%20other%20than%20AED%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Federal-Tax-Authority/FTA%20Decision%20No.%2013%20of%202023%20on%20Determination%20of%20Conditions%20for%20Conversion%20of%20Amounts%20Quantified%20in%20a%20Currency%20other%20than%20AED%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "fta-12-2023",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "12",
+  "year": 2023,
+  "title": {
+   "en": "Tax Group formed by subsidiaries of a Government Entity",
+   "ar": "شروط تشكيل المجموعة الضريبية من الشركات التابعة المملوكة لجهة حكومية",
+   "ru": "Налоговая группа из дочерних компаний государственной организации"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Federal-Tax-Authority/FTA%20Decision%20No.%2012%20of%202023%20on%20Conditions%20for%20Forming%20Tax%20Group%20of%20the%20Government%20Owned%20Subsidiaries%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Federal-Tax-Authority/FTA%20Decision%20No%2012%20of%202023%20Replaced%20V%2016112023.pdf"
+ },
+ {
+  "id": "fta-11-2023",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "11",
+  "year": 2023,
+  "title": {
+   "en": "Declaration by Exempt Persons",
+   "ar": "متطلبات تقديم تصريح للأشخاص المعفيين",
+   "ru": "Подача заявления освобожденными лицами"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Federal-Tax-Authority/FTA%20Decision%20No.%2011%20of%202023%20on%20The%20Requirements%20of%20Submitting%20a%20Declaration%20for%20Exempt%20Persons%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Federal-Tax-Authority/FTA%20Decision%20No.%2011%20of%202023%20on%20The%20Requirements%20of%20Submitting%20a%20Declaration%20for%20Exempt%20Persons%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "fta-7-2023",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "7",
+  "year": 2023,
+  "title": {
+   "en": "Provisions on exemption from Corporate Tax",
+   "ar": "أحكام الإعفاء من ضريبة الشركات",
+   "ru": "Положения об освобождении от корпоративного налога"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by FTA Decision No. 15 of 2026",
+   "ar": "حل محله قرار الهيئة رقم (15) لسنة 2026",
+   "ru": "Заменено Решением FTA № 15 от 2026 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/26%20april%20leg%20CT/FTA%20Decision%20No.%207%20of%202023%20on%20the%20Provisions%20of%20Exemption%20from%20Corporate%20Tax%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/26%20april%20leg%20CT/Ar/FTA%20Decision%20No.%207%20of%202023%20on%20the%20Provisions%20of%20Exemption%20from%20Corporate%20Tax%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "fta-6-2023",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "6",
+  "year": 2023,
+  "title": {
+   "en": "Timeline for Corporate Tax deregistration",
+   "ar": "مهلة تقديم طلب إلغاء التسجيل الضريبي",
+   "ru": "Срок подачи заявления о снятии с учета"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/26%20april%20leg%20CT/FTA%20Decision%20No.%206%20of%202023%20on%20the%20Tax%20Deregistration%20Timeline%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/26%20april%20leg%20CT/Ar/FTA%20Decision%20No.%206%20of%202023%20on%20the%20Tax%20Deregistration%20Timeline%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "fta-5-2023",
+  "topic": "corporate-tax",
+  "type": "fta-decision",
+  "number": "5",
+  "year": 2023,
+  "title": {
+   "en": "Conditions for changing the Tax Period",
+   "ar": "شروط تغيير الفترة الضريبية",
+   "ru": "Условия изменения налогового периода"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/26%20april%20leg%20CT/FTA%20Decision%20No.%205%20of%202023%20on%20the%20Conditions%20for%20Change%20in%20Tax%20Period%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Corporate%20Tax/26%20april%20leg%20CT/Ar/FTA%20Decision%20No.%205%20of%202023%20on%20the%20Conditions%20for%20Change%20in%20Tax%20Period%20-%20for%20publishing%20AR.pdf"
+ },
+ {
+  "id": "ctp014",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "CTP014",
+  "year": 2026,
+  "title": {
+   "en": "Continuity of ownership for the transfer of Tax Losses",
+   "ar": "شرط استمرارية حصص الملكية لنقل الخسائر الضريبية",
+   "ru": "Непрерывность доли владения при передаче налоговых убытков"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/CTP014.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/CTP014.pdf"
+ },
+ {
+  "id": "ctp013",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "CTP013",
+  "year": 2026,
+  "title": {
+   "en": "Ownership requirement for the transfer of Tax Losses",
+   "ar": "شرط حصص الملكية لنقل الخسائر الضريبية",
+   "ru": "Требование к доле владения при передаче налоговых убытков"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/CTP013.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/CTP013.pdf"
+ },
+ {
+  "id": "taxp010",
+  "topic": "free-zones",
+  "type": "clarification",
+  "number": "TAXP010",
+  "year": 2026,
+  "title": {
+   "en": "Free Zones and Designated Zones for tax purposes",
+   "ar": "المناطق الحرة والمناطق المحددة للأغراض الضريبية",
+   "ru": "Свободные и назначенные зоны (Designated Zone) для целей налогообложения"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/TAXP010%20-%20Designated%20Zones%20for%20CT%20VAT%20Excise%20-%2010%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/TAXP010%20-%20Designated%20Zones%20for%20CT%20VAT%20Excise%20-%2010%202026.pdf"
+ },
+ {
+  "id": "ctp012",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "CTP012",
+  "year": 2026,
+  "title": {
+   "en": "Payments on Additional Tier 1 instruments by banks",
+   "ar": "الدفعات المسددة من قبل المصارف فيما يتعلق بأدوات الشريحة الأولى الإضافية",
+   "ru": "Выплаты банков по инструментам дополнительного капитала первого уровня (AT1)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/CTP012%20-%20Treatment%20of%20AT1%20instruments%20-%2007%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/CTP012%20-%20Treatment%20of%20AT1%20instruments%20-%2007%202026.pdf"
+ },
+ {
+  "id": "ctp011",
+  "topic": "transfer-pricing",
+  "type": "clarification",
+  "number": "CTP011",
+  "year": 2026,
+  "title": {
+   "en": "Downward adjustments in the Tax Return",
+   "ar": "التعديلات بالتخفيض التي يجريها الخاضع للضريبة في إقراره الضريبي",
+   "ru": "Корректировки в сторону уменьшения в налоговой декларации"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/CTP011%20-%20TP%20downwards%20adjustment%20-07%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/CTP011%20-%20TP%20downwards%20adjustment%20-07%202026.pdf"
+ },
+ {
+  "id": "pc-summary",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "",
+  "year": 2026,
+  "title": {
+   "en": "Summary of FTA private clarifications issued up to May 2026",
+   "ar": "ملخص التوضيحات الخاصة الصادرة عن الهيئة حتى مايو 2026",
+   "ru": "Обзор частных разъяснений FTA, выданных до мая 2026 года"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/public-clarifications-faqs/Summary%20of%20FTA%20Private%20Clarifications%202.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "ctp010",
+  "topic": "transfer-pricing",
+  "type": "clarification",
+  "number": "CTP010",
+  "year": 2026,
+  "title": {
+   "en": "Meaning of \"director\" and \"officer\" for payments to Connected Persons",
+   "ar": "توضيح مصطلحي \"مدير\" و\"مسؤول\" لأغراض الدفعات للأشخاص المتصلين",
+   "ru": "Понятия «директор» и «должностное лицо» для выплат взаимосвязанным лицам (connected persons)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/CTP010-Clarification-of-director-and-officer-04-2026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/CTP010-Clarification-of-director-and-officer-04-2026.pdf"
+ },
+ {
+  "id": "ctp009",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "CTP009",
+  "year": 2025,
+  "title": {
+   "en": "Transitional rules: property disposals by real estate developers",
+   "ar": "تطبيق طريقة التقييم بموجب الأحكام الانتقالية على تصرف المطور العقاري في الأموال غير المنقولة المؤهلة",
+   "ru": "Переходные правила: продажа недвижимости застройщиками"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/CTP009-Application-of-Transitional-Rules-as-set-out-in-MD-No-120-of-2023-26-09-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/CTP009-Application-of-Transitional-Rules-as-set-out-in-MD-No-120-of-2023-26-09-2025.pdf"
+ },
+ {
+  "id": "ctp008",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "CTP008",
+  "year": 2025,
+  "title": {
+   "en": "Family wealth management structures",
+   "ar": "معاملة ضريبة الشركات لهياكل إدارة ثروات العائلة",
+   "ru": "Структуры управления семейным капиталом"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/CTP008-Corporate-Tax-treatment-of-family-wealth-management-structures.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/CTP008-Corporate-Tax-treatment-of-family-wealth-management-structures.pdf"
+ },
+ {
+  "id": "ctp007",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "CTP007",
+  "year": 2025,
+  "title": {
+   "en": "Financial statements and audit requirements for a Tax Group",
+   "ar": "القوائم المالية ومتطلبات التدقيق ذات الصلة للمجموعة الضريبية",
+   "ru": "Финансовая отчетность и требования к аудиту налоговой группы"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/CTP007-Aggregate-Financial-Statements-and-Audit-Requirement-for-Tax-Groups-27-082025-final-for-publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/CTP007-Aggregate-Financial-Statements-and-Audit-Requirement-for-Tax-Groups-27-082025-final-for-publishing.pdf"
+ },
+ {
+  "id": "ctp006",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "CTP006",
+  "year": 2025,
+  "title": {
+   "en": "Waiver of the late registration penalty",
+   "ar": "الإعفاء من غرامة التأخر في التسجيل",
+   "ru": "Отмена штрафа за позднюю регистрацию"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/CTP006-Waiver-of-Late-Registration-Administrative-Penalty-02-07-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/CTP006-Waiver-of-Late-Registration-Administrative-Penalty-02-07-2025.pdf"
+ },
+ {
+  "id": "ctp005",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "CTP005",
+  "year": 2025,
+  "title": {
+   "en": "Investors in an exempt Real Estate Investment Trust",
+   "ar": "المعاملة الضريبية للمستثمرين في صندوق استثمار عقاري معفى",
+   "ru": "Инвесторы освобожденного фонда недвижимости (REIT)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/CT-regime-investors-in-REITs-01-05-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/CT-regime-investors-in-REITs-01-05-2025.pdf"
+ },
+ {
+  "id": "ctp004",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "CTP004",
+  "year": 2024,
+  "title": {
+   "en": "Postponed filing and payment deadline for certain Tax Periods",
+   "ar": "تأجيل الموعد النهائي لتقديم الإقرار الضريبي وسداد ضريبة الشركات لفترات ضريبية محددة",
+   "ru": "Перенос срока подачи декларации и уплаты налога для отдельных налоговых периодов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CTP004-Postponement-of-Filing-and-Payment-Deadline-09-10-2024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CTP004-Postponement-of-Filing-and-Payment-Deadline-09-10-2024.pdf"
+ },
+ {
+  "id": "ctp003",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "CTP003",
+  "year": 2024,
+  "title": {
+   "en": "First Tax Period of a juridical person",
+   "ar": "الفترة الضريبية الأولى للشخص الاعتباري",
+   "ru": "Первый налоговый период юридического лица"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CTP003%20-%20First%20Tax%20Period%20of%20juridical%20person.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CTP003%20-%20First%20Tax%20Period%20of%20juridical%20person.pdf"
+ },
+ {
+  "id": "ctp002",
+  "topic": "transfer-pricing",
+  "type": "clarification",
+  "number": "CTP002",
+  "year": 2024,
+  "title": {
+   "en": "Related Parties under common government ownership or control",
+   "ar": "تعريف الأطراف المرتبطة في حال الملكية أو السيطرة المشتركة من خلال جهة حكومية",
+   "ru": "Связанные стороны при общем государственном владении или контроле"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CTP002%20-%20Definition%20of%20related%20parties%20for%20GEs%20-%2021%2007%202024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CTP002%20-%20Definition%20of%20related%20parties%20for%20GEs%20-%2021%2007%202024.pdf"
+ },
+ {
+  "id": "ctp001",
+  "topic": "corporate-tax",
+  "type": "clarification",
+  "number": "CTP001",
+  "year": 2024,
+  "title": {
+   "en": "Registration timelines for Taxable Persons",
+   "ar": "المدد المحددة لتسجيل الخاضعين لضريبة الشركات",
+   "ru": "Сроки регистрации налогоплательщиков"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CTP001%20-%20Registration%20Timeline%20-%2004%2006%202024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CTP001%20-%20Registration%20Timeline%20-%2004%2006%202024.pdf"
+ },
+ {
+  "id": "ttgsho1",
+  "topic": "top-up-tax",
+  "type": "guide",
+  "number": "TTGSHO1",
+  "year": 2026,
+  "title": {
+   "en": "Transitional CbCR Safe Harbour and other simplification measures",
+   "ar": "الملاذ الآمن الانتقالي لتقارير كل دولة على حدة وتدابير التبسيط الأخرى",
+   "ru": "Переходная «безопасная гавань» CbCR и другие меры упрощения"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Safe-Harbour-and-Simplification-Measures-Guide-12-2026.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "ttggle1",
+  "topic": "top-up-tax",
+  "type": "guide",
+  "number": "TTGGLE1",
+  "year": 2026,
+  "title": {
+   "en": "Governmental Entities and Top-up Tax",
+   "ar": "الكيانات الحكومية والضريبة التكميلية",
+   "ru": "Государственные организации и дополнительный налог (Top-up Tax)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Top-up%20Tax%20-%20Governmental%20Entities%20EN%20-%2012%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Top-up%20Tax%20-%20Governmental%20Entities%20AR%20-%2012%202026.pdf"
+ },
+ {
+  "id": "bulletin-ff",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "",
+  "year": 2026,
+  "title": {
+   "en": "Tax bulletin: Treatment of a Family Foundation",
+   "ar": "نشرة معلومات ضريبية: معاملة المؤسسة العائلية",
+   "ru": "Налоговый бюллетень: семейный фонд"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/CT%20Tax%20Bulletin-Family%20Foundation%20Business%20Bulletin%20-%20English.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/CT%20Tax%20Bulletin-%20Family%20Foundation%20Business%20Bulletin%20-%20Arabic.pdf"
+ },
+ {
+  "id": "ctgtgr1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGTGR1",
+  "year": 2026,
+  "title": {
+   "en": "Tax Groups",
+   "ar": "المجموعات الضريبية",
+   "ru": "Налоговые группы"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "The Arabic file is the older July 2024 edition",
+   "ar": "الملف العربي هو إصدار يوليو 2024 الأقدم",
+   "ru": "Арабский файл: более ранняя редакция, июль 2024 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Tax%20Group%20Guide%20EN.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Tax%20Groups%20-%20AR%20-%2001%2007%202024.pdf"
+ },
+ {
+  "id": "ttgreg1",
+  "topic": "top-up-tax",
+  "type": "guide",
+  "number": "TTGREG1",
+  "year": 2026,
+  "title": {
+   "en": "Top-up Tax: scope and registration",
+   "ar": "الضريبة التكميلية: النطاق والتسجيل",
+   "ru": "Дополнительный налог (Top-up Tax): сфера действия и регистрация"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/Top-Up-Taxes/TTGREG1%20-%20Scope%20and%20Registration%20guide%20-%2008%202026.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "ttgeie1",
+  "topic": "top-up-tax",
+  "type": "guide",
+  "number": "TTGEIE1",
+  "year": 2026,
+  "title": {
+   "en": "Top-up Tax: Excluded Entities and Investment Entities",
+   "ar": "الضريبة التكميلية: الكيانات المستثناة والكيانات الاستثمارية",
+   "ru": "Дополнительный налог (Top-up Tax): исключенные и инвестиционные организации"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/Top-Up-Taxes/P2%20-%20Excluded%20Entities%20guide%20-%2025%2008%202026.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "bulletin-sb",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "",
+  "year": 2026,
+  "title": {
+   "en": "Tax bulletin: Small Business",
+   "ar": "نشرة معلومات ضريبية: الأعمال الصغيرة",
+   "ru": "Налоговый бюллетень: малый бизнес"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/CT_TaxB_ulletin_EN_V5.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/CT_Tax_Bulletin_AR_V5.pdf"
+ },
+ {
+  "id": "bulletin-tl",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "",
+  "year": 2026,
+  "title": {
+   "en": "Tax bulletin: Corporate Tax losses",
+   "ar": "نشرة معلومات ضريبية: خسائر ضريبة الشركات",
+   "ru": "Налоговый бюллетень: убытки по корпоративному налогу"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/CT-Tax-Bulletin-Corporate-Tax-Losses-EN.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/CT-Tax-Bulletin-Corporate-Tax-Losses-Arabic.pdf"
+ },
+ {
+  "id": "ctgff1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGFF1",
+  "year": 2026,
+  "title": {
+   "en": "Taxation of Family Foundations",
+   "ar": "المعاملة الضريبية للمؤسسات العائلية",
+   "ru": "Налогообложение семейных фондов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "The Arabic file is the older 2025 edition",
+   "ar": "الملف العربي هو إصدار 2025 الأقدم",
+   "ru": "Арабский файл: более ранняя редакция, 2025 год"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Family%20Foundations%20Guide%20-%20EN%20-%2005%2006%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Family%20Foundations%20Guide%20-%20AR.pdf"
+ },
+ {
+  "id": "ctgapa1",
+  "topic": "transfer-pricing",
+  "type": "guide",
+  "number": "CTGAPA1",
+  "year": 2025,
+  "title": {
+   "en": "Advance Pricing Agreements",
+   "ar": "اتفاقية التسعير المسبقة",
+   "ru": "Соглашения о предварительном ценообразовании (APA)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/APA-Guide-EN-30-12-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/APA%20Guide%20-%20AR%20-%2028%2012%202026.pdf"
+ },
+ {
+  "id": "ctgidl1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGIDL1",
+  "year": 2025,
+  "title": {
+   "en": "Interest deduction limitation rules",
+   "ar": "قواعد قيود خصم الفائدة",
+   "ru": "Правила ограничения вычета процентов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Interest-Deduction-guide.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Interest%20Deduction%20guide%20-%20AR%20-%2028%2012%202026.pdf"
+ },
+ {
+  "id": "ctgtxr1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGTXR1",
+  "year": 2024,
+  "title": {
+   "en": "Corporate Tax returns",
+   "ar": "الإقرارات الضريبية لضريبة الشركات",
+   "ru": "Декларации по корпоративному налогу"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT-Returns-EN-11-11-2024.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "ctgrei1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGREI1",
+  "year": 2024,
+  "title": {
+   "en": "Real estate investment for natural persons",
+   "ar": "الاستثمار العقاري للأشخاص الطبيعيين",
+   "ru": "Инвестиции физических лиц в недвижимость"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Real-Estate-Investment-for-natural-persons-22-10-2024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Real-Estate-Investment-for-natural-persons-AR-26-12-2024.pdf"
+ },
+ {
+  "id": "tpgtr1",
+  "topic": "tax-residency",
+  "type": "guide",
+  "number": "TPGTR1",
+  "year": 2024,
+  "title": {
+   "en": "Tax resident and Tax Residency Certificate",
+   "ar": "المقيم الضريبي وشهادة الموطن الضريبي",
+   "ru": "Налоговый резидент и сертификат налогового резидентства"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/VAT%20Guides/Tax-Resident-and-TRC--18-10-2024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/Tax%20Resident%20and%20TRC%20-%20AR%20-%2018%2005%202025.pdf"
+ },
+ {
+  "id": "ctgdti1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGDTI1",
+  "year": 2024,
+  "title": {
+   "en": "Determination of Taxable Income",
+   "ar": "تحديد الدخل الخاضع للضريبة",
+   "ru": "Определение налогооблагаемого дохода"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Determination%20of%20Taxable%20Income%20-%2031%2007%202024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Determination%20of%20Taxable%20Income%20-%20AR%20-%2003%2002%202026.pdf"
+ },
+ {
+  "id": "bulletin-np",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "",
+  "year": 2024,
+  "title": {
+   "en": "Tax bulletin: Natural Persons",
+   "ar": "نشرة معلومات ضريبية: الشخص الطبيعي",
+   "ru": "Налоговый бюллетень: физические лица"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CT%20Bulletin/Basic%20Tax%20Information%20bulletin-%20Natural%20Person-English.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CT%20Bulletin/Basic%20Tax%20Information%20bulletin-%20Natural%20Person-Arabic.pdf"
+ },
+ {
+  "id": "bulletin-fz",
+  "topic": "free-zones",
+  "type": "guide",
+  "number": "",
+  "year": 2024,
+  "title": {
+   "en": "Tax bulletin: Free Zone Persons",
+   "ar": "نشرة معلومات ضريبية: الأشخاص القائمون في المنطقة الحرة",
+   "ru": "Налоговый бюллетень: лица свободной зоны"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Written before Ministerial Decision No. 229 of 2025 replaced Ministerial Decision No. 265 of 2023. Check the newer decision",
+   "ar": "صدر قبل أن يحل القرار الوزاري رقم (229) لسنة 2025 محل القرار الوزاري رقم (265) لسنة 2023. يُرجى الرجوع إلى القرار الأحدث",
+   "ru": "Подготовлено до замены Министерского решения № 265 от 2023 года. Сверяйтесь с новым документом: Министерское решение № 229 от 2025 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CT%20Bulletin/Basic%20Tax%20Information%20bulletin-%20Free%20Zone%20Person-English.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/CT%20Bulletin/Basic%20Tax%20Information%20bulletin-%20Free%20Zone%20Person-Arabic.pdf"
+ },
+ {
+  "id": "ctgfzp1",
+  "topic": "free-zones",
+  "type": "guide",
+  "number": "CTGFZP1",
+  "year": 2024,
+  "title": {
+   "en": "Free Zone Persons",
+   "ar": "الأشخاص القائمون في المنطقة الحرة",
+   "ru": "Лица свободной зоны"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Written before Ministerial Decision No. 229 of 2025 replaced Ministerial Decision No. 265 of 2023. Check the newer decision",
+   "ar": "صدر قبل أن يحل القرار الوزاري رقم (229) لسنة 2025 محل القرار الوزاري رقم (265) لسنة 2023. يُرجى الرجوع إلى القرار الأحدث",
+   "ru": "Подготовлено до замены Министерского решения № 265 от 2023 года. Сверяйтесь с новым документом: Министерское решение № 229 от 2025 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Free%20Zone%20Persons%20-%2020%2005%202024%20final%20for%20GCD.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/Free-Zone-Persons-Guide_AR.pdf"
+ },
+ {
+  "id": "ctgifm1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGIFM1",
+  "year": 2024,
+  "title": {
+   "en": "Investment Funds and Investment Managers",
+   "ar": "صناديق الاستثمار ومديرو الاستثمار",
+   "ru": "Инвестиционные фонды и управляющие инвестициями"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Written before Cabinet Decision No. 34 of 2025 replaced Cabinet Decision No. 81 of 2023. Check the newer decision",
+   "ar": "صدر قبل أن يحل قرار مجلس الوزراء رقم (34) لسنة 2025 محل قرار مجلس الوزراء رقم (81) لسنة 2023. يُرجى الرجوع إلى القرار الأحدث",
+   "ru": "Подготовлено до замены Решения Кабинета министров № 81 от 2023 года. Сверяйтесь с новым документом: Решение Кабинета министров № 34 от 2025 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20Guide%20-%20Investment%20Funds%20and%20Managers%2006%2005%202024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Investment-Funds-and-Managers-AR-08-11-2024.pdf"
+ },
+ {
+  "id": "ctgrnp1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGRNP1",
+  "year": 2024,
+  "title": {
+   "en": "Registration of Natural Persons",
+   "ar": "تسجيل الأشخاص الطبيعيين",
+   "ru": "Регистрация физических лиц"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20Registration%20of%20Natural%20Persons%20-%2029%2012%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20Registration%20of%20Natural%20Persons%20-%20AR%20-%2004%2003%202024.pdf"
+ },
+ {
+  "id": "ctgbrr1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGBRR1",
+  "year": 2024,
+  "title": {
+   "en": "Business Restructuring Relief",
+   "ar": "تسهيلات إعادة هيكلة الأعمال",
+   "ru": "Льгота при реструктуризации бизнеса"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Business%20Restructuring%20Relief%20-%2017%2004%202024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Business%20Restructuring%20Relief%20-%20AR%20-%2003%2002%202026.pdf"
+ },
+ {
+  "id": "ctgqgr1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGQGR1",
+  "year": 2024,
+  "title": {
+   "en": "Qualifying Group Relief",
+   "ar": "تسهيلات المجموعة المؤهلة",
+   "ru": "Льгота для квалифицированной группы"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Qualifying%20Group%20Relief%20-%20For%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Qualifying-Group-Relief-AR-25-10-2024.pdf"
+ },
+ {
+  "id": "ctgptn1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGPTN1",
+  "year": 2024,
+  "title": {
+   "en": "Taxation of Partnerships",
+   "ar": "المعاملة الضريبية للشراكات",
+   "ru": "Налогообложение партнерств"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Written before Ministerial Decision No. 261 of 2024 replaced Ministerial Decision No. 127 of 2023. Check the newer decision",
+   "ar": "صدر قبل أن يحل القرار الوزاري رقم (261) لسنة 2024 محل القرار الوزاري رقم (127) لسنة 2023. يُرجى الرجوع إلى القرار الأحدث",
+   "ru": "Подготовлено до замены Министерского решения № 127 от 2023 года. Сверяйтесь с новым документом: Министерское решение № 261 от 2024 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20Guide%20-%20Partnerships%20-%2004%2003%202024%20-%20for%20publishing.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "ctgepx1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGEPX1",
+  "year": 2023,
+  "title": {
+   "en": "Extractive and Non-Extractive Natural Resource Businesses",
+   "ar": "الضريبة على الأعمال الاستخراجية وأعمال الموارد الطبيعية غير الاستخراجية",
+   "ru": "Добывающий бизнес и недобывающий бизнес с природными ресурсами"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2023/Extractive%20and%20Non-Extractive%20Natural%20Resource%20Business%20Guide%20-%2012%2012%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2023/Extractive%20and%20Non-Extractive%20Natural%20Resource%20Business%20Guide%20-%20AR%20-%2022%2004%202024.pdf"
+ },
+ {
+  "id": "ctgepf1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGEPF1",
+  "year": 2023,
+  "title": {
+   "en": "Exempt Persons: public benefit entities, pension and social security funds",
+   "ar": "الأشخاص المعفيون: جهات النفع العام وصناديق المعاشات وصناديق التأمينات الاجتماعية",
+   "ru": "Освобожденные лица: общественно полезные организации, пенсионные и социальные фонды"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Exempt%20Persons%20-%20Public%20Benefit%20Entities%20Pension%20Funds%20and%20Social%20Security%20Funds%20-%2001%2012%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Exempt%20Persons%20-%20Public%20Benefit%20Entities%20Pension%20Funds%20and%20Social%20Security%20Funds%20-%20AR%20-%2018%2003%202024.pdf"
+ },
+ {
+  "id": "ctgtnp1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGTNP1",
+  "year": 2023,
+  "title": {
+   "en": "Taxation of Natural Persons",
+   "ar": "المعاملة الضريبية للأشخاص الطبيعيين",
+   "ru": "Налогообложение физических лиц"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20natural%20persons%20-%2025%2011%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20natural%20persons%20-%20AR%20-%2031%2001%202024.pdf"
+ },
+ {
+  "id": "ctgfsi1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGFSI1",
+  "year": 2023,
+  "title": {
+   "en": "Taxation of foreign source income",
+   "ar": "الضريبة على الدخل الناشئ من مصادر أجنبية",
+   "ru": "Налогообложение доходов из иностранных источников"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20Foreign%20Source%20Income%20-%20EN%20-%2016%2011%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxation%20of%20Foreign%20Source%20Income%20-%20AR%20-%20to%20publish%20-%2013%2005%202024.pdf"
+ },
+ {
+  "id": "ctgacs1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGACS1",
+  "year": 2023,
+  "title": {
+   "en": "Accounting standards and Corporate Tax",
+   "ar": "المعايير المحاسبية وعلاقتها بضريبة الشركات",
+   "ru": "Стандарты учета и корпоративный налог"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Accounting%20Standards%20Guide%20-%2006%2011%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Accounting%20Standards%20Guide%20-%20AR%20-%2024%2006%202024.pdf"
+ },
+ {
+  "id": "ctggct1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGGCT1",
+  "year": 2023,
+  "title": {
+   "en": "Corporate Tax general guide",
+   "ar": "ضريبة الشركات: دليل عام",
+   "ru": "Общее руководство по корпоративному налогу"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20General%20Guide%20-%20EN%20-%2010%2009%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20General%20Guide%20-%20AR%20-%2010%2009%202023.pdf"
+ },
+ {
+  "id": "ctgnrp1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGNRP1",
+  "year": 2023,
+  "title": {
+   "en": "Taxable Non-Resident Persons",
+   "ar": "الأشخاص غير المقيمين",
+   "ru": "Нерезиденты - налогоплательщики"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Written before Cabinet Decision No. 35 of 2025 replaced Cabinet Decision No. 56 of 2023. Check the newer decision",
+   "ar": "صدر قبل أن يحل قرار مجلس الوزراء رقم (35) لسنة 2025 محل قرار مجلس الوزراء رقم (56) لسنة 2023. يُرجى الرجوع إلى القرار الأحدث",
+   "ru": "Подготовлено до замены Решения Кабинета министров № 56 от 2023 года. Сверяйтесь с новым документом: Решение Кабинета министров № 35 от 2025 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxable%20Non-Resident%20Person%20-%20EN%20-%2008%2010%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Taxable%20Non-Resident%20Person%20-%20AR%20-%2008%2010%202023.pdf"
+ },
+ {
+  "id": "ctgexi1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGEXI1",
+  "year": 2023,
+  "title": {
+   "en": "Exempt income: dividends and Participation Exemption",
+   "ar": "الدخل المعفى: توزيعات الأرباح وإعفاء المشاركة",
+   "ru": "Освобожденный доход: дивиденды и доходы от участия"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Written before Ministerial Decision No. 302 of 2024 replaced Ministerial Decision No. 116 of 2023. Check the newer decision",
+   "ar": "صدر قبل أن يحل القرار الوزاري رقم (302) لسنة 2024 محل القرار الوزاري رقم (116) لسنة 2023. يُرجى الرجوع إلى القرار الأحدث",
+   "ru": "Подготовлено до замены Министерского решения № 116 от 2023 года. Сверяйтесь с новым документом: Министерское решение № 302 от 2024 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20-%20Exempt%20Income%20-%20Dividends%20and%20Participation%20Exemption%20-%2016%2010%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/CT%20-%20Exempt%20Income%20-%20Dividends%20and%20Participation%20Exemption%20-%20AR%20-%2016%2010%202023.pdf"
+ },
+ {
+  "id": "ctgtp1",
+  "topic": "transfer-pricing",
+  "type": "guide",
+  "number": "CTGTP1",
+  "year": 2023,
+  "title": {
+   "en": "Transfer pricing",
+   "ar": "التسعير التحويلي",
+   "ru": "Трансфертное ценообразование"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2023/Transfer%20Pricing%20Guide%20-%20EN%20-%2023%2010%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/Transfer-Pricing-Guide-AR-04-02-2025.pdf"
+ },
+ {
+  "id": "ctgrjp1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGRJP1",
+  "year": 2023,
+  "title": {
+   "en": "Registration of Juridical Persons",
+   "ar": "تسجيل الأشخاص الاعتباريين",
+   "ru": "Регистрация юридических лиц"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/R%20CT%20Registration%20of%20Juridical%20Persons%20-%20EN%20-%2031%2008%202023%20final.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/R%20CT%20Registration%20of%20Juridical%20Persons%20-%20AR%20-%2031%2008%202023%20-%20final.pdf"
+ },
+ {
+  "id": "ctgsbr1",
+  "topic": "corporate-tax",
+  "type": "guide",
+  "number": "CTGSBR1",
+  "year": 2023,
+  "title": {
+   "en": "Small Business Relief",
+   "ar": "تسهيلات الأعمال الصغيرة",
+   "ru": "Льгота для малого бизнеса (Small Business Relief)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Written before Ministerial Decision No. 131 of 2026 amended the relief",
+   "ar": "صدر قبل تعديل التسهيلات بموجب القرار الوزاري رقم (131) لسنة 2026",
+   "ru": "Подготовлено до изменения льготы Министерским решением № 131 от 2026 года"
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Small%20Business%20Relief%20Guide%20-%20EN%20-%2029%2008%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/CT/Small%20Business%20Relief%20Guide%20-%20AR%20-%2028%2008%202023.pdf"
+ },
+ {
+  "id": "cbcr",
+  "topic": "transfer-pricing",
+  "type": "guide",
+  "number": "",
+  "year": 2020,
+  "title": {
+   "en": "Country-by-Country Reporting: preparing and submitting reports (Ministry of Finance)",
+   "ar": "إعداد وتقديم تقارير كل دولة على حدة (وزارة المالية)",
+   "ru": "Страновые отчеты (CbCR): подготовка и подача (Министерство финансов)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2022/08/MoFCbCR-guidanceforcompliancewithCbCRregulations.pdf",
+  "url_ar": ""
+ }
+]

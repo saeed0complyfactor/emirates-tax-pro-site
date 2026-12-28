@@ -1,0 +1,3862 @@
+[
+ {
+  "id": "law-16-2024",
+  "topic": "vat",
+  "type": "law",
+  "number": "16",
+  "year": 2024,
+  "title": {
+   "en": "Amendment of the VAT Law",
+   "ar": "تعديل بعض أحكام قانون ضريبة القيمة المضافة",
+   "ru": "Поправки к Закону об НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Arabic text only. Already included in the consolidated text of Federal Decree-Law No. 8 of 2017.",
+   "ar": "النص متاح بالعربية فقط. مدرج في النص الموحد: المرسوم بقانون اتحادي رقم (8) لسنة 2017.",
+   "ru": "Только арабский текст. Уже учтено в сводном тексте: Федеральный декрет-закон № 8 от 2017 года."
+  },
+  "url_en": "",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2025/09/%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%B1%D9%82%D9%85-16-%D9%84%D8%B3%D9%86%D8%A9-2024-%D8%A8%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A8%D8%B9%D8%B6-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%B1%D9%82%D9%85-8-%D9%84%D8%B3%D9%86%D8%A9-2017-%D9%81%D9%8A-%D8%B4%D8%A3%D9%86-%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%B6%D8%A7%D9%81%D8%A9.pdf"
+ },
+ {
+  "id": "law-8-2017",
+  "topic": "vat",
+  "type": "law",
+  "number": "8",
+  "year": 2017,
+  "title": {
+   "en": "Value Added Tax (VAT Law)",
+   "ar": "ضريبة القيمة المضافة",
+   "ru": "Налог на добавленную стоимость (Закон об НДС)"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Federal Decree-Laws No. 18 of 2022, No. 16 of 2024 and No. 16 of 2025.",
+   "ar": "نص موحد يشمل التعديلات بموجب المراسيم بقوانين اتحادية رقم (18) لسنة 2022 ورقم (16) لسنة 2024 ورقم (16) لسنة 2025.",
+   "ru": "Сводный текст с поправками по федеральным декретам-законам № 18 от 2022 года, № 16 от 2024 года и № 16 от 2025 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Federal%20Decree-Law%20No.%208%20of%202017%20and%20amendments%20-%20publishing%2028%2011%202025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Federal%20Decree-Law%20No.%208%20of%202017%20and%20amendments%20-%20publishing%2028%2011%202025%20-%20Arabic.pdf"
+ },
+ {
+  "id": "cd-195-2026",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "195",
+  "year": 2026,
+  "title": {
+   "en": "Medical products subject to VAT at zero rate",
+   "ar": "المنتجات الطبية الخاضعة لضريبة القيمة المضافة بنسبة الصفر",
+   "ru": "Медицинская продукция, облагаемая НДС по нулевой ставке"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 October 2026. Replaces Cabinet Decision No. 56 of 2017.",
+   "ar": "يسري اعتباراً من 1 أكتوبر 2026. يحل محل قرار مجلس الوزراء رقم (56) لسنة 2017.",
+   "ru": "Действует с 1 октября 2026 года. Заменяет документ: Решение Кабинета министров № 56 от 2017 года."
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/12/CD-195-of-2026-on-Medical-Products-Subject-to-Value-Added-Tax-at-Zero-Rate-En.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/12/CD-195-of-2026-on-Medical-Products-Subject-to-Value-Added-Tax-at-Zero-Rate-Ar.pdf"
+ },
+ {
+  "id": "cd-153-2025",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "153",
+  "year": 2025,
+  "title": {
+   "en": "Reverse charge on metal scrap trading between registrants",
+   "ar": "تطبيق آلية الاحتساب العكسي على تجارة الخردة المعدنية بين المسجلين",
+   "ru": "Механизм обратного начисления при торговле металлоломом между зарегистрированными лицами"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 14 January 2026.",
+   "ar": "يسري اعتباراً من 14 يناير 2026.",
+   "ru": "Действует с 14 января 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet%20Decision%20No.%20153%20of%202025%20on%20the%20Application%20of%20the%20Reverse%20Charge%20Mechanism%20on%20Metal%20Scrap.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet%20Decision%20No.%20153%20of%202025%20on%20the%20Application%20of%20the%20Reverse%20Charge%20Mechanism%20on%20Metal%20ScrapAr.pdf"
+ },
+ {
+  "id": "cd-127-2024",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "127",
+  "year": 2024,
+  "title": {
+   "en": "Reverse charge on precious metals and precious stones between registrants",
+   "ar": "تطبيق آلية الاحتساب العكسي على المعادن الثمينة والأحجار الكريمة بين المسجلين",
+   "ru": "Механизм обратного начисления по драгоценным металлам и камням между зарегистрированными лицами"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 26 February 2025. Replaces Cabinet Decision No. 25 of 2018.",
+   "ar": "يسري اعتباراً من 26 فبراير 2025. يحل محل قرار مجلس الوزراء رقم (25) لسنة 2018.",
+   "ru": "Действует с 26 февраля 2025 года. Заменяет документ: Решение Кабинета министров № 25 от 2018 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-127-of-2024-on-Reverse-Charge-Mechanism-for-Precious-Metals.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-127-of-2024-on-Reverse-Charge-Mechanism-for-Precious-Metals-AR.pdf"
+ },
+ {
+  "id": "cd-91-2023",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "91",
+  "year": 2023,
+  "title": {
+   "en": "Reverse charge on electronic devices between registrants",
+   "ar": "تطبيق آلية الاحتساب العكسي على الأجهزة الإلكترونية بين المسجلين",
+   "ru": "Механизм обратного начисления по электронным устройствам между зарегистрированными лицами"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Cabinet%20Decision%20No.%2091%20of%202023%20res%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Cabinet%20Decision%20No.%2091%20of%202023%20res%20AR.pdf"
+ },
+ {
+  "id": "cd-82-2022",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "82",
+  "year": 2022,
+  "title": {
+   "en": "Refund of input VAT on building and operating mosques",
+   "ar": "استرداد ضريبة المدخلات المتكبدة عن بناء المساجد وتشغيلها",
+   "ru": "Возврат входящего НДС по строительству и содержанию мечетей"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Cabinet%20Decision%20No.%2082%20of%202022%20-%20For%20Publishing.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Cabinet%20Decision%20No.%2082%20of%202022%20-%20For%20Publishing%20AR.pdf"
+ },
+ {
+  "id": "cd-9-12-o-2020",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "9/12 O",
+  "year": 2020,
+  "title": {
+   "en": "Temporary zero rate for certain medical equipment",
+   "ar": "إخضاع بعض المعدات الطبية للضريبة بنسبة الصفر",
+   "ru": "Временная нулевая ставка НДС на отдельное медицинское оборудование"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Temporary Covid-19 measure, later extended to 31 December 2021. It no longer applies to new supplies.",
+   "ar": "إجراء مؤقت بسبب كوفيد-19 مُدد لاحقاً حتى 31 ديسمبر 2021، ولا يسري على التوريدات الجديدة.",
+   "ru": "Временная мера из-за Covid-19, позже продлена до 31 декабря 2021 года. К новым поставкам не применяется."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Cabinet%20decision%20No%209%2012%20O%20of%202020%20%20version%20to%20publish.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Cabinet%20decision%20No%209%2012%20O%20of%202020%20%20version%20to%20publish%20AR.pdf"
+ },
+ {
+  "id": "cd-1-2020",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "1",
+  "year": 2020,
+  "title": {
+   "en": "VAT refund on goods and services connected with Expo 2020 Dubai",
+   "ar": "رد ضريبة القيمة المضافة المدفوعة عن السلع والخدمات المرتبطة بإكسبو 2020 دبي",
+   "ru": "Возврат НДС по товарам и услугам, связанным с Expo 2020 Dubai"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Cabinet%20Decision%201%20of%202020%20%20-%20Version%20to%20publish.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Cabinet%20Decision%201%20of%202020%20%20Version%20to%20publish.pdf"
+ },
+ {
+  "id": "cd-41-2018",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "41",
+  "year": 2018,
+  "title": {
+   "en": "Tax Refunds for Tourists Scheme",
+   "ar": "تطبيق نظام رد ضريبة القيمة المضافة للسياح",
+   "ru": "Система возврата НДС туристам"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Archive/10-Cabinet-Decision-No41-of-2018-on-Tax-Refunds-for-Tourist-Scheme.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/10-Cabinet-Decision-No41-of-2018-on-Tax-Refunds-for-Tourist-Scheme.pdf"
+ },
+ {
+  "id": "cd-26-2018",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "26",
+  "year": 2018,
+  "title": {
+   "en": "Refund of VAT paid on exhibition and conference services",
+   "ar": "إرجاع ضريبة القيمة المضافة المدفوعة على الخدمات المقدمة في المعارض والمؤتمرات",
+   "ru": "Возврат НДС по услугам на выставках и конференциях"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/08-cabinet-decision-no-26-of-2018.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Archive/08-cabinet-decision-no-26-of-2018.pdf"
+ },
+ {
+  "id": "cd-25-2018",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "25",
+  "year": 2018,
+  "title": {
+   "en": "Reverse charge on gold and diamonds between registrants",
+   "ar": "آلية تطبيق ضريبة القيمة المضافة على الذهب والألماس بين المسجلين في الدولة",
+   "ru": "Порядок применения НДС к золоту и бриллиантам между зарегистрированными лицами"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Cabinet Decision No. 127 of 2024 from 26 February 2025.",
+   "ar": "حل محله قرار مجلس الوزراء رقم (127) لسنة 2024 اعتباراً من 26 فبراير 2025.",
+   "ru": "Заменено документом: Решение Кабинета министров № 127 от 2024 года, с 26 февраля 2025 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Archive/07-cabinet-decision-no-25-of-2018.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/07-cabinet-decision-no-25-of-2018.pdf"
+ },
+ {
+  "id": "cd-59-2017",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "59",
+  "year": 2017,
+  "title": {
+   "en": "List of VAT Designated Zones",
+   "ar": "قائمة المناطق المحددة لأغراض ضريبة القيمة المضافة",
+   "ru": "Перечень назначенных зон (Designated Zones) для целей НДС"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Cabinet Decisions No. 35 of 2018, No. 43 of 2019, No. 34 of 2021, No. 63 of 2021 and No. 81 of 2021.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرارات مجلس الوزراء رقم (35) لسنة 2018 ورقم (43) لسنة 2019 ورقم (34) لسنة 2021 ورقم (63) لسنة 2021 ورقم (81) لسنة 2021.",
+   "ru": "Сводный текст с поправками по решениям Кабинета министров № 35 от 2018 года, № 43 от 2019 года, № 34 от 2021 года, № 63 от 2021 года и № 81 от 2021 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Designated%20Zones%20-%2021%2009%202021%20sep21.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Designated%20Zones%20-%2021%2009%202021%20Sep21%20AR.pdf"
+ },
+ {
+  "id": "cd-56-2017",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "56",
+  "year": 2017,
+  "title": {
+   "en": "Medications and medical equipment subject to VAT at zero rate",
+   "ar": "الأدوية والمعدات الطبية الخاضعة للضريبة بنسبة الصفر",
+   "ru": "Лекарства и медицинское оборудование, облагаемые НДС по нулевой ставке"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Cabinet Decision No. 195 of 2026 from 1 October 2026.",
+   "ar": "حل محله قرار مجلس الوزراء رقم (195) لسنة 2026 اعتباراً من 1 أكتوبر 2026.",
+   "ru": "Заменено документом: Решение Кабинета министров № 195 от 2026 года, с 1 октября 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/04-Cabinet-Decision-No-56-of-2017-on-Medications-and-Medical-Equipment.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/04-Cabinet-Decision-No-56-of-2017-on-Medications-and-Medical-Equipment-Subject-to-Tax-at-Zero-Rate.pdf"
+ },
+ {
+  "id": "cd-55-2017",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "55",
+  "year": 2017,
+  "title": {
+   "en": "Charities that may recover input tax",
+   "ar": "الجهات الخيرية التي يجوز لها استرداد ضريبة المدخلات",
+   "ru": "Благотворительные организации, имеющие право на возврат входящего НДС"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated list with later amendments, published 25 December 2024.",
+   "ar": "قائمة موحدة تشمل التعديلات اللاحقة، منشورة في 25 ديسمبر 2024.",
+   "ru": "Сводный перечень с последующими изменениями, опубликован 25 декабря 2024 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Charities%20List%20-%2025%2012%202024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Charities%20List%20-%2025%2012%202024.pdf"
+ },
+ {
+  "id": "cd-52-2017",
+  "topic": "vat",
+  "type": "cabinet",
+  "number": "52",
+  "year": 2017,
+  "title": {
+   "en": "Executive Regulation of the VAT Law",
+   "ar": "اللائحة التنفيذية لقانون ضريبة القيمة المضافة",
+   "ru": "Исполнительный регламент по НДС"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Cabinet Decisions No. 46 of 2020, No. 24 of 2021, No. 88 of 2021, No. 99 of 2022, No. 100 of 2024, No. 100 of 2025 and No. 149 of 2026. Some of the latest changes apply only from a later date stated in the text.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرارات مجلس الوزراء رقم (46) لسنة 2020 ورقم (24) لسنة 2021 ورقم (88) لسنة 2021 ورقم (99) لسنة 2022 ورقم (100) لسنة 2024 ورقم (100) لسنة 2025 ورقم (149) لسنة 2026. تسري بعض التعديلات الأخيرة من تاريخ لاحق مذكور في النص.",
+   "ru": "Сводный текст с поправками по решениям Кабинета министров № 46 от 2020 года, № 24 от 2021 года, № 88 от 2021 года, № 99 от 2022 года, № 100 от 2024 года, № 100 от 2025 года и № 149 от 2026 года. Часть последних поправок вступает в силу позже, дата указана в тексте."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/Law-No-8-of-2017-and-its-amendments--09-2026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/Law-No-8-of-2017-and-its-amendments--09-2026-arabic.pdf"
+ },
+ {
+  "id": "md-256-2026",
+  "topic": "vat",
+  "type": "ministerial",
+  "number": "256",
+  "year": 2026,
+  "title": {
+   "en": "Cash payment limit for input VAT",
+   "ar": "الحد المالي والضوابط المتعلقة بمنع استرداد ضريبة المدخلات عند سداد المقابل نقداً",
+   "ru": "Лимит оплаты наличными для вычета входящего НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 January 2027.",
+   "ar": "يسري اعتباراً من 1 يناير 2027.",
+   "ru": "Действует с 1 января 2027 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/Ministerial%20Decision%20No.%20256%20of%202026%20on%20the%20Financial%20Threshold%20and%20Controls%20Relating%20to%20Disallowance%20of%20Input%20Tax%20Recovery.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/Ministerial%20Decision%20No.%20256%20of%202026-Arabic.pdf"
+ },
+ {
+  "id": "md-262-2023",
+  "topic": "vat",
+  "type": "ministerial",
+  "number": "262",
+  "year": 2023,
+  "title": {
+   "en": "Which parts and pieces count as electronic devices",
+   "ar": "المعايير التي يجب اتباعها عند تحديد الأجزاء والقطع الخاصة بالأجهزة الإلكترونية",
+   "ru": "Критерии определения частей и деталей электронных устройств"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Ministerial%20Decision%20No.%20262%20of%202023%20on%20Criteria%20of%20Parts%20and%20Pieces%20of%20Electronic%20Devices%20-%20For%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Ministerial%20Decision%20No.%20262%20of%202023%20on%20Criteria%20of%20Parts%20and%20Pieces%20of%20Electronic%20Devices%20AR.pdf"
+ },
+ {
+  "id": "md-26-2023",
+  "topic": "vat",
+  "type": "ministerial",
+  "number": "26",
+  "year": 2023,
+  "title": {
+   "en": "Record-keeping criteria for e-commerce supplies",
+   "ar": "معايير وشروط التجارة الإلكترونية لغايات الاحتفاظ بسجلات التوريدات المقدمة",
+   "ru": "Критерии электронной торговли для учета поставок"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Ministerial%20Decision%20No.%2026%20of%202023%20-%20For%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Arabic/Ministerial%20Decision%20No.%2026%20of%202023%20Arabic.pdf"
+ },
+ {
+  "id": "md-162-2022",
+  "topic": "vat",
+  "type": "ministerial",
+  "number": "162",
+  "year": 2022,
+  "title": {
+   "en": "Deadlines for mosque VAT refund requests",
+   "ar": "تحديد مهل ودورية تقديم طلبات استرداد ضريبة المدخلات المتكبدة عن بناء المساجد وتشغيلها",
+   "ru": "Сроки подачи заявлений о возврате НДС по мечетям"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Ministerial%20Decision%20No.%20162%20of%202022%20-%20For%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Ministerial%20Decision%20No.%20162%20of%202022%20-%20For%20publishing%20AR.pdf"
+ },
+ {
+  "id": "fta-17-2026",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "17",
+  "year": 2026,
+  "title": {
+   "en": "Input tax recovery on employee expenses",
+   "ar": "حالات وشروط استرداد ضريبة المدخلات عن مصاريف الموظفين",
+   "ru": "Вычет входящего НДС по расходам на сотрудников"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 October 2026.",
+   "ar": "يسري اعتباراً من 1 أكتوبر 2026.",
+   "ru": "Действует с 1 октября 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/FTA%20Decision%20No.%2017%20of%202026%20on%20the%20Cases%20and%20Conditions%20for%20the%20Recovery%20of%20Input%20Tax%20Incurred%20on%20Employee%20Expenses%20-%20Publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/FTA%20Decision%20No.%2017%20of%202026%20on%20the%20Cases%20and%20Conditions%20for%20the%20Recovery%20of%20Input%20Tax%20Incurred%20on%20Employee%20Expenses%20-%20Publishing-Arabic.pdf"
+ },
+ {
+  "id": "fta-13-2026",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "13",
+  "year": 2026,
+  "title": {
+   "en": "Checks to verify supplies before recovering input tax",
+   "ar": "التدابير والإجراءات والاشتراطات للتحقق من صحة وسلامة التوريدات",
+   "ru": "Проверка поставок перед вычетом входящего НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 October 2026.",
+   "ar": "يسري اعتباراً من 1 أكتوبر 2026.",
+   "ru": "Действует с 1 октября 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA%20Decision%20No.%2013%20of%202026%20on%20Measures%2018%2008%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA%20Decision%20No.%2013%20of%202026%20on%20Measures%2018%2008%202026-Arabic.pdf"
+ },
+ {
+  "id": "dir-8-2026",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "8",
+  "year": 2026,
+  "title": {
+   "en": "Directive: VAT on vending machines",
+   "ar": "توجيه معاملات ضريبية: المعاملة الضريبية لأجهزة البيع",
+   "ru": "Директива FTA: НДС по торговым автоматам"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/2026-08%20-VAT-Vending-Machines.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/2026-08%20-VAT-Vending-Machines.pdf"
+ },
+ {
+  "id": "dir-7-2026",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "7",
+  "year": 2026,
+  "title": {
+   "en": "Directive: VAT on registered Musataha agreements",
+   "ar": "توجيه معاملات ضريبية: المعاملة الضريبية لعقود المساطحة المسجلة",
+   "ru": "Директива FTA: НДС по зарегистрированным договорам мусатаха (Musataha)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/2026-07-VAT-Registered-Musataha-Agreements.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/2026-07-VAT-Registered-Musataha-Agreements.pdf"
+ },
+ {
+  "id": "dir-6-2026",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "6",
+  "year": 2026,
+  "title": {
+   "en": "Directive: VAT on transfer of total-loss insured assets to the insurer",
+   "ar": "توجيه معاملات ضريبية: المعاملة الضريبية لنقل ملكية الأصول المؤمن عليها إلى شركة التأمين",
+   "ru": "Директива FTA: НДС при передаче страховщику имущества после полной гибели"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-6-VAT-Total-Loss-Salvage-18-11-2026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-6-VAT-Total-Loss-Salvage-18-11-2026.pdf"
+ },
+ {
+  "id": "dir-5-2026",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "5",
+  "year": 2026,
+  "title": {
+   "en": "Directive: Value of deemed supplies of services",
+   "ar": "توجيه معاملات ضريبية: آلية تحديد قيمة التوريدات الاعتبارية للخدمات",
+   "ru": "Директива FTA: Стоимость условных поставок услуг"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-5%20-%20VAT%20-%20Valuation%20of%20Deemed%20Supplies%20-%2007%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-5%20-%20VAT%20-%20Valuation%20of%20Deemed%20Supplies%20-%2007%202026.pdf"
+ },
+ {
+  "id": "dir-4-2026",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "4",
+  "year": 2026,
+  "title": {
+   "en": "Directive: VAT on fees and costs that form part of life insurance contracts",
+   "ar": "توجيه معاملات ضريبية: الرسوم والتكاليف التي تشكل جزءاً من عقد التأمين وإعادة التأمين على الحياة",
+   "ru": "Директива FTA: НДС по сборам и расходам в составе договоров страхования жизни"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-04%20-%20VAT%20-%20Life%20Insurance%20-%2007%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-04%20-%20VAT%20-%20Life%20Insurance%20-%2007%202026.pdf"
+ },
+ {
+  "id": "dir-3-2026",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "3",
+  "year": 2026,
+  "title": {
+   "en": "Directive: Converting digital currency into dirhams for VAT",
+   "ar": "توجيه معاملات ضريبية: آلية تحويل قيمة العملات الرقمية إلى الدرهم الإماراتي",
+   "ru": "Директива FTA: Пересчет цифровой валюты в дирхамы для НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-03%20-%20VAT%20-%20Method%20of%20Converting%20Consideration%20Received%20in%20Digital%20Currency%20into%20AED%20-%2007%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-03%20-%20VAT%20-%20Method%20of%20Converting%20Consideration%20Received%20in%20Digital%20Currency%20into%20AED%20-%2007%202026.pdf"
+ },
+ {
+  "id": "dir-2-2026",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "2",
+  "year": 2026,
+  "title": {
+   "en": "Directive: VAT adjustments after leaving a tax group",
+   "ar": "توجيه معاملات ضريبية: التسويات المتعلقة بضريبة المخرجات وضريبة المدخلات بعد مغادرة المجموعة الضريبية",
+   "ru": "Директива FTA: Корректировки НДС после выхода из налоговой группы"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-02%20-%20VAT%20-%20Adjustment%20for%20VAT%20Group%20Members%20-%2007%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-02%20-%20VAT%20-%20Adjustment%20for%20VAT%20Group%20Members%20-%2007%202026.pdf"
+ },
+ {
+  "id": "dir-1-2026",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "1",
+  "year": 2026,
+  "title": {
+   "en": "Directive: VAT on judicial expert services",
+   "ar": "توجيه معاملات ضريبية: خدمات الخبير القضائي",
+   "ru": "Директива FTA: НДС по услугам судебных экспертов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-01%20-%20VAT%20-%20Judicial%20Expert%20Services%20-%2007%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/2026-01%20-%20VAT%20-%20Judicial%20Expert%20Services%20-%2007%202026.pdf"
+ },
+ {
+  "id": "fta-8-2024",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "8",
+  "year": 2024,
+  "title": {
+   "en": "Correcting errors or omissions in a VAT return",
+   "ar": "آلية تصحيح الخطأ أو السهو في الإقرار الضريبي لضريبة القيمة المضافة",
+   "ru": "Исправление ошибок в декларации по НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 January 2025.",
+   "ar": "يسري اعتباراً من 1 يناير 2025.",
+   "ru": "Действует с 1 января 2025 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/FTADEC1.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/FTADEC2.pdf"
+ },
+ {
+  "id": "fta-6-2022",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "6",
+  "year": 2022,
+  "title": {
+   "en": "Maximum cash refund for tourists",
+   "ar": "الحد الأقصى لمبلغ الاسترداد النقدي بموجب نظام رد ضريبة القيمة المضافة للسياح",
+   "ru": "Максимальная сумма возврата НДС туристам наличными"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 September 2022. Replaces FTA Decision No. 1 of 2019.",
+   "ar": "يسري اعتباراً من 1 سبتمبر 2022. يحل محل قرار الهيئة رقم (1) لسنة 2019.",
+   "ru": "Действует с 1 сентября 2022 года. Заменяет документ: Решение FTA № 1 от 2019 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/FTA%20Decision%20No.%206%20of%202022%20-%20TRS%20-%20Maximum%20Cash%20Refund%20-%20for%20publishing%20-%2023%2008%202022.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "fta-4-2022",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "4",
+  "year": 2022,
+  "title": {
+   "en": "Time limit for tourists to claim a VAT refund",
+   "ar": "تحديد المهلة الخاصة بالمطالبة باسترداد ضريبة القيمة المضافة من قبل السياح",
+   "ru": "Срок для возврата НДС туристами"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces FTA Decision No. 4 of 2019.",
+   "ar": "يحل محل قرار الهيئة رقم (4) لسنة 2019.",
+   "ru": "Заменяет документ: Решение FTA № 4 от 2019 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Federal%20Tax%20Authority%20Decision%20No.%204%20of%202022%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Arabic/Federal%20Tax%20Authority%20Decision%20No.%204%20of%202022_Ar.pdf"
+ },
+ {
+  "id": "fta-7-2019",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "7",
+  "year": 2019,
+  "title": {
+   "en": "Tax invoices and tax credit notes",
+   "ar": "الفواتير الضريبية والإشعارات الدائنة الضريبية",
+   "ru": "Налоговые счета и кредит-ноты"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Invoices_Credit%20Notes%207%20of%202019%20-%20General.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Invoices_Credit%20Notes%207%20of%202019%20-%20General.pdf"
+ },
+ {
+  "id": "fta-1-2019",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "1",
+  "year": 2019,
+  "title": {
+   "en": "Maximum cash refund for tourists (earlier decision)",
+   "ar": "الحد الأقصى للاسترداد النقدي (القرار السابق)",
+   "ru": "Максимальная сумма возврата наличными (прежнее решение)"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by FTA Decision No. 6 of 2022 from 1 September 2022.",
+   "ar": "حل محله قرار الهيئة رقم (6) لسنة 2022 اعتباراً من 1 سبتمبر 2022.",
+   "ru": "Заменено документом: Решение FTA № 6 от 2022 года, с 1 сентября 2022 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/FTA%20Decision%20No%201%20of%202019%20on%20Maximum%20Amount%20of%20Cash%20Refunds%20under%20TRS.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/FTA%20Decision%20No%201%20of%202019%20on%20Maximum%20Amount%20of%20Cash%20Refunds%20under%20TRS%20AR.pdf"
+ },
+ {
+  "id": "fta-4-2018",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "4",
+  "year": 2018,
+  "title": {
+   "en": "Tax invoices for vending machine sales",
+   "ar": "الفواتير الضريبية (أجهزة البيع)",
+   "ru": "Налоговые счета при продажах через торговые автоматы"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/13-Decision%204%20-%20Vending%20Machines.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/13-Decision%204%20-%20Vending%20Machines.pdf"
+ },
+ {
+  "id": "fta-2-2018",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "2",
+  "year": 2018,
+  "title": {
+   "en": "Tax Refunds for Tourists Scheme: rules",
+   "ar": "نظام رد ضريبة القيمة المضافة للسياح",
+   "ru": "Правила системы возврата НДС туристам"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by FTA Decisions No. 9 of 2023, No. 2 of 2024 and No. 11 of 2026.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرارات الهيئة رقم (9) لسنة 2023 ورقم (2) لسنة 2024 ورقم (11) لسنة 2026.",
+   "ru": "Сводный текст с поправками по решениям FTA № 9 от 2023 года, № 2 от 2024 года и № 11 от 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Decision%20No.%202%20of%202018%20on%20Tax%20Refunds%20for%20Tourists%20Scheme%20and%20amendments%20-%20For%20publishing%20-%2008%2007%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Decision%20No.%202%20of%202018%20on%20Tax%20Refunds%20for%20Tourists%20Scheme%20and%20amendments%20-%20For%20publishing%20-%2008%2007%202026-Arabic.pdf"
+ },
+ {
+  "id": "fta-1-2018",
+  "topic": "vat",
+  "type": "fta-decision",
+  "number": "1",
+  "year": 2018,
+  "title": {
+   "en": "Requirements for retailers to join the tourist refund scheme",
+   "ar": "متطلبات مشاركة تاجر التجزئة في نظام رد ضريبة القيمة المضافة للسياح",
+   "ru": "Требования к магазинам для участия в системе возврата НДС туристам"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/11-FTA-decision-No-1-of-2018-on-Requirement-of-Retailers.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/11-FTA-decision-No-1-of-2018-on-Requirement-of-Retailers.pdf"
+ },
+ {
+  "id": "vatp048",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP048",
+  "year": 2026,
+  "title": {
+   "en": "Verifying the validity and integrity of supplies before recovering input tax",
+   "ar": "التحقق من صحة وسلامة التوريدات قبل خصم ضريبة المدخلات",
+   "ru": "Проверка поставок перед вычетом входящего НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP048%20Verification%20of%20the%20Validity%20and%20Integrity%20of%20Supplies.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP048%20Verification%20of%20the%20Validity%20and%20Integrity%20of%20Supplies.pdf"
+ },
+ {
+  "id": "vatp047",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP047",
+  "year": 2026,
+  "title": {
+   "en": "Reverse charge on metal scrap between VAT registrants",
+   "ar": "تطبيق آلية الاحتساب العكسي على تجارة الخردة المعدنية بين المسجلين لضريبة القيمة المضافة",
+   "ru": "Обратное начисление НДС по металлолому между зарегистрированными лицами"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/VATP047%20-%20Reverse%20Charge%20Mechanism%20on%20Metal%20Scrap%20-%2010%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/VATP047%20-%20Reverse%20Charge%20Mechanism%20on%20Metal%20Scrap%20-%2010%202026.pdf"
+ },
+ {
+  "id": "vatp046",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP046",
+  "year": 2026,
+  "title": {
+   "en": "VAT Law amendments made by Federal Decree-Laws No. 16 of 2024 and No. 16 of 2025",
+   "ar": "تعديلات قانون ضريبة القيمة المضافة بموجب المرسومين بقانون رقم (16) لسنة 2024 ورقم (16) لسنة 2025",
+   "ru": "Поправки к Закону об НДС: декреты-законы № 16 от 2024 года и № 16 от 2025 года"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP046%20-%20Amendments%20to%20VAT%20Decree-Law%20-%2009%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP046%20-%20Amendments%20to%20VAT%20Decree-Law%20-%2009%202026.pdf"
+ },
+ {
+  "id": "vatp045",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP045",
+  "year": 2026,
+  "title": {
+   "en": "Imported goods (Concerned Goods): output tax, invoices and input tax",
+   "ar": "السلع المعنية: احتساب ضريبة المخرجات وإصدار الفواتير الضريبية واسترداد ضريبة المدخلات",
+   "ru": "Импортируемые товары (Concerned Goods): исходящий НДС, счета и вычет"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/VATP045%20-%20Concerned%20Goods%20-%20Tax%20Invoices%20and%20Input%20Tax%20recovery%20-%2008%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/VATP045%20-%20Concerned%20Goods%20-%20Tax%20Invoices%20and%20Input%20Tax%20recovery%20-%2008%202026.pdf"
+ },
+ {
+  "id": "vatp044",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP044",
+  "year": 2025,
+  "title": {
+   "en": "Imported services (Concerned Services): output tax, invoices and input tax",
+   "ar": "الخدمات المعنية: احتساب ضريبة المخرجات وإصدار الفواتير الضريبية واسترداد ضريبة المدخلات",
+   "ru": "Импортируемые услуги (Concerned Services): исходящий НДС, счета и вычет"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP044-Concerned-services-Tax-invoices-and-input-tax-recovery-26-05-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP044-Concerned-services-Tax-invoices-and-input-tax-recovery-26-05-2025.pdf"
+ },
+ {
+  "id": "vatp043",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP043",
+  "year": 2025,
+  "title": {
+   "en": "Reverse charge on precious metals and precious stones",
+   "ar": "تطبيق آلية الاحتساب العكسي على المعادن الثمينة والأحجار الكريمة",
+   "ru": "Обратное начисление НДС по драгоценным металлам и камням"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces VATP032.",
+   "ar": "يحل محل التوضيح العام VATP032.",
+   "ru": "Заменяет разъяснение VATP032."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP043-Precious-Metals-and-Precious-Stones-01-05-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP043-Precious-Metals-and-Precious-Stones-01-05-2025.pdf"
+ },
+ {
+  "id": "vatp042",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP042",
+  "year": 2025,
+  "title": {
+   "en": "Value of supply in barter transactions",
+   "ar": "قيمة التوريد: معاملات المقايضة",
+   "ru": "Стоимость поставки при бартере"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP042-Barter-Transactions-28-04-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP042-Barter-Transactions-28-04-2025.pdf"
+ },
+ {
+  "id": "vatp041",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP041",
+  "year": 2025,
+  "title": {
+   "en": "SWIFT messages and input tax recovery",
+   "ar": "رسائل السويفت",
+   "ru": "Сообщения SWIFT и вычет входящего НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces VATP036.",
+   "ar": "يحل محل التوضيح العام VATP036.",
+   "ru": "Заменяет разъяснение VATP036."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP041-Swift-Messages-11-04%202025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP041-Swift-Messages-11-04%202025.pdf"
+ },
+ {
+  "id": "vatp040",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP040",
+  "year": 2025,
+  "title": {
+   "en": "VAT Executive Regulation amendments made by Cabinet Decision No. 100 of 2024",
+   "ar": "تعديلات اللائحة التنفيذية لقانون ضريبة القيمة المضافة بموجب قرار مجلس الوزراء رقم (100) لسنة 2024",
+   "ru": "Поправки к Исполнительному регламенту по НДС: Решение Кабинета министров № 100 от 2024 года"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP040%20-%20Amendments%20to%20VAT%20ER%20-%2014%2003%202025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP040%20-%20Amendments%20to%20VAT%20ER%20-%2014%2003%202025.pdf"
+ },
+ {
+  "id": "vatp039",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP039",
+  "year": 2025,
+  "title": {
+   "en": "Cryptocurrency mining",
+   "ar": "تعدين العملات الرقمية",
+   "ru": "Майнинг криптовалют"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/VATP039-Crypto-Mining.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/VATP039-Crypto-Mining.pdf"
+ },
+ {
+  "id": "vatp036",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP036",
+  "year": 2025,
+  "title": {
+   "en": "SWIFT messages (earlier version)",
+   "ar": "رسائل السويفت (النسخة السابقة)",
+   "ru": "Сообщения SWIFT (прежняя версия)"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by VATP041.",
+   "ar": "حل محله التوضيح العام VATP041.",
+   "ru": "Заменено разъяснением VATP041."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP036-Input-tax-recovery-SWIFT-messages-04-04-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP036-Input-tax-recovery-SWIFT-messages-04-04-2025.pdf"
+ },
+ {
+  "id": "vatp032",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP032",
+  "year": 2025,
+  "title": {
+   "en": "Gold and diamond making charges",
+   "ar": "الذهب والألماس: تعديل المعاملة الضريبية لخدمة المصنعية",
+   "ru": "Золото и бриллианты: плата за изготовление"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by VATP043.",
+   "ar": "حل محله التوضيح العام VATP043.",
+   "ru": "Заменено разъяснением VATP043."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP032-Gold-and-Diamond-Making-Charge-Replacement-30-04-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VATP032-Gold-and-Diamond-Making-Charge-Replacement-30-04-2025.pdf"
+ },
+ {
+  "id": "vatp038",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP038",
+  "year": 2024,
+  "title": {
+   "en": "Manpower services and visa facilitation services",
+   "ar": "خدمات توفير القوى العاملة مقابل خدمات كفالة الموظفين",
+   "ru": "Предоставление персонала и визовая поддержка сотрудников"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/VATP038%20-%20Manpower%20vs%20Visa%20Facilitation%20Services%20-%2030%2005%202024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/VATP038%20-%20Manpower%20vs%20Visa%20Facilitation%20Services%20-%2030%2005%202024.pdf"
+ },
+ {
+  "id": "vatp037",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP037",
+  "year": 2024,
+  "title": {
+   "en": "Natural persons acting as board directors",
+   "ar": "قيام شخص طبيعي بتأدية مهام عضو مجلس الإدارة",
+   "ru": "Физические лица в роли членов совета директоров"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces VATP031.",
+   "ar": "يحل محل التوضيح العام VATP031.",
+   "ru": "Заменяет разъяснение VATP031."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP037%20-%20Director%20services%20-%20for%20publishing%20-%2013%2005%202024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP037%20-%20Director%20services%20-%20for%20publishing%20-%2013%2005%202024.pdf"
+ },
+ {
+  "id": "vatp035",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP035",
+  "year": 2023,
+  "title": {
+   "en": "Parts and pieces of electronic devices",
+   "ar": "الأجزاء والقطع الخاصة بالأجهزة الإلكترونية",
+   "ru": "Части и детали электронных устройств"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/Relevant%20Publications/VATP035%20-%20Criteria%20Pieces%20and%20Parts%20Electronic%20Devices%20-%2001%2012%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/Relevant%20Publications/VATP035%20-%20Criteria%20Pieces%20and%20Parts%20Electronic%20Devices%20-%2001%2012%202023.pdf"
+ },
+ {
+  "id": "vatp034",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP034",
+  "year": 2023,
+  "title": {
+   "en": "Reverse charge on electronic devices",
+   "ar": "تطبيق آلية الاحتساب العكسي على الأجهزة الإلكترونية بين المسجلين",
+   "ru": "Обратное начисление НДС по электронным устройствам"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP034%20-%20Reverse%20Charge%20Mechanism%20on%20Electronic%20Devices%20-%2006%2010%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP034%20-%20Reverse%20Charge%20Mechanism%20on%20Electronic%20Devices%20-%2006%2010%202023.pdf"
+ },
+ {
+  "id": "vatp033",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP033",
+  "year": 2023,
+  "title": {
+   "en": "Reporting e-commerce supplies by emirate",
+   "ar": "تعديلات على الإقرار على أساس الإمارة: توريدات التجارة الإلكترونية",
+   "ru": "Отражение поставок электронной торговли по эмиратам"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/VATP033%20-%20Amendments%20to%20Emirates%20Reporting%20-%2023%2002%202023.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/VATP033%20-%20Amendments%20to%20Emirates%20Reporting%20-%2023%2002%202023.pdf"
+ },
+ {
+  "id": "vatp031",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP031",
+  "year": null,
+  "title": {
+   "en": "Natural persons acting as board directors (earlier version)",
+   "ar": "قيام شخص طبيعي بتأدية مهام عضو مجلس الإدارة (النسخة السابقة)",
+   "ru": "Физические лица в роли членов совета директоров (прежняя версия)"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by VATP037.",
+   "ar": "حل محله التوضيح العام VATP037.",
+   "ru": "Заменено разъяснением VATP037."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP031%20-%20Director%20services%20-%20Final%20-%2013%2005%202024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP031%20-%20Director%20services%20-%20Final%20-%2013%2005%202024.pdf"
+ },
+ {
+  "id": "vatp030",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP030",
+  "year": 2022,
+  "title": {
+   "en": "VAT Law amendments made by Federal Decree-Law No. 18 of 2022",
+   "ar": "تعديلات قانون ضريبة القيمة المضافة بموجب المرسوم بقانون اتحادي رقم (18) لسنة 2022",
+   "ru": "Поправки к Закону об НДС: Федеральный декрет-закон № 18 от 2022 года"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP030%20-%20Amendments%20to%20VAT%20Decree-Law%20-%2017%2011%202022.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/VAT/PublicClarifications/VATP030%20-%20Amendments%20to%20VAT%20Decree-Law%20-%2017%2011%202022.pdf"
+ },
+ {
+  "id": "vatp028",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP028",
+  "year": 2021,
+  "title": {
+   "en": "Input tax on mobile phones, airtime and data for staff",
+   "ar": "الهواتف المتحركة ودقائق المكالمات وحزم البيانات المتاحة للموظفين لأغراض الأعمال",
+   "ru": "Входящий НДС по мобильным телефонам и связи для сотрудников"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/2022/AR/VATP028%20-%20Input%20Tax%20Recovery%20-%20Mobile%20Phones%20Airtime%20and%20Data%20-%2029%2011%202021%20Arabic.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/2022/AR/VATP028%20-%20Input%20Tax%20Recovery%20-%20Mobile%20Phones%20Airtime%20and%20Data%20-%2029%2011%202021%20Arabic.pdf"
+ },
+ {
+  "id": "vatp027",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP027",
+  "year": 2021,
+  "title": {
+   "en": "Goods supplied in a Designated Zone and related delivery services",
+   "ar": "السلع التي يتم توريدها في منطقة محددة وخدمات الشحن أو التوصيل المرتبطة بها",
+   "ru": "Поставка товаров в назначенной зоне и услуги доставки"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP027%20-%20Goods%20and%20services%20supplied%20in%20a%20DZ.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP027%20-%20Goods%20and%20services%20supplied%20in%20a%20DZ.pdf"
+ },
+ {
+  "id": "vatp026",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP026",
+  "year": 2021,
+  "title": {
+   "en": "VAT registration of sole establishments",
+   "ar": "تسجيل المؤسسات الفردية لأغراض ضريبة القيمة المضافة",
+   "ru": "Регистрация индивидуальных предприятий по НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP026%20-%20Sole%20Establishments%20-%20Legal%20and%20Natural%20-%2005%2005%202021.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP026%20-%20Sole%20Establishments%20-%20Legal%20and%20Natural%20-%2005%2005%202021.pdf"
+ },
+ {
+  "id": "vatp025",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP025",
+  "year": 2021,
+  "title": {
+   "en": "Temporary zero rate for certain medical equipment",
+   "ar": "إخضاع بعض المعدات الطبية لنسبة الصفر بصورة مؤقتة",
+   "ru": "Временная нулевая ставка на отдельное медицинское оборудование"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "The temporary rate ended on 31 December 2021.",
+   "ar": "انتهت النسبة المؤقتة في 31 ديسمبر 2021.",
+   "ru": "Временная ставка действовала до 31 декабря 2021 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP025%20-%20Zero-rating%20certain%20medical%20equipment%20-%2006%2004%202021.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP025%20-%20Zero-rating%20certain%20medical%20equipment%20-%2006%2004%202021.pdf"
+ },
+ {
+  "id": "vatp024",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP024",
+  "year": 2021,
+  "title": {
+   "en": "Adjustment for bad debts",
+   "ar": "التسوية على أساس خصم الديون المعدومة",
+   "ru": "Корректировка НДС по безнадежным долгам"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/VATP024%20-%20Adjustment%20on%20account%20of%20Bad%20Debts%20-%2017%2003%202021.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP024%20-%20Adjustment%20on%20account%20of%20Bad%20Debts%20AR%20-%2017%2003%202021.pdf"
+ },
+ {
+  "id": "vatp022",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP022",
+  "year": 2020,
+  "title": {
+   "en": "Owners associations and management entities in Dubai",
+   "ar": "جمعيات الملاك وجهات الإدارة في إمارة دبي",
+   "ru": "Ассоциации собственников и управляющие организации в Дубае"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP022%20-%20Dubai%20Owners%20Associations%20and%20Management%20Entities%20-%2002%2011%202020.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP022%20-%20Dubai%20Owners%20Associations%20and%20Management%20Entities%20-%2002%2011%202020.pdf"
+ },
+ {
+  "id": "vatp020",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP020",
+  "year": 2020,
+  "title": {
+   "en": "\"VAT-free\" special offers",
+   "ar": "عروض خاصة \"خالٍ من ضريبة القيمة المضافة\"",
+   "ru": "Акции «без НДС»"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP020%20-%20VAT-free%20special%20offers.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP020%20-%20VAT-free%20special%20offers.pdf"
+ },
+ {
+  "id": "vatp019",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP019",
+  "year": 2020,
+  "title": {
+   "en": "Zero rate for exported services",
+   "ar": "تطبيق نسبة الصفر على تصدير الخدمات",
+   "ru": "Нулевая ставка при экспорте услуг"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP019%20-%20Zero-rating%20certain%20exported%20services.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP019%20-%20Zero-rating%20certain%20exported%20services.pdf"
+ },
+ {
+  "id": "vatp018",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP018",
+  "year": 2020,
+  "title": {
+   "en": "Change in the permitted use of a building",
+   "ar": "تغيير الاستخدام المصرح به للمبنى",
+   "ru": "Изменение разрешенного использования здания"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP018%20-%20Real%20Estate%20-%20Change%20in%20permitted%20use%20of%20a%20building.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP018%20-%20Real%20Estate%20-%20Change%20in%20permitted%20use%20of%20a%20building.pdf"
+ },
+ {
+  "id": "vatp017",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP017",
+  "year": 2020,
+  "title": {
+   "en": "Time frame for recovering input tax",
+   "ar": "الإطار الزمني لاسترداد ضريبة المدخلات",
+   "ru": "Срок для вычета входящего НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/Time-frame%20for%20recovering%20Input%20Tax.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/Time-frame%20for%20recovering%20Input%20Tax.pdf"
+ },
+ {
+  "id": "vatp016",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP016",
+  "year": 2019,
+  "title": {
+   "en": "Business-to-business healthcare services",
+   "ar": "توريدات خدمات الرعاية الصحية من أعمال إلى أعمال",
+   "ru": "Медицинские услуги между компаниями"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP016%20-%20B2B%20healthcare%20services%20-%2024%2010%202019.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP016%20-%20B2B%20healthcare%20services%20-%2024%2010%202019.pdf"
+ },
+ {
+  "id": "vatp015",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP015",
+  "year": 2019,
+  "title": {
+   "en": "Transfer of a business as a going concern",
+   "ar": "انتقال الأعمال كمنشأة عاملة",
+   "ru": "Передача действующего бизнеса"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP015%20-%20TOGC%20-%2018%2007%202019.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP015%20-%20TOGC%20-%2018%2007%202019.pdf"
+ },
+ {
+  "id": "vatp014",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP014",
+  "year": 2019,
+  "title": {
+   "en": "Options and option premiums",
+   "ar": "معاملة ضريبة القيمة المضافة لعقود الخيارات ورسوم عقود الخيارات",
+   "ru": "Опционы и опционные премии"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP014%20-%20Public%20clarification%20-%20Option%20premiums.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP014%20-%20Public%20clarification%20-%20Option%20premiums.pdf"
+ },
+ {
+  "id": "vatp013",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP013",
+  "year": 2019,
+  "title": {
+   "en": "Disbursements and reimbursements",
+   "ar": "تعويض المدفوعات والمصروفات",
+   "ru": "Возмещение платежей и расходов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP013%20-%20Disbursements%20and%20Reimbursements.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP013%20-%20Disbursements%20and%20Reimbursements.pdf"
+ },
+ {
+  "id": "vatp012",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP012",
+  "year": 2019,
+  "title": {
+   "en": "Import of goods by agents for VAT registrants",
+   "ar": "استيراد السلع من قبل الوكلاء نيابة عن أشخاص مسجلين لضريبة القيمة المضافة",
+   "ru": "Импорт товаров агентами для плательщиков НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/2022/AR/VATP012%20-%20Importation%20of%20goods%20by%20agents.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/2022/AR/VATP012%20-%20Importation%20of%20goods%20by%20agents.pdf"
+ },
+ {
+  "id": "vatp011",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP011",
+  "year": null,
+  "title": {
+   "en": "Donations, grants and sponsorships",
+   "ar": "التبرعات والمنح ومساهمات الرعاية",
+   "ru": "Пожертвования, гранты и спонсорство"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP011%20-%20Donation%20Grants%20and%20Sponsorships.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP011%20-%20Donation%20Grants%20and%20Sponsorships.pdf"
+ },
+ {
+  "id": "vatp010",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP010",
+  "year": null,
+  "title": {
+   "en": "Bank interest and dividends",
+   "ar": "الفوائد البنكية وتوزيعات الأرباح",
+   "ru": "Банковские проценты и дивиденды"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP010%20Interest%20and%20Dividends.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/VATP010%20Interest%20and%20Dividends.pdf"
+ },
+ {
+  "id": "vatp009",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP009",
+  "year": null,
+  "title": {
+   "en": "Date of supply for independent directors",
+   "ar": "تاريخ التوريد لأعضاء مجالس الإدارات المستقلين",
+   "ru": "Дата поставки услуг независимых директоров"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/Date%20of%20Supply%20of%20Directors%20Fees.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/Date%20of%20Supply%20of%20Directors%20Fees.pdf"
+ },
+ {
+  "id": "vatp008",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP008",
+  "year": null,
+  "title": {
+   "en": "Farm houses and farm land",
+   "ar": "منزل المزرعة والأرض الزراعية",
+   "ru": "Фермерские дома и земля"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/08-Farms.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/08-Farms.pdf"
+ },
+ {
+  "id": "vatp007",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP007",
+  "year": null,
+  "title": {
+   "en": "Public transportation",
+   "ar": "النقل العام",
+   "ru": "Общественный транспорт"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/07-%20Public%20Transportation.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/07-%20Public%20Transportation.pdf"
+ },
+ {
+  "id": "vatp006",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP006",
+  "year": null,
+  "title": {
+   "en": "Tax invoices",
+   "ar": "الفواتير الضريبية",
+   "ru": "Налоговые счета"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/06-Tax-Invoices.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/06-Tax-Invoices.pdf"
+ },
+ {
+  "id": "vatp005",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP005",
+  "year": null,
+  "title": {
+   "en": "Blocked input tax on entertainment services",
+   "ar": "ضريبة المدخلات غير القابلة للاسترداد: الخدمات الترفيهية",
+   "ru": "Входящий НДС по представительским расходам, не подлежащий вычету"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/05-VAT-Entertainment-Services.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/05-VAT-Entertainment-Services.pdf"
+ },
+ {
+  "id": "vatp004",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP004",
+  "year": null,
+  "title": {
+   "en": "Exchange rates for VAT",
+   "ar": "استخدام أسعار الصرف لغايات ضريبة القيمة المضافة",
+   "ru": "Курсы валют для целей НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/04-use-of-exchange-rates.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/04-use-of-exchange-rates.pdf"
+ },
+ {
+  "id": "vatp003",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP003",
+  "year": null,
+  "title": {
+   "en": "Labour accommodation: residential or serviced property",
+   "ar": "سكن العمال: سكني أم مزود بالخدمات",
+   "ru": "Жилье для рабочих: жилое или с обслуживанием"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/03-Labour-Accomodation-residential-versus-serviced-property.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/03-Labour-Accomodation-residential-versus-serviced-property.pdf"
+ },
+ {
+  "id": "vatp002",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP002",
+  "year": null,
+  "title": {
+   "en": "Profit margin scheme: eligible goods",
+   "ar": "آلية هامش الربح: السلع المؤهلة",
+   "ru": "Схема маржи прибыли: подходящие товары"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/02-profit-margin-scheme.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/02-profit-margin-scheme.pdf"
+ },
+ {
+  "id": "vatp001",
+  "topic": "vat",
+  "type": "clarification",
+  "number": "VATP001",
+  "year": null,
+  "title": {
+   "en": "Compensation-type payments",
+   "ar": "المعاملة الضريبية لدفعات التعويضات",
+   "ru": "Компенсационные выплаты"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Guides/VAT/PublicClarifications/01-compensation-type-payments.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Guides/VAT/PublicClarifications/01-compensation-type-payments.pdf"
+ },
+ {
+  "id": "vatgrh1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGRH1",
+  "year": 2026,
+  "title": {
+   "en": "VAT refund for UAE nationals building new homes",
+   "ar": "رد ضريبة القيمة المضافة لمواطني الدولة عن بناء المساكن الجديدة",
+   "ru": "Возврат НДС гражданам ОАЭ при строительстве жилья"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/VAT%20Refund%20for%20UAE%20Nationals%20Building%20New%20Residences%20-%20EN%20-%2009%2006%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/VAT%20Refund%20for%20UAE%20Nationals%20Building%20New%20Residences%20-%20AR%20-%2009%2006%202026.pdf"
+ },
+ {
+  "id": "vatged1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGED1",
+  "year": 2026,
+  "title": {
+   "en": "Education sector",
+   "ar": "قطاع التعليم",
+   "ru": "Сектор образования"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/VAT%20Education%20Guide%20-%2029%2006%202026-rep.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/VAT%20Education%20Guide%20-%20AR%20-%2029%2006%202026.pdf"
+ },
+ {
+  "id": "vatgpm1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGPM1",
+  "year": 2026,
+  "title": {
+   "en": "Profit margin scheme",
+   "ar": "آلية هامش الربح",
+   "ru": "Схема маржи прибыли"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Profit%20Margin-Scheme-EN-02-01-2026-re.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Profit%20Margin%20Scheme%20-%20AR%20-%2016%2003%202026.pdf"
+ },
+ {
+  "id": "vatgex1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGEX1",
+  "year": 2025,
+  "title": {
+   "en": "VAT administrative exceptions",
+   "ar": "الاستثناءات الإدارية: ضريبة القيمة المضافة",
+   "ru": "Административные исключения по НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VAT%20Administrative%20Exceptions%20Guide%20-%20EN%20-%2005%2012%202025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/VAT%20Administrative%20Exceptions%20Guide%20-%20AR%20-%2005%2012%202025.pdf"
+ },
+ {
+  "id": "vatgit1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGIT1",
+  "year": 2025,
+  "title": {
+   "en": "Input tax apportionment: special methods",
+   "ar": "تجزئة ضريبة المدخلات: الآليات الخاصة",
+   "ru": "Распределение входящего НДС: специальные методы"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/Input_Tax_Apportionment_Special_Methods/Input%20Tax%20Apportionment%20Guide%20EN%20-%2030%2009%202025.pdf",
+  "url_ar": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=ar/VAT_VAT_Guides/Input_Tax_Apportionment_Special_Methods/Input%20Tax%20Apportionment%20Guide%20AR%20-%2030%2009%202025.pdf"
+ },
+ {
+  "id": "vatgrm1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGRM1",
+  "year": 2022,
+  "title": {
+   "en": "VAT refund for building and operating mosques",
+   "ar": "رد ضريبة القيمة المضافة عن بناء المساجد وتشغيلها",
+   "ru": "Возврат НДС по строительству и содержанию мечетей"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/Refund_of_VAT_Incurred_on_the_Construction_and_Operation_of_Mosques/Refund_VAT_on_the_Construction_and_Operation_of_Mosques_EN_08_11_2022_EN.pdf",
+  "url_ar": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=ar/VAT_VAT_Guides/Refund_of_VAT_Incurred_on_the_Construction_and_Operation_of_Mosques/Refund_VAT_on_the_Construction_and_Operation_of_Mosques_08_11_2022_AR.pdf"
+ },
+ {
+  "id": "vatgam1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGAM1",
+  "year": 2021,
+  "title": {
+   "en": "Automotive sector",
+   "ar": "قطاع المركبات",
+   "ru": "Автомобильный сектор"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/Automotive_Sector/Automotive_Sector_EN_29_06_2021_EN.pdf",
+  "url_ar": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=ar/VAT_VAT_Guides/Automotive_Sector/Automotive_Sector_AR_29_06_2021_AR.pdf"
+ },
+ {
+  "id": "vatgre1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGRE1",
+  "year": 2021,
+  "title": {
+   "en": "Real estate",
+   "ar": "القطاع العقاري",
+   "ru": "Недвижимость"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/Real_Estate_Guide/Real_Estate_Guide_VATGRE1_EN_19_04_2021_EN.pdf",
+  "url_ar": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=ar/VAT_VAT_Guides/Real_Estate_Guide/Real_Estate_Guide_VATGRE1_AR_19_04_2021_AR.pdf"
+ },
+ {
+  "id": "vatgec1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGEC1",
+  "year": 2020,
+  "title": {
+   "en": "E-commerce",
+   "ar": "التجارة الإلكترونية",
+   "ru": "Электронная торговля"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/E_Commerce/E_Commerce_VAT%20Guide_EN_09_08_2020_EN.pdf",
+  "url_ar": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=ar/VAT_VAT_Guides/E_Commerce/E_Commerce_VAT%20Guide_AR_09_08_2020_AR.pdf"
+ },
+ {
+  "id": "vatgch1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGCH1",
+  "year": 2020,
+  "title": {
+   "en": "Charities",
+   "ar": "الجهات الخيرية",
+   "ru": "Благотворительные организации"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/Charities_Guide/Charities_VAT_Guide_VATGCH1_EN_29_04_2020_EN.pdf",
+  "url_ar": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=ar/VAT_VAT_Guides/Charities_Guide/Charities_VAT_Guide_VATGCH1_29_04_2020_AR.pdf"
+ },
+ {
+  "id": "vatgfs1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGFS1",
+  "year": 2019,
+  "title": {
+   "en": "Financial services",
+   "ar": "الخدمات المالية",
+   "ru": "Финансовые услуги"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/Financial_Services_VAT_Guide/Financial_Services_VAT_Guide_VATGFS1_EN_07_2019_EN.pdf",
+  "url_ar": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=ar/VAT_VAT_Guides/Financial_Services_VAT_Guide/Financial_Services_VAT_Guide_VATGFS1_07_2019_AR.pdf"
+ },
+ {
+  "id": "vatggr101",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGGR101",
+  "year": 2018,
+  "title": {
+   "en": "VAT tax groups",
+   "ar": "المجموعات الضريبية",
+   "ru": "Налоговые группы по НДС"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/Tax_Groups_Guide_Value_Added_Tax/Tax_Groups_Guide_EN.pdf",
+  "url_ar": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=ar/VAT_VAT_Guides/Tax_Groups_Guide_Value_Added_Tax/Tax_Groups_Guide_AR.pdf"
+ },
+ {
+  "id": "vatgin1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGIN1",
+  "year": 2018,
+  "title": {
+   "en": "Insurance",
+   "ar": "التأمين",
+   "ru": "Страхование"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/Insurance_Guide/Insurance_VAT_Guide_VATGIN_September_2018_EN.pdf",
+  "url_ar": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=ar/VAT_VAT_Guides/Insurance_Guide/Insurance_VAT_Guide_VATGIN_September_2018_AR.pdf"
+ },
+ {
+  "id": "vatgdz1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGDZ1",
+  "year": 2018,
+  "title": {
+   "en": "Designated Zones",
+   "ar": "المناطق المحددة",
+   "ru": "Назначенные зоны (Designated Zones)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/Designated_Zones_VAT_Guide/Designated_Zones_VAT_Guide_EN.pdf",
+  "url_ar": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=ar/VAT_VAT_Guides/Designated_Zones_VAT_Guide/Designated_Zones_VAT_Guide_AR.pdf"
+ },
+ {
+  "id": "vatgds1",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATGDS1",
+  "year": 2018,
+  "title": {
+   "en": "Directors' services",
+   "ar": "خدمات عضو مجلس الإدارة",
+   "ru": "Услуги членов совета директоров"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/Directors_Services/Directors_Services_Guide_EN.pdf",
+  "url_ar": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=ar/VAT_VAT_Guides/Directors_Services/Directors_Services_Guide_AR.pdf"
+ },
+ {
+  "id": "vatg001",
+  "topic": "vat",
+  "type": "guide",
+  "number": "VATG001",
+  "year": 2018,
+  "title": {
+   "en": "VAT guide for taxable persons",
+   "ar": "دليل الخاضعين للضريبة: ضريبة القيمة المضافة",
+   "ru": "Руководство по НДС для налогоплательщиков"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Issued June 2018, before later changes to the law and regulation.",
+   "ar": "صدر في يونيو 2018 قبل التعديلات اللاحقة على القانون واللائحة.",
+   "ru": "Выпущено в июне 2018 года, до последующих поправок к закону и регламенту."
+  },
+  "url_en": "https://tax.gov.ae/DownloadOpenTextFile?fileUrl=en/VAT_VAT_Guides/Taxable_Person_Guide_Value_Added_Tax/Taxable_Person_Guide_June_2018_EN.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "cd-173-2026",
+  "topic": "e-invoicing",
+  "type": "cabinet",
+  "number": "173",
+  "year": 2026,
+  "title": {
+   "en": "E-invoicing violations and administrative penalties",
+   "ar": "المخالفات والغرامات الإدارية المترتبة على مخالفة التشريعات المنظمة لنظام الفوترة الإلكترونية",
+   "ru": "Нарушения и административные штрафы в системе электронных счетов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces Cabinet Decision No. 106 of 2025.",
+   "ar": "يحل محل قرار مجلس الوزراء رقم (106) لسنة 2025.",
+   "ru": "Заменяет документ: Решение Кабинета министров № 106 от 2025 года."
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_En.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/10/Cabinet-Decision-No.-173-of-2026-On-the-Violations-and-Administrative-Penalties-Resulting-from-Violation-of-the-Legislation-Regulating-the-Electronic-Invoicing-System_Ar.pdf"
+ },
+ {
+  "id": "cd-106-2025",
+  "topic": "e-invoicing",
+  "type": "cabinet",
+  "number": "106",
+  "year": 2025,
+  "title": {
+   "en": "E-invoicing violations and administrative penalties (earlier decision)",
+   "ar": "المخالفات والغرامات الإدارية المترتبة على مخالفة التشريعات المنظمة لنظام الفوترة الإلكترونية (القرار السابق)",
+   "ru": "Нарушения и штрафы в системе электронных счетов (прежнее решение)"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Cabinet Decision No. 173 of 2026.",
+   "ar": "حل محله قرار مجلس الوزراء رقم (173) لسنة 2026.",
+   "ru": "Заменено документом: Решение Кабинета министров № 173 от 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet%20Decision%20No.%20106%20of%202025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet%20Decision%20No.%20106%20of%202025AR.pdf"
+ },
+ {
+  "id": "md-269-2026",
+  "topic": "e-invoicing",
+  "type": "ministerial",
+  "number": "269",
+  "year": 2026,
+  "title": {
+   "en": "Second amendment of Ministerial Decision No. 243 of 2025",
+   "ar": "التعديل الثاني للقرار الوزاري رقم (243) لسنة 2025 بشأن نظام الفوترة الإلكترونية",
+   "ru": "Вторые поправки к Министерскому решению № 243 от 2025 года"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Already included in the consolidated text of Ministerial Decision No. 243 of 2025.",
+   "ar": "مدرج في النص الموحد: القرار الوزاري رقم (243) لسنة 2025.",
+   "ru": "Уже учтено в сводном тексте: Министерское решение № 243 от 2025 года."
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.-269-of-2026-amending-MD-No.-243-of-2025-En.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.-269-of-2026-amending-MD-No.-243-of-2025-Ar.pdf"
+ },
+ {
+  "id": "md-197-2026",
+  "topic": "e-invoicing",
+  "type": "ministerial",
+  "number": "197",
+  "year": 2026,
+  "title": {
+   "en": "First amendment of Ministerial Decision No. 243 of 2025",
+   "ar": "التعديل الأول للقرار الوزاري رقم (243) لسنة 2025 بشأن نظام الفوترة الإلكترونية",
+   "ru": "Первые поправки к Министерскому решению № 243 от 2025 года"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 October 2026. Already included in the consolidated text of Ministerial Decision No. 243 of 2025.",
+   "ar": "يسري اعتباراً من 1 أكتوبر 2026. مدرج في النص الموحد: القرار الوزاري رقم (243) لسنة 2025.",
+   "ru": "Действует с 1 октября 2026 года. Уже учтено в сводном тексте: Министерское решение № 243 от 2025 года."
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/10/Ministerial-Decision-No.-197-of-2026-%E2%80%93-Amending-Certain-Provisions-of-Ministerial-Decision-No.-243-of-2025-on-the-Electronic-Invoicing-System_En.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/10/Ministerial-Decision-No.-197-of-2026-%E2%80%93-Amending-Certain-Provisions-of-Ministerial-Decision-No.-243-of-2025-on-the-Electronic-Invoicing-System_Ar.pdf"
+ },
+ {
+  "id": "md-168-2026",
+  "topic": "e-invoicing",
+  "type": "ministerial",
+  "number": "168",
+  "year": 2026,
+  "title": {
+   "en": "Accreditation of e-invoicing service providers: eligibility and procedure",
+   "ar": "معايير قبول وإجراءات اعتماد مزودي الخدمات",
+   "ru": "Аккредитация поставщиков услуг электронных счетов: критерии и порядок"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 October 2026. Replaces Ministerial Decision No. 64 of 2025.",
+   "ar": "يسري اعتباراً من 1 أكتوبر 2026. يحل محل القرار الوزاري رقم (64) لسنة 2025.",
+   "ru": "Действует с 1 октября 2026 года. Заменяет документ: Министерское решение № 64 от 2025 года."
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/10/Ministerial-Decision-No-168-of-2026-on-Eligibility-criteria-and-Accreditation-Procedure-EN-FINAL.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/10/Ministerial-Decision-No-168-of-2026-on-Eligibility-criteria-and-Accreditation-Procedure-AR-FINAL.pdf"
+ },
+ {
+  "id": "md-66-2026",
+  "topic": "e-invoicing",
+  "type": "ministerial",
+  "number": "66",
+  "year": 2026,
+  "title": {
+   "en": "Amendment of Ministerial Decision No. 244 of 2025 on e-invoicing dates",
+   "ar": "تعديل بعض أحكام القرار الوزاري رقم (244) لسنة 2025 بشأن تطبيق نظام الفوترة الإلكترونية",
+   "ru": "Поправки к Министерскому решению № 244 от 2025 года о внедрении электронных счетов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Already included in the consolidated text of Ministerial Decision No. 244 of 2025.",
+   "ar": "مدرج في النص الموحد: القرار الوزاري رقم (244) لسنة 2025.",
+   "ru": "Уже учтено в сводном тексте: Министерское решение № 244 от 2025 года."
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-Ar-20260514.pdf"
+ },
+ {
+  "id": "md-56-2026",
+  "topic": "e-invoicing",
+  "type": "ministerial",
+  "number": "56",
+  "year": 2026,
+  "title": {
+   "en": "Amendment of the service provider accreditation rules",
+   "ar": "تعديل بعض أحكام القرار الوزاري رقم (64) لسنة 2025 بشأن اعتماد مزودي الخدمات",
+   "ru": "Поправки к правилам аккредитации поставщиков услуг"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Ministerial Decision No. 168 of 2026 from 1 October 2026.",
+   "ar": "حل محله القرار الوزاري رقم (168) لسنة 2026 اعتباراً من 1 أكتوبر 2026.",
+   "ru": "Заменено документом: Министерское решение № 168 от 2026 года, с 1 октября 2026 года."
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-56-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-64-of-2025-En-20260510.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-56-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-64-of-2025-Ar-20260510.pdf"
+ },
+ {
+  "id": "md-244-2025",
+  "topic": "e-invoicing",
+  "type": "ministerial",
+  "number": "244",
+  "year": 2025,
+  "title": {
+   "en": "Implementation of the Electronic Invoicing System: phases and dates",
+   "ar": "تطبيق نظام الفوترة الإلكترونية",
+   "ru": "Внедрение системы электронных счетов: этапы и даты"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Ministerial Decision No. 66 of 2026.",
+   "ar": "نص موحد يشمل التعديلات بموجب القرار الوزاري رقم (66) لسنة 2026.",
+   "ru": "Сводный текст с поправками по министерскому решению № 66 от 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Ministerial%20Decision%20No.%20244%20of%202025%20on%20The%20Implementation%20of%20the%20Electronic%20Invoicing%20System%20-%20publishing%20-%2007%202026-ar.pdf"
+ },
+ {
+  "id": "md-243-2025",
+  "topic": "e-invoicing",
+  "type": "ministerial",
+  "number": "243",
+  "year": 2025,
+  "title": {
+   "en": "Electronic Invoicing System: scope and requirements",
+   "ar": "نظام الفوترة الإلكترونية",
+   "ru": "Система электронных счетов: сфера действия и требования"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Ministerial Decisions No. 197 of 2026 and No. 269 of 2026.",
+   "ar": "نص موحد يشمل التعديلات بموجب القرارات الوزارية رقم (197) لسنة 2026 ورقم (269) لسنة 2026.",
+   "ru": "Сводный текст с поправками по министерским решениям № 197 от 2026 года и № 269 от 2026 года."
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.-243-of-2025-and-its-amendments-%E2%80%93-Consolidated-version-En.pdf",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2026/12/Ministerial-Decision-No.-243-of-2025-and-its-amendments-%E2%80%93-Consolidated-version-Ar.pdf"
+ },
+ {
+  "id": "md-64-2025",
+  "topic": "e-invoicing",
+  "type": "ministerial",
+  "number": "64",
+  "year": 2025,
+  "title": {
+   "en": "Accreditation of e-invoicing service providers",
+   "ar": "معايير قبول وإجراءات اعتماد مزودي الخدمات وفقاً لنظام الفوترة الإلكترونية",
+   "ru": "Аккредитация поставщиков услуг электронных счетов"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Ministerial Decision No. 168 of 2026 from 1 October 2026.",
+   "ar": "حل محله القرار الوزاري رقم (168) لسنة 2026 اعتباراً من 1 أكتوبر 2026.",
+   "ru": "Заменено документом: Министерское решение № 168 от 2026 года, с 1 октября 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/Ministerial%20Decision%20No.%2064%20of%202025%20and%20its%20amendments%20-%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/Ministerial%20Decision%20No.%2064%20of%202025%20and%20its%20amendments%20-%20publishing-Arabic.pdf"
+ },
+ {
+  "id": "einvoicing-guidelines",
+  "topic": "e-invoicing",
+  "type": "guide",
+  "number": "",
+  "year": 2026,
+  "title": {
+   "en": "UAE Electronic Invoicing Guidelines",
+   "ar": "إرشادات الفوترة الإلكترونية في دولة الإمارات",
+   "ru": "Руководство по системе электронных счетов ОАЭ"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "einvoice-mandatory-fields",
+  "topic": "e-invoicing",
+  "type": "guide",
+  "number": "",
+  "year": 2026,
+  "title": {
+   "en": "E-invoice mandatory field requirements",
+   "ar": "متطلبات الحقول الإلزامية للفاتورة الإلكترونية",
+   "ru": "Обязательные поля электронного счета"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoice-Mandatory-Field-Requirements.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "choosing-an-asp",
+  "topic": "e-invoicing",
+  "type": "guide",
+  "number": "",
+  "year": 2026,
+  "title": {
+   "en": "Choosing an Accredited Service Provider",
+   "ar": "اعتبارات اختيار مزود خدمة معتمد",
+   "ru": "Как выбрать аккредитованного поставщика услуг (ASP)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://mof.gov.ae/wp-content/uploads/2026/10/Considerations-for-selecting-an-Accredited-Service-Provider.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "law-19-2022",
+  "topic": "excise",
+  "type": "law",
+  "number": "19",
+  "year": 2022,
+  "title": {
+   "en": "Amendment of the Excise Tax Law",
+   "ar": "تعديل بعض أحكام قانون الضريبة الانتقائية",
+   "ru": "Поправки к Закону об акцизах"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Arabic text only. Already included in the consolidated text of Federal Decree-Law No. 7 of 2017.",
+   "ar": "النص متاح بالعربية فقط. مدرج في النص الموحد: المرسوم بقانون اتحادي رقم (7) لسنة 2017.",
+   "ru": "Только арабский текст. Уже учтено в сводном тексте: Федеральный декрет-закон № 7 от 2017 года."
+  },
+  "url_en": "",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2025/09/%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%B1%D9%82%D9%85-19-%D9%84%D8%B3%D9%86%D8%A9-2022-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A8%D8%B9%D8%B6-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%B1%D9%82%D9%85-7-%D9%84%D8%B3%D9%86%D8%A9-2017-%D9%81%D9%8A-%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D8%A9-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D8%A6%D9%8A%D8%A9.pdf"
+ },
+ {
+  "id": "law-7-2017",
+  "topic": "excise",
+  "type": "law",
+  "number": "7",
+  "year": 2017,
+  "title": {
+   "en": "Excise Tax (Excise Tax Law)",
+   "ar": "الضريبة الانتقائية",
+   "ru": "Акцизный налог (Закон об акцизах)"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Federal Decree-Laws No. 19 of 2022, No. 7 of 2025 and No. 17 of 2025.",
+   "ar": "نص موحد يشمل التعديلات بموجب المراسيم بقوانين اتحادية رقم (19) لسنة 2022 ورقم (7) لسنة 2025 ورقم (17) لسنة 2025.",
+   "ru": "Сводный текст с поправками по федеральным декретам-законам № 19 от 2022 года, № 7 от 2025 года и № 17 от 2025 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Federal%20Decree-Law%20No.%207%20of%202017%20and%20amendments%20-%20publishing%2003%2012%202025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Federal%20Decree-Law%20No.%207%20of%202017%20and%20amendments%20-%20publishing%2003%2012%202025%20-%20Arabic.pdf"
+ },
+ {
+  "id": "cd-137-2026",
+  "topic": "excise",
+  "type": "cabinet",
+  "number": "137",
+  "year": 2026,
+  "title": {
+   "en": "Excise price for tobacco products and liquids for electronic smoking devices",
+   "ar": "السعر الانتقائي لمنتجات التبغ والسوائل المستخدمة في أجهزة وأدوات التدخين الإلكترونية",
+   "ru": "Акцизная цена табачных изделий и жидкостей для электронных устройств для курения"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 September 2026. Replaces Cabinet Decision No. 55 of 2019.",
+   "ar": "يسري اعتباراً من 1 سبتمبر 2026. يحل محل قرار مجلس الوزراء رقم (55) لسنة 2019.",
+   "ru": "Действует с 1 сентября 2026 года. Заменяет документ: Решение Кабинета министров № 55 от 2019 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/Cabinet%20Decision%20No.%20137%20of%202026%20on%20Excise%20Price%20for%20Tobacco%20Products%20and%20Liquids%20used%20in%20Electronic%20Smoking%20Devices%20and%20Tools%20-%2018%2008%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/Cabinet%20Decision%20No.%20137%20of%202026%20on%20Excise%20Price%20for%20Tobacco%20Products%20and%20Liquids%20used%20in%20Electronic%20Smoking%20Devices%20and%20Tools%20-%2018%2008%202026-Arab.pdf"
+ },
+ {
+  "id": "cd-197-2025",
+  "topic": "excise",
+  "type": "cabinet",
+  "number": "197",
+  "year": 2025,
+  "title": {
+   "en": "Excise goods, tax rates or amounts, and calculation of the excise price",
+   "ar": "السلع الانتقائية والنسب أو المبالغ الضريبية التي تفرض عليها وكيفية احتساب السعر الانتقائي",
+   "ru": "Подакцизные товары, ставки или суммы налога и расчет акцизной цены"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 January 2026. Replaces Cabinet Decision No. 52 of 2019.",
+   "ar": "يسري اعتباراً من 1 يناير 2026. يحل محل قرار مجلس الوزراء رقم (52) لسنة 2019.",
+   "ru": "Действует с 1 января 2026 года. Заменяет документ: Решение Кабинета министров № 52 от 2019 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet-Decision-No-197-of-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Arabic/Cabinet-Decision-No-197-of-2025-Arabic.pdf"
+ },
+ {
+  "id": "cd-55-2019",
+  "topic": "excise",
+  "type": "cabinet",
+  "number": "55",
+  "year": 2019,
+  "title": {
+   "en": "Excise price for tobacco products",
+   "ar": "السعر الانتقائي لمنتجات التبغ",
+   "ru": "Акцизная цена табачных изделий"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Cabinet Decision No. 137 of 2026 from 1 September 2026.",
+   "ar": "حل محله قرار مجلس الوزراء رقم (137) لسنة 2026 اعتباراً من 1 سبتمبر 2026.",
+   "ru": "Заменено документом: Решение Кабинета министров № 137 от 2026 года, с 1 сентября 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Decision%20no%2055%20of%202019%20%20%20excise%20price%20for%20tobbaco%20products.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/cabinet%20decision%2055.pdf"
+ },
+ {
+  "id": "cd-52-2019",
+  "topic": "excise",
+  "type": "cabinet",
+  "number": "52",
+  "year": 2019,
+  "title": {
+   "en": "Excise goods, tax rates and calculation of the excise price",
+   "ar": "السلع الانتقائية والنسب الضريبية التي تفرض عليها وكيفية احتساب السعر الانتقائي",
+   "ru": "Подакцизные товары, ставки налога и расчет акцизной цены"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Cabinet Decision No. 197 of 2025 from 1 January 2026.",
+   "ar": "حل محله قرار مجلس الوزراء رقم (197) لسنة 2025 اعتباراً من 1 يناير 2026.",
+   "ru": "Заменено документом: Решение Кабинета министров № 197 от 2025 года, с 1 января 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Cabinet-Decision-No-52-of-2019%20-and-its-amendments-or-Publishing-18-09-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Cabinet-Decision-No-52-of-2019%20-and-its-amendments-or-Publishing-18-09-2025-Ar.pdf"
+ },
+ {
+  "id": "cd-33-2019",
+  "topic": "excise",
+  "type": "cabinet",
+  "number": "33",
+  "year": 2019,
+  "title": {
+   "en": "Penalties for breaches of the excise goods marking procedures",
+   "ar": "الغرامات الإدارية لمخالفة الإجراءات المتعلقة بتطبيق العلامات المميزة على السلع الانتقائية",
+   "ru": "Штрафы за нарушение порядка маркировки подакцизных товаров"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Cabinet%20Resolution%20No%2033%20of%202019%20on%20Administrative%20Penalties%20for%20Violations%20related%20to%20Marking%20Excis.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Cabinet%20Resolution%20No%2033%20AR.pdf"
+ },
+ {
+  "id": "cd-42-2018",
+  "topic": "excise",
+  "type": "cabinet",
+  "number": "42",
+  "year": 2018,
+  "title": {
+   "en": "Marking tobacco and tobacco products",
+   "ar": "وضع علامات مميزة على التبغ ومنتجاته",
+   "ru": "Маркировка табака и табачных изделий"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/05-Cabinet-Decision-No42of2018-on-Marking-Tobacco-and-Tobacco-products.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Cabinet%20Decision%20No%2042%20of%202018%20On%20Marking%20Tobacco%20and%20Tobacco%20Products%20AR.pdf"
+ },
+ {
+  "id": "cd-37-2017",
+  "topic": "excise",
+  "type": "cabinet",
+  "number": "37",
+  "year": 2017,
+  "title": {
+   "en": "Executive Regulation of the Excise Tax Law",
+   "ar": "اللائحة التنفيذية لقانون الضريبة الانتقائية",
+   "ru": "Исполнительный регламент по акцизному налогу"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Cabinet Decisions No. 108 of 2023 and No. 198 of 2025.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرارات مجلس الوزراء رقم (108) لسنة 2023 ورقم (198) لسنة 2025.",
+   "ru": "Сводный текст с поправками по решениям Кабинета министров № 108 от 2023 года и № 198 от 2025 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/Cabinet-Decision-No-37-of-2017-on-the-Executive-Regulation-and-its-amendments.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/Cabinet-Decision-No-37-of-2017-on-the-Executive-Regulation-and-its-amendments-Ar.pdf"
+ },
+ {
+  "id": "md-249-2025",
+  "topic": "excise",
+  "type": "ministerial",
+  "number": "249",
+  "year": 2025,
+  "title": {
+   "en": "Smoking cessation products excluded from tobacco products",
+   "ar": "استثناء منتجات الإقلاع عن التدخين من تعريف التبغ ومنتجاته",
+   "ru": "Исключение средств для отказа от курения из табачных изделий"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Issued under Cabinet Decision No. 52 of 2019, since replaced by Cabinet Decision No. 197 of 2025.",
+   "ar": "صدر بموجب قرار مجلس الوزراء رقم (52) لسنة 2019 الذي حل محله قرار مجلس الوزراء رقم (197) لسنة 2025.",
+   "ru": "Принято по Решению Кабинета министров № 52 от 2019 года, которое заменено Решением № 197 от 2025 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/Ministerial-Decision-No-0249-of-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/Ministerial-Decision-No-0249-of-2025-Ar.pdf"
+ },
+ {
+  "id": "md-1-2025",
+  "topic": "excise",
+  "type": "ministerial",
+  "number": "1",
+  "year": 2025,
+  "title": {
+   "en": "Implementation of Cabinet Decision No. 52 of 2019 on excise goods",
+   "ar": "تنفيذ قرار مجلس الوزراء رقم (52) لسنة 2019 في شأن السلع الانتقائية",
+   "ru": "Применение Решения Кабинета министров № 52 от 2019 года о подакцизных товарах"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "The Cabinet Decision it implements was replaced by Cabinet Decision No. 197 of 2025 from 1 January 2026.",
+   "ar": "حل قرار مجلس الوزراء رقم (197) لسنة 2025 محل القرار الذي ينفذه اعتباراً من 1 يناير 2026.",
+   "ru": "Решение Кабинета министров, которое оно исполняет, заменено Решением № 197 от 2025 года с 1 января 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/MD-No-1-of-2025-for-publishing-en.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/MD-No-1-of-2025-for-publishing-ar.pdf"
+ },
+ {
+  "id": "md-237-2019",
+  "topic": "excise",
+  "type": "ministerial",
+  "number": "237",
+  "year": 2019,
+  "title": {
+   "en": "Start date of Cabinet Decision No. 55 of 2019 on tobacco excise price",
+   "ar": "تحديد موعد تنفيذ قرار مجلس الوزراء رقم (55) لسنة 2019 في شأن السعر الانتقائي لمنتجات التبغ",
+   "ru": "Дата вступления в силу Решения Кабинета министров № 55 от 2019 года об акцизной цене табака"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Cabinet Decision No. 55 of 2019 was replaced by Cabinet Decision No. 137 of 2026 from 1 September 2026.",
+   "ar": "حل قرار مجلس الوزراء رقم (137) لسنة 2026 محل القرار رقم (55) لسنة 2019 اعتباراً من 1 سبتمبر 2026.",
+   "ru": "Решение Кабинета министров № 55 от 2019 года заменено Решением № 137 от 2026 года с 1 сентября 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Ministerial%20Decision%20No%20237%20of%202019.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/237%20%202019%20-.pdf"
+ },
+ {
+  "id": "md-236-2019",
+  "topic": "excise",
+  "type": "ministerial",
+  "number": "236",
+  "year": 2019,
+  "title": {
+   "en": "Earlier implementation of Cabinet Decision No. 52 of 2019 on excise goods",
+   "ar": "التنفيذ السابق لقرار مجلس الوزراء رقم (52) لسنة 2019 في شأن السلع الانتقائية",
+   "ru": "Прежний порядок применения Решения Кабинета министров № 52 от 2019 года"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Ministerial Decision No. 1 of 2025.",
+   "ar": "حل محله القرار الوزاري رقم (1) لسنة 2025.",
+   "ru": "Заменено документом: Министерское решение № 1 от 2025 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Ministerial%20Decision%20No%20236%20of%202019.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/236%20%202019%20-.pdf"
+ },
+ {
+  "id": "fta-11-2025",
+  "topic": "excise",
+  "type": "fta-decision",
+  "number": "11",
+  "year": 2025,
+  "title": {
+   "en": "Additional cases where excise tax may be deducted",
+   "ar": "الحالات الإضافية التي يجوز فيها خصم الضريبة الانتقائية",
+   "ru": "Дополнительные случаи вычета акцизного налога"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/FTA%20Decision%20No.%2011%20of%202025%20on%20Additional%20Cases%20Where%20Excise%20Tax%20Paid%20on%20Excise%20Goods%20May%20Be%20Deducted%20and%20its%20Deduction%20Controls.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/FTA%20Decision%20No.%2011%20of%202025%20on%20Additional%20Cases%20Where%20Excise%20Tax%20Paid%20on%20Excise%20Goods%20May%20Be%20Deducted%20and%20its%20Deduction%20ControlsAr.pdf"
+ },
+ {
+  "id": "fta-10-2025",
+  "topic": "excise",
+  "type": "fta-decision",
+  "number": "10",
+  "year": 2025,
+  "title": {
+   "en": "Calculating the percentage of sugar and other sweeteners",
+   "ar": "آلية احتساب نسبة السكر والمحليات الأخرى",
+   "ru": "Расчет содержания сахара и других подсластителей"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/FTA%20Decision%20No.%2010%20of%202025%20on%20the%20Mechanism%20for%20Calculating%20the%20Percentage%20of%20Sugar%20and%20Other%20Sweeteners.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/FTA%20Decision%20No.%2010%20of%202025%20on%20the%20Mechanism%20for%20Calculating%20the%20Percentage%20of%20Sugar%20and%20Other%20Sweeteners%20Ar.pdf"
+ },
+ {
+  "id": "fta-6-2025",
+  "topic": "excise",
+  "type": "fta-decision",
+  "number": "6",
+  "year": 2025,
+  "title": {
+   "en": "Natural shortage of excise goods in a Designated Zone",
+   "ar": "معايير وضوابط وإجراءات التعامل مع النقص داخل المنطقة المحددة",
+   "ru": "Естественная убыль подакцизных товаров в назначенной зоне"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by FTA Decision No. 1 of 2026.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرار الهيئة رقم (1) لسنة 2026.",
+   "ru": "Сводный текст с поправками по решению FTA № 1 от 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/FTA-Decision-No-6-of-2025-on-Standards-Controls.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Arabic/FTA-Decision-No-6-of-2025-on-Standards-Controls-ar.pdf"
+ },
+ {
+  "id": "fta-3-2021",
+  "topic": "excise",
+  "type": "fta-decision",
+  "number": "3",
+  "year": 2021,
+  "title": {
+   "en": "Marking tobacco and tobacco products: implementation (2021)",
+   "ar": "تطبيق نظام وضع العلامات المميزة على التبغ ومنتجات التبغ (2021)",
+   "ru": "Применение системы маркировки табака и табачных изделий (2021)"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by FTA Decisions No. 3 of 2022 and No. 18 of 2026.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرارات الهيئة رقم (3) لسنة 2022 ورقم (18) لسنة 2026.",
+   "ru": "Сводный текст с поправками по решениям FTA № 3 от 2022 года и № 18 от 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA%20Decision%20No.%203%20of%202021%20and%20its%20amendments%20-%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/FTA%20Decision%20No.%203%20of%202021%20and%20its%20amendments-ar.pdf"
+ },
+ {
+  "id": "fta-1-2021",
+  "topic": "excise",
+  "type": "fta-decision",
+  "number": "1",
+  "year": 2021,
+  "title": {
+   "en": "Average retail selling price of excise goods",
+   "ar": "آلية احتساب متوسط سعر بيع التجزئة في السوق للسلع الانتقائية",
+   "ru": "Расчет средней розничной цены подакцизных товаров"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/FTA%20Decision%20No%201%20of%202021%20on%20the%20mechanism%20of%20calculating%20the%20ARSP%20of%20Excise%20Goods.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/FTA%20Decision%20No%201%20of%202021%20on%20the%20mechanism%20of%20calculating%20the%20ARSP%20Ar.pdf"
+ },
+ {
+  "id": "fta-5-2020",
+  "topic": "excise",
+  "type": "fta-decision",
+  "number": "5",
+  "year": 2020,
+  "title": {
+   "en": "Amendment of FTA Decision No. 2 of 2019 on marking tobacco",
+   "ar": "تعديل قرار الهيئة رقم (2) لسنة 2019 في شأن وضع العلامات المميزة على التبغ",
+   "ru": "Поправки к Решению FTA № 2 от 2019 года о маркировке табака"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Already included in the consolidated text of FTA Decision No. 2 of 2019.",
+   "ar": "مدرج في النص الموحد: قرار الهيئة رقم (2) لسنة 2019.",
+   "ru": "Уже учтено в сводном тексте: Решение FTA № 2 от 2019 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/FTA%20Decision%20No%205%20of%202020%20On%20Amending%20FTA%20Decision%20No%202%20of%202019%20on%20Implementing%20the%20Marking%20Tobacco.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/FTA%20Decision%20No%205%20of%202020%20On%20Amending%20FTA%20Decision%20No%202%20AR.pdf"
+ },
+ {
+  "id": "fta-2-2019",
+  "topic": "excise",
+  "type": "fta-decision",
+  "number": "2",
+  "year": 2019,
+  "title": {
+   "en": "Marking tobacco and tobacco products: implementation (2019)",
+   "ar": "تطبيق نظام وضع العلامات المميزة على التبغ ومنتجات التبغ (2019)",
+   "ru": "Применение системы маркировки табака и табачных изделий (2019)"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by FTA Decisions No. 5 of 2020 and No. 18 of 2026. The 2026 amendment applies from 1 January 2027.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرارات الهيئة رقم (5) لسنة 2020 ورقم (18) لسنة 2026. يسري تعديل 2026 اعتباراً من 1 يناير 2027.",
+   "ru": "Сводный текст с поправками по решениям FTA № 5 от 2020 года и № 18 от 2026 года. Поправки 2026 года действуют с 1 января 2027 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/FTA%20Decision%20No.%202%20of%202019%20and%20its%20amendments%20-%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/FTA%20Decision%20No.%202%20of%202019%20and%20its%20amendments-ar.pdf"
+ },
+ {
+  "id": "fta-3-2018",
+  "topic": "excise",
+  "type": "fta-decision",
+  "number": "3",
+  "year": 2018,
+  "title": {
+   "en": "Marking tobacco and tobacco products: implementation (2018)",
+   "ar": "تطبيق نظام وضع العلامات المميزة على التبغ ومنتجات التبغ (2018)",
+   "ru": "Применение системы маркировки табака и табачных изделий (2018)"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by FTA Decision No. 18 of 2026. The 2026 amendment applies from 1 January 2027.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرار الهيئة رقم (18) لسنة 2026. يسري تعديل 2026 اعتباراً من 1 يناير 2027.",
+   "ru": "Сводный текст с поправками по решению FTA № 18 от 2026 года. Поправки 2026 года действуют с 1 января 2027 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/FTA%20Decision%20No.%203%20of%202018%20and%20its%20amendments%20-%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/FTA%20Decision%20No.%203%20of%202018%20and%20its%20amendments-ar.pdf"
+ },
+ {
+  "id": "extp014",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP014",
+  "year": 2026,
+  "title": {
+   "en": "Natural losses in excise goods",
+   "ar": "النقص الطبيعي في السلع الانتقائية",
+   "ru": "Естественная убыль подакцизных товаров"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces EXTP011.",
+   "ar": "يحل محل التوضيح العام EXTP011.",
+   "ru": "Заменяет разъяснение EXTP011."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/EXTP014%20-%20Natural%20Losses%20in%20Excise%20Goods%20-%2003%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/EXTP014%20-%20Natural%20Losses%20in%20Excise%20Goods%20-%2003%202026.pdf"
+ },
+ {
+  "id": "extp013",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP013",
+  "year": 2025,
+  "title": {
+   "en": "Tiered-volumetric excise tax on sweetened drinks: implementation",
+   "ar": "تطبيق النموذج الحجمي المتدرج للضريبة الانتقائية على المشروبات المحلاة",
+   "ru": "Ступенчатая объемная модель акциза на сладкие напитки: применение"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/EXTP013-29%2012%202025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/EXTP013-29%2012%202025.pdf"
+ },
+ {
+  "id": "extp012",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP012",
+  "year": 2025,
+  "title": {
+   "en": "Tiered-volumetric excise tax on sweetened drinks: transition",
+   "ar": "الانتقال إلى تطبيق الضريبة الانتقائية على المشروبات المحلاة وفق نموذج حجمي متدرج",
+   "ru": "Переход к ступенчатой объемной модели акциза на сладкие напитки"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Written before the change took effect. See also EXTP013.",
+   "ar": "صدر قبل سريان التعديل. انظر أيضاً EXTP013.",
+   "ru": "Выпущено до вступления изменений в силу. См. также EXTP013."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/EXTP012%20-%20Transition%20to%20a%20tiered-volumetric%20model%20of%20Excise%20Tax%20for%20Sweetened%20Drinks.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/EXTP012%20-%20Transition%20to%20a%20tiered-volumetric%20model%20of%20Excise%20Tax%20for%20Sweetened%20Drinks.pdf"
+ },
+ {
+  "id": "extp011",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP011",
+  "year": 2025,
+  "title": {
+   "en": "Natural losses in excise goods (earlier version)",
+   "ar": "النقص الطبيعي في السلع الانتقائية (النسخة السابقة)",
+   "ru": "Естественная убыль подакцизных товаров (прежняя версия)"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by EXTP014.",
+   "ar": "حل محله التوضيح العام EXTP014.",
+   "ru": "Заменено разъяснением EXTP014."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/EXTP011%20-%20Natural%20Losses%20in%20Excise%20Goods%20-%2003%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/EXTP011%20-%20Natural%20Losses%20in%20Excise%20Goods%20-%2003%202026.pdf"
+ },
+ {
+  "id": "extp010",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP010",
+  "year": 2023,
+  "title": {
+   "en": "Registration of warehouse keepers and Designated Zones",
+   "ar": "تسجيل أمين المستودع وتسجيل وتجديد تسجيل المناطق المحددة",
+   "ru": "Регистрация хранителей складов и назначенных зон"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces EXP005.",
+   "ar": "يحل محل التوضيح العام EXP005.",
+   "ru": "Заменяет разъяснение EXP005."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Guides/Excisetax/public%20clarification%20excise/EXTP010%20-%20Registration%20of%20WHK%20and%20DZ%20-%2010%2003%202023.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Guides/Excisetax/public%20clarification%20excise/EXTP010%20-%20Registration%20of%20WHK%20and%20DZ%20-%2010%2003%202023.pdf"
+ },
+ {
+  "id": "extp009",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP009",
+  "year": 2022,
+  "title": {
+   "en": "Amendment of the Excise Tax Law by Federal Decree-Law No. 19 of 2022",
+   "ar": "تعديل قانون الضريبة الانتقائية بموجب المرسوم بقانون اتحادي رقم (19) لسنة 2022",
+   "ru": "Поправки к Закону об акцизах: Федеральный декрет-закон № 19 от 2022 года"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/2022/EXTP009%20-%20Amendments%20to%20Excise%20Tax%20Decree-Law%20-%20Final%20-%2013%2010%202022.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/2022/EXTP009%20-%20Amendments%20to%20Excise%20Tax%20Decree-Law%20-%20Final%20-%2013%2010%202022.pdf"
+ },
+ {
+  "id": "extp008",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP008",
+  "year": 2022,
+  "title": {
+   "en": "Financial guarantee for excise Designated Zones",
+   "ar": "المناطق المحددة للضريبة الانتقائية: احتساب الضمان المالي",
+   "ru": "Финансовая гарантия для назначенных зон по акцизу"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Guides/Excisetax/public%20clarification%20excise/EXTP008%20-%20Excise%20Tax%20Designated%20Zones%20%E2%80%93%20Calculation%20of%20financial%20guarantees%20Final-%2031%2008%202022.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Guides/Excisetax/public%20clarification%20excise/EXTP008%20-%20Excise%20Tax%20Designated%20Zones%20%E2%80%93%20Calculation%20of%20financial%20guarantees%20Final-%2031%2008%202022.pdf"
+ },
+ {
+  "id": "extp007",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP007",
+  "year": 2022,
+  "title": {
+   "en": "Deficient or missing excise goods and their destruction",
+   "ar": "السلع الانتقائية التالفة أو التي تم اكتشاف نقص في كميتها وآلية إتلافها",
+   "ru": "Недостача и уничтожение подакцизных товаров"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Guides/Excisetax/public%20clarification%20excise/EXTP007%20-%20Wastage%20of%20excise%20goods%20-%2020%2006%202022.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Guides/Excisetax/public%20clarification%20excise/EXTP007%20-%20Wastage%20of%20excise%20goods%20-%2020%2006%202022.pdf"
+ },
+ {
+  "id": "extp006",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP006",
+  "year": 2021,
+  "title": {
+   "en": "Postponement of a tobacco marking phase",
+   "ar": "تأجيل تطبيق الخطوة النهائية من المرحلة الثانية من نظام وضع العلامات المميزة على التبغ",
+   "ru": "Перенос этапа маркировки табака"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/EXTP006%20-%20Postponement%20of%20DTS%20Implementation%2020-1-2021.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/EXTP006%20-%20Postponement%20of%20DTS%20Implementation%2020-1-2021.pdf"
+ },
+ {
+  "id": "exp005",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXP005",
+  "year": 2020,
+  "title": {
+   "en": "Renewal of Designated Zone registration",
+   "ar": "تجديد تسجيل المنطقة المحددة",
+   "ru": "Продление регистрации назначенной зоны"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by EXTP010.",
+   "ar": "حل محله التوضيح العام EXTP010.",
+   "ru": "Заменено разъяснением EXTP010."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/EXP005%20-%20DZ%20Renewals%20%20-%2027%2002%202020.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/EXP005%20-%20DZ%20Renewals%20%20-%2027%2002%202020.pdf"
+ },
+ {
+  "id": "extp004",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP004",
+  "year": 2020,
+  "title": {
+   "en": "Deregistration of stockpilers",
+   "ar": "إلغاء تسجيل الأشخاص المخزنين",
+   "ru": "Снятие с учета лиц с запасами подакцизных товаров"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/EXTP004%20-%20Deregistration%20of%20Stockpilers.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/EXTP004%20-%20Deregistration%20of%20Stockpilers.pdf"
+ },
+ {
+  "id": "extp003",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP003",
+  "year": 2019,
+  "title": {
+   "en": "Stockpiling excise goods",
+   "ar": "تخزين السلع الانتقائية",
+   "ru": "Запасы подакцизных товаров"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/EXTP003%20Amend%20-%20Stockpiling%20Excise%20Goods.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/EXTP003%20Amend%20-%20Stockpiling%20Excise%20Goods.pdf"
+ },
+ {
+  "id": "extp002",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP002",
+  "year": 2019,
+  "title": {
+   "en": "Moving stamped excise goods without full tracking",
+   "ar": "نقل السلع الانتقائية التي تحمل ختماً ضريبياً رقمياً دون إمكانية التتبع الكامل",
+   "ru": "Перемещение товаров с цифровыми марками без полного отслеживания"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/EXTP002%20-%20Digital%20Tax%20Stamps%20without%20full%20aggregation%20-%2006%2010%202019.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/EXTP002%20-%20Digital%20Tax%20Stamps%20without%20full%20aggregation%20-%2006%2010%202019.pdf"
+ },
+ {
+  "id": "extp001",
+  "topic": "excise",
+  "type": "clarification",
+  "number": "EXTP001",
+  "year": 2019,
+  "title": {
+   "en": "Return of digital tax stamps",
+   "ar": "السيناريوهات التي تقتضي إعادة الطوابع الضريبية الرقمية",
+   "ru": "Возврат цифровых налоговых марок"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/EXTP001%20-%20Return%20of%20DTS%20marks.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/EXTP001%20-%20Return%20of%20DTS%20marks.pdf"
+ },
+ {
+  "id": "etgtp2",
+  "topic": "excise",
+  "type": "guide",
+  "number": "ETGTP2",
+  "year": 2026,
+  "title": {
+   "en": "Excise tax guide: excise goods",
+   "ar": "دليل الخاضعين للضريبة: السلع الانتقائية",
+   "ru": "Руководство по акцизу: подакцизные товары"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Guides/Excisetax/Excisetax/Taxable%20Person%20Guide%20for%20Excise%20-%20ETGTP2%20-%20EN%20-%2006%2002%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Guides/Excisetax/Excisetax/Taxable%20Person%20Guide%20for%20Excise%20-%20ETGTP2%20-%20AR%20-%2028%2012%202026.pdf"
+ },
+ {
+  "id": "etgtp1",
+  "topic": "excise",
+  "type": "guide",
+  "number": "ETGTP1",
+  "year": 2026,
+  "title": {
+   "en": "Excise tax guide for taxable persons",
+   "ar": "دليل الخاضعين للضريبة: الضريبة الانتقائية",
+   "ru": "Руководство по акцизному налогу для налогоплательщиков"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Taxable%20Person%20Guide%20for%20Excise%20Tax%20-%20EN%20-%20Jan%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Taxable%20Person%20Guide%20for%20Excise%20-%20ETGTP1%20-%20AR%20-%2011%2003%202026.pdf"
+ },
+ {
+  "id": "egae01",
+  "topic": "excise",
+  "type": "guide",
+  "number": "EGAE01",
+  "year": 2025,
+  "title": {
+   "en": "Excise tax administrative exceptions",
+   "ar": "الاستثناءات الإدارية: الضريبة الانتقائية",
+   "ru": "Административные исключения по акцизу"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/Excise-Tax-Administrative-Exceptions-EN-24-03-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/Excise-Tax-Administrative-Exceptions-AR-24-03-2025.pdf"
+ },
+ {
+  "id": "law-17-2024",
+  "topic": "procedures",
+  "type": "law",
+  "number": "17",
+  "year": 2024,
+  "title": {
+   "en": "Amendment of the Tax Procedures Law",
+   "ar": "تعديل بعض أحكام قانون الإجراءات الضريبية",
+   "ru": "Поправки к Закону о налоговых процедурах"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Arabic text only. Already included in the consolidated text of Federal Decree-Law No. 28 of 2022.",
+   "ar": "النص متاح بالعربية فقط. مدرج في النص الموحد: المرسوم بقانون اتحادي رقم (28) لسنة 2022.",
+   "ru": "Только арабский текст. Уже учтено в сводном тексте: Федеральный декрет-закон № 28 от 2022 года."
+  },
+  "url_en": "",
+  "url_ar": "https://mof.gov.ae/wp-content/uploads/2025/09/%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%B1%D9%82%D9%85-17-%D9%84%D8%B3%D9%86%D8%A9-2024-%D8%A8%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A8%D8%B9%D8%B6-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D8%B1%D9%82%D9%85-28-%D9%84%D8%B3%D9%86%D8%A9-2022-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D8%B1%D9%8A%D8%A8%D9%8A%D8%A9.pdf"
+ },
+ {
+  "id": "law-28-2022",
+  "topic": "procedures",
+  "type": "law",
+  "number": "28",
+  "year": 2022,
+  "title": {
+   "en": "Tax procedures (Tax Procedures Law)",
+   "ar": "الإجراءات الضريبية",
+   "ru": "Налоговые процедуры (Закон о налоговых процедурах)"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Federal Decree-Laws No. 17 of 2024, No. 17 of 2025 and No. 15 of 2026. The last amendment applies from 10 November 2026.",
+   "ar": "نص موحد يشمل التعديلات بموجب المراسيم بقوانين اتحادية رقم (17) لسنة 2024 ورقم (17) لسنة 2025 ورقم (15) لسنة 2026. يسري آخر تعديل اعتباراً من 10 نوفمبر 2026.",
+   "ru": "Сводный текст с поправками по федеральным декретам-законам № 17 от 2024 года, № 17 от 2025 года и № 15 от 2026 года. Последние поправки действуют с 10 ноября 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Federal%20Decree-Law%20No.%2028%20of%202022%20and%20its%20amendments%20-%20for%20publishing%2012%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Federal%20Decree-Law%20No.%2028%20of%202022%20and%20its%20amendments%20-%20for%20publishing%2012%202026-arabic.pdf"
+ },
+ {
+  "id": "law-13-2016",
+  "topic": "procedures",
+  "type": "law",
+  "number": "13",
+  "year": 2016,
+  "title": {
+   "en": "Establishment of the Federal Tax Authority",
+   "ar": "إنشاء الهيئة الاتحادية للضرائب",
+   "ru": "Создание Федерального налогового управления (FTA)"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Federal Decree-Law No. 11 of 2020.",
+   "ar": "نص موحد يشمل التعديلات بموجب المرسوم بقانون اتحادي رقم (11) لسنة 2020.",
+   "ru": "Сводный текст с поправками по федеральному декрету-закону № 11 от 2020 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Establishment%20of%20the%20Federal%20Tax%20Authority%20-%20Law%20and%20amendment%20-%20To%20publish.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Establishment%20of%20the%20Federal%20Tax%20Authority%20-%20Law%20and%20amendment%20-%20To%20publish%20AR.pdf"
+ },
+ {
+  "id": "cd-12-2025",
+  "topic": "procedures",
+  "type": "cabinet",
+  "number": "12",
+  "year": 2025,
+  "title": {
+   "en": "Objections and appeals by federal and local government bodies to the Tax Disputes Resolution Committees and courts",
+   "ar": "ضوابط اعتراضات وطعون الجهات الحكومية الاتحادية والمحلية الضريبية",
+   "ru": "Возражения и жалобы государственных органов по налоговым спорам"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://uaelegislation.gov.ae/en/legislations/2801/download",
+  "url_ar": "https://uaelegislation.gov.ae/ar/legislations/2801/download"
+ },
+ {
+  "id": "cd-74-2023",
+  "topic": "procedures",
+  "type": "cabinet",
+  "number": "74",
+  "year": 2023,
+  "title": {
+   "en": "Executive Regulation of the Tax Procedures Law",
+   "ar": "اللائحة التنفيذية لقانون الإجراءات الضريبية",
+   "ru": "Исполнительный регламент Закона о налоговых процедурах"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Cabinet Decision No. 17 of 2026. Replaces Cabinet Decision No. 36 of 2017.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرار مجلس الوزراء رقم (17) لسنة 2026. يحل محل قرار مجلس الوزراء رقم (36) لسنة 2017.",
+   "ru": "Сводный текст с поправками по решению Кабинета министров № 17 от 2026 года. Заменяет документ: Решение Кабинета министров № 36 от 2017 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Cabinet-Decision-No-74-of-2023-on-Executive-Regulation-of-Tax-Procedures-and-is-amendments-Publishing-01-04-2026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/legislation/Cabinet-Decision-No-74-of-2023-on-Executive-Regulation-of-Tax-Procedures-and-is-amendments-Publishing-01-04-2026-AR.pdf"
+ },
+ {
+  "id": "cd-105-2021",
+  "topic": "procedures",
+  "type": "cabinet",
+  "number": "105",
+  "year": 2021,
+  "title": {
+   "en": "Instalments, waiver and refund of administrative penalties",
+   "ar": "ضوابط وإجراءات تقسيط الغرامات الإدارية والإعفاء منها وردها",
+   "ru": "Рассрочка, отмена и возврат административных штрафов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Cabinet%20Decision%20No105%20of%202021.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Cabinet%20Decision%20No105%20of%202021%20AR.pdf"
+ },
+ {
+  "id": "cd-49-2021",
+  "topic": "procedures",
+  "type": "cabinet",
+  "number": "49",
+  "year": 2021,
+  "title": {
+   "en": "Amendment of the tax penalties decision",
+   "ar": "تعديل بعض أحكام قرار الغرامات الإدارية التي تفرض على مخالفة القوانين الضريبية",
+   "ru": "Поправки к решению о налоговых штрафах"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Already included in the consolidated text of Cabinet Decision No. 40 of 2017.",
+   "ar": "مدرج في النص الموحد: قرار مجلس الوزراء رقم (40) لسنة 2017.",
+   "ru": "Уже учтено в сводном тексте: Решение Кабинета министров № 40 от 2017 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Cabinet%20Decision%20No%2049%20of%202021%20%20For%20Publishing.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Cabinet%20Decision%20No%2049%20of%202021%20%20For%20Publishing%20%20AR.pdf"
+ },
+ {
+  "id": "cd-65-2020",
+  "topic": "procedures",
+  "type": "cabinet",
+  "number": "65",
+  "year": 2020,
+  "title": {
+   "en": "Fees for Federal Tax Authority services",
+   "ar": "رسوم الخدمات التي تقدمها الهيئة الاتحادية للضرائب",
+   "ru": "Сборы за услуги Федерального налогового управления"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Cabinet Decisions No. 7 of 2023, No. 111 of 2023 and No. 174 of 2025.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرارات مجلس الوزراء رقم (7) لسنة 2023 ورقم (111) لسنة 2023 ورقم (174) لسنة 2025.",
+   "ru": "Сводный текст с поправками по решениям Кабинета министров № 7 от 2023 года, № 111 от 2023 года и № 174 от 2025 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet%20Decision%20No.%2065%20of%202020%20on%20FTA%20Services%20Fees%20and%20its%20amendments%20-%20for%20publishing%20%2024%2012%202025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet%20Decision%20No.%2065-ar.pdf"
+ },
+ {
+  "id": "cd-23-2018",
+  "topic": "procedures",
+  "type": "cabinet",
+  "number": "23",
+  "year": 2018,
+  "title": {
+   "en": "Tax Disputes Resolution Committees",
+   "ar": "تشكيل لجان فض المنازعات الضريبية ونظام عملها والإجراءات المتبعة لديها",
+   "ru": "Комитеты по разрешению налоговых споров"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://uaelegislation.gov.ae/en/legislations/1222/download",
+  "url_ar": "https://uaelegislation.gov.ae/ar/legislations/1222/download"
+ },
+ {
+  "id": "cd-40-2017",
+  "topic": "procedures",
+  "type": "cabinet",
+  "number": "40",
+  "year": 2017,
+  "title": {
+   "en": "Administrative penalties for violation of tax laws",
+   "ar": "الغرامات الإدارية التي تفرض على مخالفة القوانين الضريبية في الدولة",
+   "ru": "Административные штрафы за нарушение налогового законодательства"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Cabinet Decisions No. 49 of 2021, No. 108 of 2021 and No. 129 of 2025. The latest table applies from 14 April 2026.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرارات مجلس الوزراء رقم (49) لسنة 2021 ورقم (108) لسنة 2021 ورقم (129) لسنة 2025. يسري الجدول الأحدث اعتباراً من 14 أبريل 2026.",
+   "ru": "Сводный текст с поправками по решениям Кабинета министров № 49 от 2021 года, № 108 от 2021 года и № 129 от 2025 года. Новая таблица штрафов действует с 14 апреля 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet%20Decision%20No.%2040%20of%202017%20and%20its%20amendments%20-%20publishing%2011%202025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/Cabinet%20Decision%20No.%2040%20of%202017%20and%20its%20amendments%20-%20Ar.pdf"
+ },
+ {
+  "id": "cd-36-2017",
+  "topic": "procedures",
+  "type": "cabinet",
+  "number": "36",
+  "year": 2017,
+  "title": {
+   "en": "Executive Regulation of the former Tax Procedures Law",
+   "ar": "اللائحة التنفيذية لقانون الإجراءات الضريبية السابق",
+   "ru": "Исполнительный регламент прежнего Закона о налоговых процедурах"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by Cabinet Decision No. 74 of 2023 from 1 August 2023.",
+   "ar": "حل محله قرار مجلس الوزراء رقم (74) لسنة 2023 اعتباراً من 1 أغسطس 2023.",
+   "ru": "Заменено документом: Решение Кабинета министров № 74 от 2023 года, с 1 августа 2023 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Executive%20Regulation%20for%20Tax%20Procedures%20-%20For%20publishing%20-%2019%2005%202021.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/Arabic/Executive%20Regulation%20for%20Tax%20Procedures%20-%20For%20publishing%20-%2019%2005%202021AR.pdf"
+ },
+ {
+  "id": "fta-7-2026",
+  "topic": "procedures",
+  "type": "fta-decision",
+  "number": "7",
+  "year": 2026,
+  "title": {
+   "en": "Disposal of seized and abandoned goods",
+   "ar": "إجراءات التصرف بالبضائع المحجوزة والمضبوطة والمتروكة",
+   "ru": "Порядок распоряжения изъятыми и оставленными товарами"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 30 July 2026.",
+   "ar": "يسري اعتباراً من 30 يوليو 2026.",
+   "ru": "Действует с 30 июля 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA%20Decision%20No.%207%20of%202026%20on%20Procedures%20for%20the%20Disposal%20of%20Seized%20and%20Abandoned%20Goods%20-%2019%2008%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA%20Decision%20No.%207%20of%202026%20on%20Procedures%20for%20the%20Disposal%20of%20Seized%20and%20Abandoned%20Goods%20-%2019%2008%202026-Arabic.pdf"
+ },
+ {
+  "id": "fta-4-2026",
+  "topic": "procedures",
+  "type": "fta-decision",
+  "number": "4",
+  "year": 2026,
+  "title": {
+   "en": "Keeping accounting records and commercial books",
+   "ar": "قواعد ومتطلبات الاحتفاظ بالمعلومات الواردة في السجلات المحاسبية والدفاتر التجارية",
+   "ru": "Правила хранения бухгалтерских записей и торговых книг"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 30 July 2026.",
+   "ar": "يسري اعتباراً من 30 يوليو 2026.",
+   "ru": "Действует с 30 июля 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA%20Decision%20No.%204%20of%202026%20on%20the%20Rules%20and%20Requirements%20-%2018%2008%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA%20Decision%20No.%204%20of%202026%20on%20the%20Rules%20and%20Requirements%20-%2018%2008%202026-Arabic.pdf"
+ },
+ {
+  "id": "fta-9-2025",
+  "topic": "procedures",
+  "type": "fta-decision",
+  "number": "9",
+  "year": 2025,
+  "title": {
+   "en": "When the FTA may decline to refund remaining amounts",
+   "ar": "شروط الامتناع عن رد المبالغ المتبقية",
+   "ru": "Условия отказа FTA в возврате остатка средств"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 January 2026.",
+   "ar": "يسري اعتباراً من 1 يناير 2026.",
+   "ru": "Действует с 1 января 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/FTA%20Decision%20No.%209%20of%202025%20on%20the%20Conditions%20to%20Decline%20the%20Refund%20of%20the%20residual%20amounts%20-%2004%2012%202025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2025/FTA%20Decision%20No.%209%20of%202025%20on%20the%20Conditions%20to%20Decline%20the%20Refund%20of%20the%20residual%20amounts%20-%2004%2012%202025-Arabic.pdf"
+ },
+ {
+  "id": "fta-1-2025",
+  "topic": "procedures",
+  "type": "fta-decision",
+  "number": "1",
+  "year": 2025,
+  "title": {
+   "en": "Extending the deadline for assessment review or reconsideration requests",
+   "ar": "حالات تمديد مدة قبول تقديم طلب مراجعة التقييم الضريبي أو طلب إعادة النظر",
+   "ru": "Продление срока подачи заявления о повторном рассмотрении оценки или о пересмотре"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 March 2025.",
+   "ar": "يسري اعتباراً من 1 مارس 2025.",
+   "ru": "Действует с 1 марта 2025 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/FTA-Decision-No-1-of-2025.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2025/FTA-Decision-No-1-of-2025-AR.pdf"
+ },
+ {
+  "id": "fta-5-2024",
+  "topic": "procedures",
+  "type": "fta-decision",
+  "number": "5",
+  "year": 2024,
+  "title": {
+   "en": "Refund of private clarification fees",
+   "ar": "رد رسوم طلبات التوضيحات الخاصة",
+   "ru": "Возврат сборов за частные разъяснения"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/Federal-Tax-Authority/Am-FTA%20Decision%20No.%205%20of%202024%20-%20Refund%20of%20Fees%20of%20Private%20Clarification%20Requests%20-%2023%2007%202024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Arabic/fta-decision-no-5-of-2024-on-refund-of-fees-of-private-clarification-requests-AR.pdf"
+ },
+ {
+  "id": "fta-1-2024",
+  "topic": "procedures",
+  "type": "fta-decision",
+  "number": "1",
+  "year": 2024,
+  "title": {
+   "en": "Professional standards for tax agents",
+   "ar": "المعايير المهنية للوكلاء الضريبيين",
+   "ru": "Профессиональные стандарты налоговых агентов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 July 2024.",
+   "ar": "يسري اعتباراً من 1 يوليو 2024.",
+   "ru": "Действует с 1 июля 2024 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Federal%20tax%20procedure/FTA%20Decision%20No.%201%20of%202024%20on%20Professional%20Standards%20for%20Tax%20Agents%20-%20for%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Federal%20tax%20procedure/FTA%20Decision%20No.%201%20of%202024%20on%20Professional%20Standards%20for%20Tax%20Agents%20-%20for%20publishing-%20AR.pdf"
+ },
+ {
+  "id": "fta-15-2023",
+  "topic": "procedures",
+  "type": "fta-decision",
+  "number": "15",
+  "year": 2023,
+  "title": {
+   "en": "Continuing professional development for tax agents",
+   "ar": "متطلبات التطوير المهني المستمر على الوكلاء الضريبيين من الأشخاص الطبيعيين",
+   "ru": "Непрерывное профессиональное обучение налоговых агентов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/18-12-2023/FTA%20Decision%20No.%2015%20of%202023%20on%20CPD%20Requirements%20for%20Natural%20Person%20Tax%20Agents%20-%2015%2012%202023.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Legislation/18-12-2023/ARCPD.pdf"
+ },
+ {
+  "id": "fta-14-2023",
+  "topic": "procedures",
+  "type": "fta-decision",
+  "number": "14",
+  "year": 2023,
+  "title": {
+   "en": "Conditions for a company to register as a tax agent",
+   "ar": "الشروط الإضافية للشخص الاعتباري ليكون مؤهلاً للتسجيل كوكيل ضريبي",
+   "ru": "Условия регистрации компании в качестве налогового агента"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 December 2023.",
+   "ar": "يسري اعتباراً من 1 ديسمبر 2023.",
+   "ru": "Действует с 1 декабря 2023 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Legislation/Federal-Tax-Authority/FTA%20Decision%20No.%2014%20of%202023%20on%20Additional%20Conditions%20for%20a%20Juridical%20Person%20-%20For%20publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/Federal-Tax-Authority/FTA%20Decision%20No.%2014%20of%202023%20on%20Additional%20Conditions%20for%20a%20Juridical%20Person%20-%20For%20publishing%20AR.pdf"
+ },
+ {
+  "id": "fta-5-2021",
+  "topic": "procedures",
+  "type": "fta-decision",
+  "number": "5",
+  "year": 2021,
+  "title": {
+   "en": "FTA policy on issuing clarifications and directives",
+   "ar": "سياسة إصدار الهيئة للتوضيحات والتوجيهات",
+   "ru": "Политика FTA по выпуску разъяснений и директив"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by FTA Decisions No. 4 of 2024, No. 2 of 2025 and No. 2 of 2026.",
+   "ar": "نص موحد يشمل التعديلات بموجب قرارات الهيئة رقم (4) لسنة 2024 ورقم (2) لسنة 2025 ورقم (2) لسنة 2026.",
+   "ru": "Сводный текст с поправками по решениям FTA № 4 от 2024 года, № 2 от 2025 года и № 2 от 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA-Decisio-No-5-03-2026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Legislation/2026/FTA-Decisio-No-5-03-2026-ar.pdf"
+ },
+ {
+  "id": "taxp008",
+  "topic": "procedures",
+  "type": "clarification",
+  "number": "TAXP008",
+  "year": 2024,
+  "title": {
+   "en": "Tax assessment reviews",
+   "ar": "مراجعة التقييمات الضريبية",
+   "ru": "Повторное рассмотрение налоговых оценок"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/TAXP008-Tax-Assessment-Review-13-11-2024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/TAXP008-Tax-Assessment-Review-13-11-2024.pdf"
+ },
+ {
+  "id": "taxp007",
+  "topic": "procedures",
+  "type": "clarification",
+  "number": "TAXP007",
+  "year": 2024,
+  "title": {
+   "en": "Grace period to update tax records",
+   "ar": "فترة سماح لتحديث المعلومات الخاصة بالسجلات الضريبية",
+   "ru": "Льготный период для обновления налоговых данных"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/TAXP007-Grace-period-to-correct-tax-records-05-11-2024.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/TAXP007-Grace-period-to-correct-tax-records-05-11-2024.pdf"
+ },
+ {
+  "id": "taxp006",
+  "topic": "procedures",
+  "type": "clarification",
+  "number": "TAXP006",
+  "year": 2023,
+  "title": {
+   "en": "New Tax Procedures Executive Regulation",
+   "ar": "إصدار لائحة تنفيذية جديدة للإجراءات الضريبية",
+   "ru": "Новый Исполнительный регламент о налоговых процедурах"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/Relevant%20Publications/TAXP006%20-%20Issuance%20of%20Tax%20Procedures%20Executive%20Regulation%20-%20For%20Publishing.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/Relevant%20Publications/TAXP006%20-%20Issuance%20of%20Tax%20Procedures%20Executive%20Regulation%20-%20For%20Publishing.pdf"
+ },
+ {
+  "id": "taxp004",
+  "topic": "procedures",
+  "type": "clarification",
+  "number": "TAXP004",
+  "year": 2022,
+  "title": {
+   "en": "Redetermination of penalties imposed before Cabinet Decision No. 49 of 2021",
+   "ar": "إعادة تحديد الغرامات الإدارية المفروضة قبل سريان قرار مجلس الوزراء رقم (49) لسنة 2021",
+   "ru": "Пересчет штрафов, начисленных до Решения Кабинета министров № 49 от 2021 года"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Replaces TAXP002.",
+   "ar": "يحل محل التوضيح العام TAXP002.",
+   "ru": "Заменяет разъяснение TAXP002."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/2022/TAXP004%20-%20Redetermination%20of%20Penalties%20-%2025%2001%202022.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/2022/AR/TAXP004%20-%20Redetermination%20of%20Penalties%20-%2025%2001%202022-%20AR.pdf"
+ },
+ {
+  "id": "taxp003",
+  "topic": "procedures",
+  "type": "clarification",
+  "number": "TAXP003",
+  "year": 2021,
+  "title": {
+   "en": "Amendment of the former Tax Procedures Law",
+   "ar": "تعديل قانون الإجراءات الضريبية: المرسوم بقانون اتحادي رقم (28) لسنة 2021",
+   "ru": "Поправки к прежнему Закону о налоговых процедурах"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Explains Federal Law No. 7 of 2017, since replaced by Federal Decree-Law No. 28 of 2022.",
+   "ar": "يشرح القانون الاتحادي رقم (7) لسنة 2017 الذي حل محله المرسوم بقانون اتحادي رقم (28) لسنة 2022.",
+   "ru": "Относится к Федеральному закону № 7 от 2017 года, замененному Федеральным декретом-законом № 28 от 2022 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/TAXP003TaxProceduresLawAmendment06112021.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/TAXP003TaxProceduresLawAmendment06112021.pdf"
+ },
+ {
+  "id": "taxp002",
+  "topic": "procedures",
+  "type": "clarification",
+  "number": "TAXP002",
+  "year": 2021,
+  "title": {
+   "en": "Redetermination of penalties (earlier version)",
+   "ar": "إعادة تحديد الغرامات الإدارية (النسخة السابقة)",
+   "ru": "Пересчет штрафов (прежняя версия)"
+  },
+  "status": "replaced",
+  "note": {
+   "en": "Replaced by TAXP004.",
+   "ar": "حل محله التوضيح العام TAXP004.",
+   "ru": "Заменено разъяснением TAXP004."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/TAXP002%20-%20Redetermination%20of%20Penalties%20-%2025%2005%202021.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/TAXP002%20-%20Redetermination%20of%20Penalties%20-%2025%2005%202021.pdf"
+ },
+ {
+  "id": "taxp001",
+  "topic": "procedures",
+  "type": "clarification",
+  "number": "TAXP001",
+  "year": 2021,
+  "title": {
+   "en": "Changes to the penalties regime",
+   "ar": "تعديلات على نظام الغرامات",
+   "ru": "Изменения в системе штрафов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Explains the 2021 changes. Cabinet Decision No. 129 of 2025 changed the penalties again from 14 April 2026.",
+   "ar": "يشرح تعديلات 2021، وقد عدّل قرار مجلس الوزراء رقم (129) لسنة 2025 الغرامات مجدداً اعتباراً من 14 أبريل 2026.",
+   "ru": "Описывает изменения 2021 года. Решение Кабинета министров № 129 от 2025 года снова изменило штрафы с 14 апреля 2026 года."
+  },
+  "url_en": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/TAXP001%20-%20Amendment%20of%20Penalties%20-%2027%2005%202021.pdf",
+  "url_ar": "https://tax.gov.ae/DataFolder/Files/Pdf/AR/TAXP001%20-%20Amendment%20of%20Penalties%20-%2027%2005%202021.pdf"
+ },
+ {
+  "id": "tpgpc1",
+  "topic": "procedures",
+  "type": "guide",
+  "number": "TPGPC1",
+  "year": 2026,
+  "title": {
+   "en": "Private clarifications",
+   "ar": "التوضيحات الخاصة",
+   "ru": "Частные разъяснения"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "The English file is newer (December 2026) than the Arabic file (July 2026).",
+   "ar": "الملف الإنجليزي (ديسمبر 2026) أحدث من الملف العربي (يوليو 2026).",
+   "ru": "Английский файл (декабрь 2026 года) новее арабского (июль 2026 года)."
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Private%20Clarifications%20-%20EN%20-%2009%2012%202026.pdf",
+  "url_ar": "https://tax.gov.ae/Datafolder/Files/Pdf/2026/Guide/Private%20Clarifications%20-%20AR%20-%2014%2007%202026.pdf"
+ },
+ {
+  "id": "usegwb1",
+  "topic": "procedures",
+  "type": "guide",
+  "number": "USEGWB1",
+  "year": 2024,
+  "title": {
+   "en": "Raqeeb whistleblower programme for tax violations",
+   "ar": "برنامج رقيب للإبلاغ عن المخالفات والتهرب الضريبي",
+   "ru": "Программа Raqeeb: сообщения о налоговых нарушениях"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://tax.gov.ae/Datafolder/Files/Pdf/2024/Raqeeb-26-12-2024.pdf",
+  "url_ar": ""
+ },
+ {
+  "id": "law-20-2025",
+  "topic": "accounting",
+  "type": "law",
+  "number": "20",
+  "year": 2025,
+  "title": {
+   "en": "Amendment of the Commercial Companies Law",
+   "ar": "تعديل بعض أحكام قانون الشركات التجارية",
+   "ru": "Поправки к Закону о коммерческих компаниях"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Arabic text only. Already included in the consolidated text of Federal Decree-Law No. 32 of 2021.",
+   "ar": "النص متاح بالعربية فقط. مدرج في النص الموحد: المرسوم بقانون اتحادي رقم (32) لسنة 2021.",
+   "ru": "Только арабский текст. Уже учтено в сводном тексте: Федеральный декрет-закон № 32 от 2021 года."
+  },
+  "url_en": "",
+  "url_ar": "https://www.moet.gov.ae/documents/20121/376320/%D9%85%D8%B1%D8%B3%D9%88%D9%85+%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86+%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A+%D8%B1%D9%82%D9%85%28+20+%29+%D9%84%D8%B3%D9%86%D8%A9+2025+%D8%A8%D8%B4%D8%A3%D9%86+%D8%AA%D8%B9%D8%AF%D9%8A%D9%84+%D8%A8%D8%B9%D8%B6+%D8%A3%D8%AD%D9%83%D8%A7%D9%85+%D8%A7%D9%84%D9%85%D8%B1%D8%B3%D9%88%D9%85+%D8%A8%D9%82%D8%A7%D9%86%D9%88%D9%86+%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A+%D8%B1%D9%82%D9%85+%2832%29+%D9%84%D8%B3%D9%86%D8%A9+2021+%D8%A8%D8%B4%D8%A7%D9%86+%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA+%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9.pdf/3da118c5-b49c-bddd-999c-bfafa9f8e243?t=1766395622939"
+ },
+ {
+  "id": "law-41-2023",
+  "topic": "accounting",
+  "type": "law",
+  "number": "41",
+  "year": 2023,
+  "title": {
+   "en": "Accounting and auditing profession",
+   "ar": "تنظيم مهنة المحاسبة والتدقيق",
+   "ru": "Регулирование профессии бухгалтера и аудитора"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://uaelegislation.gov.ae/en/legislations/2183/download",
+  "url_ar": "https://uaelegislation.gov.ae/ar/legislations/2183/download"
+ },
+ {
+  "id": "law-50-2022",
+  "topic": "accounting",
+  "type": "law",
+  "number": "50",
+  "year": 2022,
+  "title": {
+   "en": "Commercial transactions",
+   "ar": "المعاملات التجارية",
+   "ru": "Коммерческие сделки"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://uaelegislation.gov.ae/en/legislations/1610/download",
+  "url_ar": "https://uaelegislation.gov.ae/ar/legislations/1610/download"
+ },
+ {
+  "id": "law-37-2021",
+  "topic": "accounting",
+  "type": "law",
+  "number": "37",
+  "year": 2021,
+  "title": {
+   "en": "Commercial register",
+   "ar": "السجل التجاري",
+   "ru": "Торговый реестр"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://uaelegislation.gov.ae/en/legislations/1532/download",
+  "url_ar": "https://uaelegislation.gov.ae/ar/legislations/1532/download"
+ },
+ {
+  "id": "law-33-2021",
+  "topic": "accounting",
+  "type": "law",
+  "number": "33",
+  "year": 2021,
+  "title": {
+   "en": "Employment relationships (Labour Law)",
+   "ar": "تنظيم علاقات العمل",
+   "ru": "Регулирование трудовых отношений (Трудовой закон)"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text, updated 29 July 2024.",
+   "ar": "نص موحد محدّث في 29 يوليو 2024.",
+   "ru": "Сводный текст, обновлен 29 июля 2024 года."
+  },
+  "url_en": "https://uaelegislation.gov.ae/en/legislations/1541/download",
+  "url_ar": "https://uaelegislation.gov.ae/ar/legislations/1541/download"
+ },
+ {
+  "id": "law-32-2021",
+  "topic": "accounting",
+  "type": "law",
+  "number": "32",
+  "year": 2021,
+  "title": {
+   "en": "Commercial companies",
+   "ar": "الشركات التجارية",
+   "ru": "Коммерческие компании"
+  },
+  "status": "amended",
+  "note": {
+   "en": "Consolidated text. Includes amendments by Federal Decree-Law No. 20 of 2025.",
+   "ar": "نص موحد يشمل التعديلات بموجب المرسوم بقانون اتحادي رقم (20) لسنة 2025.",
+   "ru": "Сводный текст с поправками по федеральному декрету-закону № 20 от 2025 года."
+  },
+  "url_en": "https://uaelegislation.gov.ae/en/legislations/1542/download",
+  "url_ar": "https://uaelegislation.gov.ae/ar/legislations/1542/download"
+ },
+ {
+  "id": "cd-107-2022",
+  "topic": "accounting",
+  "type": "cabinet",
+  "number": "107",
+  "year": 2022,
+  "title": {
+   "en": "Executive Regulation of the Commercial Register Law",
+   "ar": "اللائحة التنفيذية لقانون السجل التجاري",
+   "ru": "Исполнительный регламент Закона о торговом реестре"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://uaelegislation.gov.ae/en/legislations/1622/download",
+  "url_ar": "https://uaelegislation.gov.ae/ar/legislations/1622/download"
+ },
+ {
+  "id": "cd-102-2022",
+  "topic": "accounting",
+  "type": "cabinet",
+  "number": "102",
+  "year": 2022,
+  "title": {
+   "en": "Administrative penalties under the Commercial Companies Law",
+   "ar": "الجزاءات الإدارية للأفعال المخالفة لأحكام قانون الشركات التجارية",
+   "ru": "Административные санкции за нарушение Закона о коммерческих компаниях"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://uaelegislation.gov.ae/en/legislations/1583/download",
+  "url_ar": "https://uaelegislation.gov.ae/ar/legislations/1583/download"
+ },
+ {
+  "id": "cd-48-2022",
+  "topic": "accounting",
+  "type": "cabinet",
+  "number": "48",
+  "year": 2022,
+  "title": {
+   "en": "Implementing regulation for the auditing profession",
+   "ar": "اللائحة التنفيذية لتنظيم مهنة مدققي الحسابات",
+   "ru": "Исполнительный регламент о профессии аудитора"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Issued under the earlier auditors law, Federal Law No. 12 of 2014.",
+   "ar": "صدر بموجب قانون مدققي الحسابات السابق، القانون الاتحادي رقم (12) لسنة 2014.",
+   "ru": "Принято на основании прежнего закона об аудиторах, Федерального закона № 12 от 2014 года."
+  },
+  "url_en": "https://www.moet.gov.ae/documents/20121/0/%D9%82%D8%B1%D8%A7%D8%B1+%D9%85%D8%AC%D9%84%D8%B3+%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1+%D8%B1%D9%82%D9%85+%2848%29+%D9%84%D8%B3%D9%86%D8%A9+2022+%D8%A8%D8%B4%D8%A3%D9%86+%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9+%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9+%D9%84%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86+%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A+%D8%B1%D9%82%D9%85+%2812%29+%D9%84%D8%B3%D9%86%D8%A9+2014%D8%A8%D8%B4%D8%A3%D9%86+%D8%AA%D9%86%D8%B8%D9%8A%D9%85+%D9%85%D9%87%D9%86%D8%A9+%D9%85%D8%AF%D9%82%D9%82%D9%8A+%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA+%D8%A8%D8%A7.pdf/173b353b-7314-a239-0d55-14f9ad975a45?t=1671689498446",
+  "url_ar": "https://www.moet.gov.ae/documents/20121/0/%D9%82%D8%B1%D8%A7%D8%B1+%D9%85%D8%AC%D9%84%D8%B3+%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1+%D8%A8%D8%B4%D8%A7%D9%94%D9%86+%D8%A7%D9%84%D9%84%D8%A7%D9%8A%D9%94%D8%AD%D8%A9+%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9+%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85+%D9%85%D9%87%D9%86%D8%A9+%D9%85%D8%AF%D9%82%D9%82%D9%8A+%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AAFINAL.pdf/1fdd10fa-1d1e-3219-9ae1-6554b44885f7?t=1658479310994"
+ },
+ {
+  "id": "cd-1-2022",
+  "topic": "accounting",
+  "type": "cabinet",
+  "number": "1",
+  "year": 2022,
+  "title": {
+   "en": "Executive Regulation of the Labour Law",
+   "ar": "اللائحة التنفيذية لقانون تنظيم علاقات العمل",
+   "ru": "Исполнительный регламент Трудового закона"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://uaelegislation.gov.ae/en/legislations/1547/download",
+  "url_ar": "https://uaelegislation.gov.ae/ar/legislations/1547/download"
+ },
+ {
+  "id": "md-340-2026",
+  "topic": "accounting",
+  "type": "ministerial",
+  "number": "340",
+  "year": 2026,
+  "title": {
+   "en": "Wage Protection System",
+   "ar": "نظام حماية الأجور",
+   "ru": "Система защиты заработной платы (WPS)"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Applies from 1 June 2026. Replaces Ministerial Decision No. 598 of 2022.",
+   "ar": "يسري اعتباراً من 1 يونيو 2026. يحل محل القرار الوزاري رقم (598) لسنة 2022.",
+   "ru": "Действует с 1 июня 2026 года. Заменяет документ: Министерское решение № 598 от 2022 года."
+  },
+  "url_en": "https://www.mohre.gov.ae/assets/download/9e530b2e/Ministerial%20Resolution%20No.%200340%20of%202026.pdf.aspx",
+  "url_ar": "https://www.mohre.gov.ae/assets/download/95c8e03/%D9%82%D8%B1%D8%A7%D8%B1%20%D9%88%D8%B2%D8%A7%D8%B1%D9%8A%20%D8%B1%D9%82%D9%85%20340%20%D9%84%D8%B3%D9%86%D8%A9%202026%20%D8%A8%D8%B4%D8%A3%D9%86%20%D9%86%D8%B8%D8%A7%D9%85%20%D8%AD%D9%85%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AC%D9%88%D8%B1.pdf.aspx"
+ },
+ {
+  "id": "md-195-3-2024",
+  "topic": "accounting",
+  "type": "ministerial",
+  "number": "195-3",
+  "year": 2024,
+  "title": {
+   "en": "Professional standards for accounting and auditing",
+   "ar": "اعتماد المعايير المهنية لمزاولة مهنة المحاسبة والتدقيق",
+   "ru": "Профессиональные стандарты бухгалтерского учета и аудита"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "Arabic text only.",
+   "ar": "النص متاح بالعربية فقط.",
+   "ru": "Только арабский текст."
+  },
+  "url_en": "",
+  "url_ar": "https://www.moet.gov.ae/documents/20121/0/%D9%82%D8%B1%D8%A7%D8%B1+%D8%A5%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%8A%D9%8A%D8%B1+%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D8%A9+%D9%84%D9%85%D8%B2%D8%A7%D9%88%D9%84%D8%A9+%D9%85%D9%87%D9%86%D8%A9+%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9+%D9%88%D8%A7%D9%84%D8%AA%D8%AF%D9%82%D9%8A%D9%82.pdf/bd0ed78c-d4d4-d129-8180-4de4adb7e7a9?t=1740144935370"
+ },
+ {
+  "id": "md-111-2022",
+  "topic": "accounting",
+  "type": "ministerial",
+  "number": "111",
+  "year": 2022,
+  "title": {
+   "en": "Professional liability insurance for auditors",
+   "ar": "ضوابط التأمين ضد المسؤولية عن الأخطاء المهنية",
+   "ru": "Страхование профессиональной ответственности аудиторов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://www.moet.gov.ae/documents/20121/0/%D9%82%D8%B1%D8%A7%D8%B1+%D9%88%D8%B2%D8%A7%D8%B1%D9%8A+%D8%A8%D8%B4%D8%A7%D9%94%D9%86+%D8%B6%D9%88%D8%A7%D8%A8%D8%B7+%D8%A7%D9%84%D8%AA%D8%A7%D9%94%D9%85%D9%8A%D9%86+%D8%B6%D8%AF+%D8%A7%D9%84%D9%85%D8%B3%D9%88%D9%94%D9%88%D9%84%D9%8A%D8%A9+%D8%B9%D9%86+%D8%A7%D9%84%D8%A7%D9%94%D8%AE%D8%B7%D8%A7%D8%A1+%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D8%A9.pdf/92546624-b9f1-f49b-e503-160b700240c0?t=1671687958674",
+  "url_ar": "https://www.moet.gov.ae/documents/20121/0/%D9%82%D8%B1%D8%A7%D8%B1+%D9%88%D8%B2%D8%A7%D8%B1%D9%8A+%D8%B1%D9%82%D9%85+%28+111+%29+%D9%84%D8%B3%D9%86%D8%A9+2022+%D8%A8%D8%B4%D8%A3%D9%86+%D8%B6%D9%88%D8%A7%D8%A8%D8%B7+%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86+%D8%B6%D8%AF+%D8%A7%D9%84%D9%85%D8%B3%D8%A4%D9%88%D9%84%D9%8A%D8%A9+%D8%B9%D9%86+%D8%A7%D9%84%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1+%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A%D8%A9.pdf/ca55f4f1-4d3d-10c8-e999-1b93bd3eb6e8?t=1733937601162"
+ },
+ {
+  "id": "md-111-2-2022",
+  "topic": "accounting",
+  "type": "ministerial",
+  "number": "111-2",
+  "year": 2022,
+  "title": {
+   "en": "Fellowship certificate and continuing education for auditors",
+   "ar": "اعتماد تطبيق برنامج شهادة الزمالة والتعليم المهني المستمر لمدققي الحسابات",
+   "ru": "Сертификат Fellowship и непрерывное обучение аудиторов"
+  },
+  "status": "in-force",
+  "note": {
+   "en": "",
+   "ar": "",
+   "ru": ""
+  },
+  "url_en": "https://www.moet.gov.ae/documents/20121/0/Ministerial+Resolution+No.+%28111-2%29+of+2022+on+Approval+of+Application+of+Fellowship+Certificate+and+Continuing+Professional+Educ.pdf/bdf1d675-4a2f-3938-9b89-858bfdeb81fa?t=1672381037581",
+  "url_ar": "https://www.moet.gov.ae/documents/20121/0/%D9%82%D8%B1%D8%A7%D8%B1+%D9%88%D8%B2%D8%A7%D8%B1%D9%8A+%D8%B1%D9%82%D9%85+%282+-+111%29+%D9%84%D8%B3%D9%86%D8%A9+2022+%D8%A8%D8%B4%D8%A3%D9%86+%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF+%D8%AA%D8%B7%D8%A8%D9%8A%D9%82+%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC+%D8%B4%D9%87%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D8%A9+%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85+%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A+%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1+%D9%84%D9%85%D8%AF%D9%82%D9%82%D9%8A+%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA+%D8%A7%D9%84%D9%85%D9%82%D9%8A%D8%AF%D9%8A%D9%86+%D9%84%D8%AF%D9%89+%D9%88.pdf/48233302-234e-9443-8d58-cc28a0c174a5?t=1733937615361"
+ }
+]
