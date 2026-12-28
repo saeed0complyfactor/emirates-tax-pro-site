@@ -320,7 +320,6 @@ CAREERS = {
     "qual": "Professional qualification", "qual_opts": ["ACCA", "CIMA", "CPA", "CA", "Studying for one of these", "Other"],
     "exp": "UAE tax experience", "exp_opts": ["5 years or more", "2 to 5 years", "Less than 2 years", "None yet"],
     "phone": "Phone or WhatsApp (optional)",
-    "link": "Link to your CV", "link_hint": "LinkedIn, Google Drive, OneDrive or Dropbox. Check that anyone with the link can open it.",
     "file": "Your CV", "file_hint": "PDF or Word, up to 5 MB",
     "message": "Your UAE tax work in a few lines", "send": "Send application",
     "ok": "Thanks. We have your application and will email you if there is a match.",
