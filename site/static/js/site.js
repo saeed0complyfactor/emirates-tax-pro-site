@@ -240,23 +240,8 @@
   }
 
   /* ---------- Contact form ---------- */
-  const cv = $('[data-max-mb]');
-  cv?.addEventListener('change', () => cv.setCustomValidity(cv.files[0]?.size > cv.dataset.maxMb * 1048576 ? $('#cv-hint').textContent : ''));
   const form = $('[data-form]');
-  if (form && cv) {
-    // FormSubmit drops files sent with fetch, so this form posts normally and returns to ?sent=1.
-    const btn = $('button[type=submit]', form); const label = $('.btn-label', btn); const orig = label.textContent;
-    form.elements._next.value = `${location.origin}${location.pathname}?sent=1`;
-    form.addEventListener('submit', () => { btn.disabled = true; label.textContent = btn.dataset.sending; });
-    addEventListener('pageshow', () => { btn.disabled = false; label.textContent = orig; });
-    if (new URLSearchParams(location.search).has('sent')) {
-      const msg = $('.form-msg', form); msg.classList.add('ok'); msg.textContent = msg.dataset.ok;
-      const show = () => msg.scrollIntoView({ block: 'center', behavior: 'instant' });
-      if (document.readyState === 'complete') show(); else addEventListener('load', () => setTimeout(show, 50));
-      history.replaceState(null, '', location.pathname);
-      window.gtag?.("event", "generate_lead", { form: form.dataset.form });
-    }
-  } else if (form) {
+  if (form) {
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const btn = $('button[type=submit]', form); const label = $('.btn-label', btn); const msg = $('.form-msg', form);

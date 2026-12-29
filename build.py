@@ -13,6 +13,7 @@ import shutil
 import insights as INS
 import laws as LAWS
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).parent
 OUT = ROOT / "site"
@@ -22,7 +23,7 @@ STATIC = ROOT / "static"
 # Switches: fill these in as the real details arrive.
 # ---------------------------------------------------------------------------
 DOMAIN = "https://emiratestaxpro.ae"
-EMAIL = ""             # shown only when set; needs a working mailbox (MX records) first
+EMAIL = "info@emiratestaxpro.ae"             # shown in the footer, contact and careers pages; empty hides it everywhere but careers
 PHONE_DISPLAY = ""                           # e.g. "+971 4 000 0000"; empty hides it
 PHONE_TEL = ""
 WHATSAPP = ""                                # digits only, e.g. "9715XXXXXXXX"; empty hides the button
@@ -34,7 +35,6 @@ GA4_ID = ""                                  # loads only after Accept on the co
 CLARITY_ID = ""                              # empty = Clarity off
 INDEXNOW_KEY = "9d1f0c6be2a74c5f8b3e6a7d50c4f218"  # served at /<key>.txt; ping IndexNow after publishing
 REVIEWED_ISO = "2026-12-29"                  # sitemap lastmod for pages; guides carry their own date
-FORMSUBMIT_ID = "49f03436a8f851aa02eb55cdeaa988f9"  # careers form: emails CV files (Web3Forms charges for uploads); activated per site origin
 SHOW_PLACEHOLDERS = False  # True lists the missing company details on review builds
 
 def has_page(lang, slug):
@@ -583,22 +583,14 @@ def build_inner(lang, p):
     write(lang, slug, head(lang, p["title"], p["description"], slug, ld) + body + footer(lang))
 
 
-def web_form(lang, name, action, hidden, fields, consent, send, ok):
-    f, ptitle = C[lang].UI["form"], C[lang].LEGAL["privacy"]["title"]
-    consent = re.sub(re.escape(ptitle), lambda m: f'<a href="{page_url(lang, "privacy")}">{m.group(0)}</a>', consent, count=1, flags=re.I)
-    return f"""<form class="form" action="{action}" method="POST" enctype="multipart/form-data" data-form="{name}">
-      {hidden}
-      <label><span>{f['name']}</span><input name="name" required autocomplete="name"></label>
-      <label><span>{f['email']}</span><input name="email" type="email" required autocomplete="email" dir="ltr"></label>
-      {fields}
-      <p class="consent full">{consent}</p>
-      <div class="full form-end"><button class="btn" type="submit" data-sending="{f['sending']}"><span class="btn-label">{send}</span><span class="btn-tile" aria-hidden="true"><span class="btn-arr">{icon('arrow')}</span><span class="btn-arr btn-arr-2">{icon('arrow')}</span></span></button>
-        <p class="form-msg" role="status" data-ok="{esc(ok)}" data-err="{esc((f['err'] + ' ' + EMAIL).strip())}"></p></div>
-    </form>"""
+def consent_html(lang, text):
+    ptitle = C[lang].LEGAL["privacy"]["title"]
+    text = re.sub(re.escape(ptitle), lambda m: f'<a href="{page_url(lang, "privacy")}">{m.group(0)}</a>', text, count=1, flags=re.I)
+    return f'<p class="consent full">{text}</p>'
 
 
-def options(items):
-    return "".join(f"<option>{o}</option>" for o in items)
+def email_link():
+    return f'<a href="mailto:{EMAIL}" dir="ltr">{EMAIL}</a>'
 
 
 def form_page(lang, k, page_type, form, aside_end=""):
@@ -627,31 +619,34 @@ def form_page(lang, k, page_type, form, aside_end=""):
 
 def build_contact(lang):
     ui, f = C[lang].UI, C[lang].UI["form"]
-    fields = f"""<label><span>{f['company']}</span><input name="company" autocomplete="organization"></label>
-      <label><span>{f['stage']}</span><select name="stage">{options(f["stage_opts"])}</select></label>
-      <label class="full"><span>{f['message']}</span><textarea name="message" rows="5" required></textarea></label>"""
-    hidden = f"""<input type="hidden" name="access_key" value="{WEB3FORMS_KEY}">
+    form = f"""<form class="form" action="https://api.web3forms.com/submit" method="POST" data-form="contact">
+      <input type="hidden" name="access_key" value="{WEB3FORMS_KEY}">
       <input type="hidden" name="subject" value="Emirates Tax Pro enquiry ({lang})">
-      <input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off">"""
+      <input type="checkbox" name="botcheck" class="sr" tabindex="-1" autocomplete="off">
+      <label><span>{f['name']}</span><input name="name" required autocomplete="name"></label>
+      <label><span>{f['email']}</span><input name="email" type="email" required autocomplete="email" dir="ltr"></label>
+      <label><span>{f['company']}</span><input name="company" autocomplete="organization"></label>
+      <label><span>{f['stage']}</span><select name="stage">{"".join(f"<option>{o}</option>" for o in f["stage_opts"])}</select></label>
+      <label class="full"><span>{f['message']}</span><textarea name="message" rows="5" required></textarea></label>
+      {consent_html(lang, f["consent"])}
+      <div class="full form-end"><button class="btn" type="submit" data-sending="{f['sending']}"><span class="btn-label">{f['send']}</span><span class="btn-tile" aria-hidden="true"><span class="btn-arr">{icon('arrow')}</span><span class="btn-arr btn-arr-2">{icon('arrow')}</span></span></button>
+        <p class="form-msg" role="status" data-ok="{esc(f['ok'])}" data-err="{esc((f['err'] + ' ' + EMAIL).strip())}"></p></div>
+    </form>"""
     end = f"""{placeholder_html() if SHOW_PLACEHOLDERS else ''}
-      <p class="addr">{ui['office']}{'<br><a href="mailto:' + EMAIL + '">' + EMAIL + '</a>' if EMAIL else ''}{'<br><a href="tel:' + PHONE_TEL + '" dir="ltr">' + PHONE_DISPLAY + '</a>' if PHONE_DISPLAY else ''}</p>
+      {f'<div><h2 class="display-3">{C[lang].CONTACT["email_h"]}</h2><p class="big-mail">{email_link()}</p></div>' if EMAIL else ''}
+      <p class="addr">{ui['office']}{'<br><a href="tel:' + PHONE_TEL + '" dir="ltr">' + PHONE_DISPLAY + '</a>' if PHONE_DISPLAY else ''}</p>
       {f'<a class="link-arrow" href="https://wa.me/{WHATSAPP}">WhatsApp {icon("arrow")}</a>' if WHATSAPP else ""}"""
-    form_page(lang, C[lang].CONTACT, "ContactPage", web_form(lang, "contact", "https://api.web3forms.com/submit", hidden, fields, f["consent"], f["send"], f["ok"]), end)
+    form_page(lang, C[lang].CONTACT, "ContactPage", form, end)
 
 
 def build_careers(lang):
     k = C[lang].CAREERS
-    hidden = f"""<input type="hidden" name="_subject" value="Emirates Tax Pro job application ({lang})">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="{DOMAIN}{page_url(lang, 'careers')}?sent=1">
-      <input type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">"""
-    fields = f"""<label><span>{k['phone']}</span><input name="phone" type="tel" autocomplete="tel" dir="ltr"></label>
-      <label><span>{k['qual']}</span><select name="qualification" required><option value="">—</option>{options(k["qual_opts"])}</select></label>
-      <label class="full"><span>{k['exp']}</span><select name="uae_tax_experience" required><option value="">—</option>{options(k["exp_opts"])}</select></label>
-      <label class="full"><span>{k['file']}</span><input type="file" name="attachment" accept=".pdf,.doc,.docx" required data-max-mb="5" aria-describedby="cv-hint"><small id="cv-hint">{k['file_hint']}</small></label>
-      <label class="full"><span>{k['message']}</span><textarea name="message" rows="5" required></textarea></label>"""
-    form_page(lang, k, "WebPage", web_form(lang, "careers", f"https://formsubmit.co/{FORMSUBMIT_ID}", hidden, fields, k["consent"], k["send"], k["ok"]))
+    form_page(lang, k, "WebPage", f"""<div class="form">
+      <div class="full"><h2 class="display-3">{k['mail_h']}</h2><p class="big-mail">{email_link()}</p></div>
+      <div class="full"><p>{k['include_h']}</p><ul class="sq">{"".join(f"<li>{x}</li>" for x in k["include"])}</ul></div>
+      <div class="full">{arrow_btn(k['send'], f"mailto:{EMAIL}?subject={quote(k['subject'])}")}</div>
+      {consent_html(lang, k["consent"])}
+    </div>""")
 
 
 def build_legal(lang, key):

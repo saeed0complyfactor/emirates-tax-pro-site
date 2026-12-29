@@ -279,6 +279,7 @@ CONTACT = {
     "lede": "Tell us what you need and we'll reply with the next steps.",
     "aside_h": "What happens next",
     "aside": ["We read your message and reply with any questions.", "You get a written scope, price and document checklist.", "Work starts once you agree it."],
+    "email_h": "Or email us",
 }
 
 LEGAL = {
@@ -287,12 +288,12 @@ LEGAL = {
         "description": "How Emirates Tax Pro collects and uses personal data.",
         "body": [
             ("Who we are", "Emirates Tax Pro provides tax and accounting services in the United Arab Emirates. We are the controller of personal data you send us through this website."),
-            ("What we collect", "When you use the contact form, we collect your name, email, company and what you tell us. Please do not send passwords, bank details or identity documents through the form. When you apply for work, we collect your name, contact details, qualification, experience and CV."),
+            ("What we collect", "When you use the contact form or email us, we collect your name, email, company and what you tell us. Please do not send passwords, bank details or identity documents. When you apply for work by email, we collect your CV and the details you send with it."),
             ("Analytics", "If analytics is switched on and you agree, we use Google Analytics 4 and Microsoft Clarity to understand how visitors use this site. Both set cookies, and neither loads unless you choose Accept. Advertising storage is switched off. You can change your choice with the Cookie choices button at the foot of the page.", "analytics"),
             ("Why we use it", "To reply to your enquiry and, if you engage us, to deliver our services. We use job applications only to consider you for work with us. We do not sell personal data."),
-            ("Who receives it", "Our form provider delivers your message to our inbox. Some service providers we use are outside the UAE."),
+            ("Who receives it", "Our form provider delivers contact form messages to our inbox, and Google hosts our email. Some service providers we use are outside the UAE."),
             ("How long we keep it", "We delete enquiries that do not lead to an engagement once we no longer need them, and we do the same with job applications. We keep client records for as long as the law requires."),
-            ("Your rights", "You can ask to see, correct or delete your personal data, or withdraw consent, under applicable UAE data protection law. Use our <a href=\"@/contact/\">contact form</a>."),
+            ("Your rights", "You can ask to see, correct or delete your personal data, or withdraw consent, under applicable UAE data protection law. Email <a href=\"mailto:{EMAIL}\" dir=\"ltr\">{EMAIL}</a> or use our <a href=\"@/contact/\">contact form</a>."),
         ],
     },
     "terms": {
@@ -304,7 +305,7 @@ LEGAL = {
             ("Prices", "Prices on this site are starting prices. The price for your work is the one in the written quote you accept."),
             ("Accuracy", "We review pages and show the review date, but we cannot guarantee that every statement is current when you read it."),
             ("Intellectual property", "Site content is ours unless stated. Photographs are used under the Unsplash licence."),
-            ("Contact", "Questions about these terms: use our <a href=\"@/contact/\">contact form</a>."),
+            ("Contact", "Questions about these terms: email <a href=\"mailto:{EMAIL}\" dir=\"ltr\">{EMAIL}</a> or use our <a href=\"@/contact/\">contact form</a>."),
         ],
     },
 }
@@ -314,14 +315,11 @@ CAREERS = {
     "title": "Tax and Accounting Careers UAE | Emirates Tax Pro",
     "description": "Send your CV to Emirates Tax Pro. We prefer ACCA, CIMA, CPA and CA accountants with UAE corporate tax or VAT experience.",
     "h1": "Work with <em>us</em>",
-    "lede": "Are you an accountant or tax specialist who knows the UAE rules? Send us your CV.",
+    "lede": "Are you an accountant or tax specialist who knows the UAE rules? Email us your CV.",
     "aside_h": "Who we'd like to hear from",
     "aside": ["ACCA, CIMA, CPA and CA members are preferred, and so are candidates close to finishing.", "UAE tax experience is preferred: corporate tax, VAT, excise tax or e-invoicing.", "We also read applications from accountants who are strong in one of these and learning the other."],
-    "qual": "Professional qualification", "qual_opts": ["ACCA", "CIMA", "CPA", "CA", "Studying for one of these", "Other"],
-    "exp": "UAE tax experience", "exp_opts": ["5 years or more", "2 to 5 years", "Less than 2 years", "None yet"],
-    "phone": "Phone or WhatsApp (optional)",
-    "file": "Your CV", "file_hint": "PDF or Word, up to 5 MB",
-    "message": "Your UAE tax work in a few lines", "send": "Send application",
-    "ok": "Thanks. We have your application and will email you if there is a match.",
+    "mail_h": "Email us your CV", "send": "Email your CV", "subject": "Job application",
+    "include_h": "In your email, please include:",
+    "include": ["Your CV as a PDF or Word file", "Your qualification: ACCA, CIMA, CPA, CA, or the one you are studying for", "How long you have worked with UAE tax, and on what", "A phone or WhatsApp number, if you'd like a call"],
     "consent": "We use your details and CV only to consider you for work with us. See our privacy notice.",
 }
