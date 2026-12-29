@@ -501,6 +501,9 @@ td { color: #33433F; font-variant-numeric: tabular-nums; }
 .form-msg.ok { color: #2F6B1E; }
 .form-msg.err { color: #B4442F; }
 .contact-aside { display: grid; gap: 26px; }
+.big-mail { margin-top: 10px; font-size: 1.15rem; overflow-wrap: anywhere; }
+.big-mail a { color: var(--ink-700); text-decoration: underline; text-underline-offset: 4px; }
+.form .sq { margin-top: 12px; }
 .addr { color: var(--muted); line-height: 1.8; }
 .addr a { color: var(--text); }
 @media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } .form { grid-template-columns: minmax(0, 1fr); } }
